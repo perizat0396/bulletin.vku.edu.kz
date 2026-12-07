@@ -77,7 +77,13 @@ def extract(doc: ParsedDoc) -> RefSection | None:
     paras = doc.paragraphs
     head = next((i for i, p in enumerate(paras) if _REFS_HEAD.match(p.text)), None)
     if head is None:
-        return None
+        # Статья на английском: единственный список под заголовком References.
+        head = next((i for i, p in enumerate(paras) if _ENGLISH_HEAD.match(p.text)), None)
+        if head is None:
+            return None
+        info = next((i for i in range(head + 1, len(paras)) if _AUTHORS_INFO.match(paras[i].text)), len(paras))
+        items = [_parse_item(p.text, n) for n, p in enumerate(paras[head + 1 : info], start=1)]
+        return RefSection(items=items, english_items=list(items), cited_numbers=_cited([p.text for p in paras[:head]]))
     end = len(paras)
     english_head = next((i for i in range(head + 1, len(paras)) if _ENGLISH_HEAD.match(paras[i].text)), None)
     info = next((i for i in range(head + 1, len(paras)) if _AUTHORS_INFO.match(paras[i].text)), None)

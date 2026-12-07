@@ -105,3 +105,10 @@ def test_kazakh_heading_recognised(make_docx):
     items = [TITLE, "Введение", "См. [1].", "Әдебиеттер тізімі", LIST[0]]
     s = extract(parse(make_docx(paragraphs=items)))
     assert s is not None and len(s.items) == 1
+
+
+def test_english_article_single_references_list_is_main_and_english_block(make_docx):
+    items = [TITLE, "Introduction", "See [1].", "References", "1. Smith J. (2020). Machine learning in schools. Journal of Education, 12(3), 45-60."]
+    s = extract(parse(make_docx(paragraphs=items)))
+    assert s is not None and len(s.items) == 1 and len(s.english_items) == 1
+    assert "refs.missing" not in ids(check(s, RULES)) and "refs.no_english_block" not in ids(check(s, RULES))
