@@ -55,3 +55,11 @@
 .vestnik_applications__facts dt { color: #555; }
 .vestnik_applications__facts dd { margin: 0; overflow-wrap: anywhere; }
 .vestnik_specialist__actions > form { display: inline-block; margin: 0; }
+
+/* Страница «Автопроверка» (templates/precheck.tpl). */
+.vestnik_precheck { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.vestnik_precheck h2 { margin: 0.5rem 0 0; font-size: 1.0625rem; }
+.vestnik_precheck__verdict--ready, .vestnik_precheck__ref--found, .vestnik_precheck__state--done { background: #e1f3e6; color: #135c2b; }
+.vestnik_precheck__verdict--rework, .vestnik_precheck__level--critical, .vestnik_precheck__ref--mismatch, .vestnik_precheck__state--failed { background: #fde3e3; color: #8a1414; }
+.vestnik_precheck__verdict--human, .vestnik_precheck__level--warning, .vestnik_precheck__ref--unverified, .vestnik_precheck__state--running, .vestnik_precheck__state--queued, .vestnik_precheck__state--unavailable { background: #fff4d6; color: #6b4b00; }
+.vestnik_precheck__level--hint { background: #e6f0f5; color: #00466a; }

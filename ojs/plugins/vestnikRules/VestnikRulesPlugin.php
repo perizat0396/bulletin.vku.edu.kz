@@ -43,6 +43,15 @@ class VestnikRulesPlugin extends GenericPlugin implements HasTaskScheduler
     public const ORIGINALITY_PERCENT = 'vestnikOriginality';
     public const ORIGINALITY_DATE = 'vestnikOriginalityDate';
 
+    /** Автопроверка статьи (контейнер checker): отчёт JSON, состояние, служебные поля. */
+    public const PRECHECK_REPORT = 'vestnikPrecheck';
+    public const PRECHECK_STATE = 'vestnikPrecheckState';
+    public const PRECHECK_DATE = 'vestnikPrecheckDate';
+    public const PRECHECK_CHECK_ID = 'vestnikPrecheckCheckId';
+    public const PRECHECK_STARTED = 'vestnikPrecheckStarted';
+    /** Замечания, которые секретарь отклонил: JSON {ключ замечания: причина}. */
+    public const PRECHECK_DISMISSED = 'vestnikPrecheckDismissed';
+
     /** Напоминание о сроке исправлений уже отправлено (вид и начало срока). */
     public const DEADLINE_REMINDED = 'vestnikDeadlineReminded';
 
@@ -107,6 +116,8 @@ class VestnikRulesPlugin extends GenericPlugin implements HasTaskScheduler
             // повторной отправкой на странице validation), слабые пароли -
             // отказ при регистрации, смене и сбросе пароля.
             RegistrationEmails::register();
+            // Автопроверка статей: запуск после подачи (отчёт видит только редакция).
+            (new Precheck($this))->register();
             $passwordRules = new PasswordRules();
             foreach (PasswordRules::FORMS as $form) {
                 Hook::add($form . '::Constructor', $passwordRules->addCheck(...));
@@ -159,6 +170,16 @@ class VestnikRulesPlugin extends GenericPlugin implements HasTaskScheduler
             'description' => 'When the originality status was last changed.',
             'validation' => ['nullable', 'date_format:Y-m-d H:i:s'],
         ];
+        foreach ([
+            self::PRECHECK_REPORT => 'Precheck report (JSON).',
+            self::PRECHECK_STATE => 'Precheck state: queued, running, done, failed or unavailable.',
+            self::PRECHECK_DATE => 'When the precheck state last changed.',
+            self::PRECHECK_CHECK_ID => 'Checker job id of the running precheck.',
+            self::PRECHECK_STARTED => 'Unix time the running precheck was submitted.',
+            self::PRECHECK_DISMISSED => 'Precheck findings dismissed by the editor (JSON).',
+        ] as $name => $description) {
+            $schema->properties->{$name} = (object) ['type' => 'string', 'description' => $description, 'validation' => ['nullable']];
+        }
         $schema->properties->{self::DEADLINE_REMINDED} = (object) [
             'type' => 'string',
             'description' => 'Revision deadline reminder already sent for this period.',
@@ -422,6 +443,7 @@ class VestnikRulesPlugin extends GenericPlugin implements HasTaskScheduler
         }
         $handlers = [
             'originality' => OriginalityHandler::class,
+            'precheck' => PrecheckHandler::class,
             'specialist' => SpecialistHandler::class,
             // Заявка в рецензенты (сайт) и заявки рецензентов (кабинет редакции).
             'reviewerapply' => ReviewerApplyHandler::class,
@@ -456,6 +478,24 @@ class VestnikRulesPlugin extends GenericPlugin implements HasTaskScheduler
             $params += ['deadline' => RevisionDeadlines::deadline($start)->format('d.m.Y'), 'days' => RevisionDeadlines::WORKING_DAYS];
         }
         $this->notifyAuthors($submission, 'originality.' . $status, $params, $comment, $editor);
+    }
+
+    /**
+     * Отправить автору замечания автопроверки (текст правил секретарь): материал
+     * переходит «на доработку», срок исправлений тот же, что у антиплагиата
+     * (RevisionDeadlines). Сообщение - своё, без слов о проценте оригинальности.
+     */
+    public function recordPrecheckFeedback(Submission $submission, string $comment, User $editor): void
+    {
+        Repo::submission()->edit($submission, [
+            self::ORIGINALITY_STATUS => self::STATUS_FAILED,
+            self::ORIGINALITY_PERCENT => null,
+            self::ORIGINALITY_DATE => Core::getCurrentDate(),
+        ]);
+        $submission = Repo::submission()->get((int) $submission->getId());
+        $start = new \DateTimeImmutable((string) $submission->getData(self::ORIGINALITY_DATE));
+        $params = ['deadline' => RevisionDeadlines::deadline($start)->format('d.m.Y'), 'days' => RevisionDeadlines::WORKING_DAYS];
+        $this->notifyAuthors($submission, 'precheck.feedback', $params, $comment, $editor);
     }
 
     /**

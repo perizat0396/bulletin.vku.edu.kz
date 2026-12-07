@@ -14,6 +14,7 @@ class Finding(BaseModel):
     message: str
     location: str | None = None
     detail: str | None = None
+    source: str | None = None
     fix: str | None = None
 
 

@@ -31,6 +31,7 @@
 						<th scope="col">ID</th>
 						<th scope="col">{translate key="plugins.generic.vestnikRules.originality.submission"}</th>
 						<th scope="col">{translate key="plugins.generic.vestnikRules.originality.status"}</th>
+						<th scope="col">{translate key="plugins.generic.vestnikRules.precheck.column"}</th>
 						<th scope="col">{translate key="plugins.generic.vestnikRules.originality.action"}</th>
 					</tr>
 				</thead>
@@ -55,6 +56,14 @@
 								{/if}
 								{if $row.deadline}
 									<div class="vestnik_originality__meta">{translate key="plugins.generic.vestnikRules.originality.deadline" deadline=$row.deadline}</div>
+								{/if}
+							</td>
+							<td>
+								<span class="vestnik_originality__status vestnik_precheck__state--{$row.precheckState|escape}">
+									{if $row.precheckState == 'done' && $row.precheckVerdict}{translate key="plugins.generic.vestnikRules.precheck.verdict.`$row.precheckVerdict`"}{else}{translate key="plugins.generic.vestnikRules.precheck.state.`$row.precheckState`"}{/if}
+								</span>
+								{if $row.precheckState != 'none'}
+									<div class="vestnik_originality__meta"><a href="{$row.precheckUrl|escape}">{translate key="plugins.generic.vestnikRules.precheck.open"}</a></div>
 								{/if}
 							</td>
 							<td>

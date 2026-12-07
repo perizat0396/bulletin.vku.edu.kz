@@ -496,3 +496,132 @@ msgstr "На этом языке придут письма журнала: о п
 
 msgid "plugins.generic.vestnikRules.emailLocale.invalid"
 msgstr "Выберите язык писем из списка."
+
+msgid "plugins.generic.vestnikRules.precheck.title"
+msgstr "Автопроверка"
+
+msgid "plugins.generic.vestnikRules.precheck.column"
+msgstr "Автопроверка"
+
+msgid "plugins.generic.vestnikRules.precheck.back"
+msgstr "К списку материалов"
+
+msgid "plugins.generic.vestnikRules.precheck.hint"
+msgstr "Отчёт видят только редакторы. Автору ничего не уходит без вашего действия."
+
+msgid "plugins.generic.vestnikRules.precheck.state.none"
+msgstr "не запускалась"
+
+msgid "plugins.generic.vestnikRules.precheck.state.queued"
+msgstr "в очереди"
+
+msgid "plugins.generic.vestnikRules.precheck.state.running"
+msgstr "идёт проверка"
+
+msgid "plugins.generic.vestnikRules.precheck.state.done"
+msgstr "готово"
+
+msgid "plugins.generic.vestnikRules.precheck.state.failed"
+msgstr "не удалась"
+
+msgid "plugins.generic.vestnikRules.precheck.state.unavailable"
+msgstr "сервис недоступен"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.ready"
+msgstr "Можно на антиплагиат"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.rework"
+msgstr "Нужна доработка"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.human"
+msgstr "Нужен взгляд человека"
+
+msgid "plugins.generic.vestnikRules.precheck.incomplete"
+msgstr "Проверка неполная."
+
+msgid "plugins.generic.vestnikRules.precheck.open"
+msgstr "Открыть отчёт"
+
+msgid "plugins.generic.vestnikRules.precheck.rerun"
+msgstr "Проверить заново"
+
+msgid "plugins.generic.vestnikRules.precheck.confirmReady"
+msgstr "Подтвердить: отправить на антиплагиат"
+
+msgid "plugins.generic.vestnikRules.precheck.findings"
+msgstr "Замечания"
+
+msgid "plugins.generic.vestnikRules.precheck.noFindings"
+msgstr "Замечаний нет."
+
+msgid "plugins.generic.vestnikRules.precheck.level"
+msgstr "Уровень"
+
+msgid "plugins.generic.vestnikRules.precheck.finding"
+msgstr "Замечание"
+
+msgid "plugins.generic.vestnikRules.precheck.level.critical"
+msgstr "критично"
+
+msgid "plugins.generic.vestnikRules.precheck.level.warning"
+msgstr "замечание"
+
+msgid "plugins.generic.vestnikRules.precheck.level.hint"
+msgstr "подсказка"
+
+msgid "plugins.generic.vestnikRules.precheck.dismiss"
+msgstr "Не согласен"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissReason"
+msgstr "Причина"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissed"
+msgstr "Скрытые замечания"
+
+msgid "plugins.generic.vestnikRules.precheck.references"
+msgstr "Источники"
+
+msgid "plugins.generic.vestnikRules.precheck.refEntry"
+msgstr "Запись"
+
+msgid "plugins.generic.vestnikRules.precheck.refStatus"
+msgstr "Проверка"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.found"
+msgstr "найден"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.unverified"
+msgstr "не найден в базах, проверить вручную"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.mismatch"
+msgstr "не совпадает с найденным"
+
+msgid "plugins.generic.vestnikRules.precheck.draft"
+msgstr "Черновик письма автору"
+
+msgid "plugins.generic.vestnikRules.precheck.draftHint"
+msgstr "Отредактируйте текст. Уйдёт именно то, что в поле."
+
+msgid "plugins.generic.vestnikRules.precheck.sendFeedback"
+msgstr "Отправить автору"
+
+msgid "plugins.generic.vestnikRules.precheck.saved.rerun"
+msgstr "Проверка запущена заново."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.dismiss"
+msgstr "Замечание скрыто."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.sendFeedback"
+msgstr "Замечания отправлены автору."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.confirmReady"
+msgstr "Материал отправлен на антиплагиат."
+
+msgid "plugins.generic.vestnikRules.precheck.error.empty"
+msgstr "Заполните поле: текст письма или причину."
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.subject"
+msgstr "Замечания по статье: {$title}"
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.body"
+msgstr "Статья «{$title}» в журнале «{$journal}» прошла первичную проверку, и редакция просит внести исправления. Срок - {$days} рабочих дней, до {$deadline} включительно; иначе статья будет отклонена. Исправленную версию пришлите ответом в этом обсуждении."

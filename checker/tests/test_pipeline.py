@@ -125,3 +125,9 @@ def test_model_findings_included(make_docx):
     g = FakeGemini(findings=[{"rule_id": "imrad.structure", "level": "warning", "detail": "нет методов", "location": ""}])
     rep = go(make_docx, gemini=g)
     assert any(x.rule_id == "imrad.structure" for x in rep.findings)
+
+
+def test_findings_carry_rule_source(make_docx):
+    rep = go(make_docx, margins=(2, 2, 2, 1.5))
+    f = [x for x in rep.findings if x.rule_id == "margins"][0]
+    assert f.source == RULES.get("margins").source

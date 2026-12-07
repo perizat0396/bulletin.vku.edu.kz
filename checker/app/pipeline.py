@@ -42,14 +42,14 @@ def run(path: Path, meta: CheckRequestMeta, settings: Settings, ruleset: RuleSet
     except DocxError as exc:
         rule = ruleset.get("file.format")
         finding = Finding(rule_id="file.format", level="critical", message=rule.text["ru"], detail=exc.reason)
-        return _human(ruleset, meta, f"docx:{exc.reason}", [finding])
+        return _human(ruleset, meta, f"docx:{exc.reason}", _with_sources([finding], ruleset))
 
     findings = checks_code.run(doc, ruleset, meta)
     section = refs_parse.extract(doc)
     findings += refs_parse.check(section, ruleset)
 
     if out_of_time():
-        return _human(ruleset, meta, "timeout", findings)
+        return _human(ruleset, meta, "timeout", _with_sources(_sorted(findings), ruleset))
 
     text = anonymize(doc, meta.redact_terms)
     if text is None:
@@ -57,7 +57,7 @@ def run(path: Path, meta: CheckRequestMeta, settings: Settings, ruleset: RuleSet
         offline = GeminiClient(settings.model_copy(update={"gemini_api_key": ""}))
         refs = [refs_lookup.lookup(i, http, offline) for i in (section.items[:MAX_REFERENCES] if section else [])]
         findings += _mismatches(refs, ruleset)
-        rep = _human(ruleset, meta, "no_author_block", _sorted(findings))
+        rep = _human(ruleset, meta, "no_author_block", _with_sources(_sorted(findings), ruleset))
         rep.references = refs
         return rep
 
@@ -86,7 +86,7 @@ def run(path: Path, meta: CheckRequestMeta, settings: Settings, ruleset: RuleSet
     if not complete and reason is None:
         reason = "incomplete"
 
-    findings = _sorted(findings)
+    findings = _with_sources(_sorted(findings), ruleset)
     return Report(
         rules_version=ruleset.version,
         verdict=_verdict(findings, complete),
@@ -107,5 +107,12 @@ def _mismatches(refs: list[RefResult], ruleset: RuleSet) -> list[Finding]:
     return [Finding(rule_id="refs.mismatch", level=rule.level, message=rule.text["ru"], detail=", ".join(bad))]
 
 
-def _sorted(findings: list[Finding]) -> list[Finding]:
+def _sorted(findings: list[Finding], ruleset: RuleSet | None = None) -> list[Finding]:
     return sorted(findings, key=lambda f: _ORDER[f.level])
+
+
+def _with_sources(findings: list[Finding], ruleset: RuleSet) -> list[Finding]:
+    for f in findings:
+        if f.source is None and ruleset.has(f.rule_id):
+            f.source = ruleset.get(f.rule_id).source
+    return findings

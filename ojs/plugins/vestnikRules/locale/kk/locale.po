@@ -496,3 +496,132 @@ msgstr "Журнал хаттары осы тілде келеді: матери
 
 msgid "plugins.generic.vestnikRules.emailLocale.invalid"
 msgstr "Хаттар тілін тізімнен таңдаңыз."
+
+msgid "plugins.generic.vestnikRules.precheck.title"
+msgstr "Автотексеру"
+
+msgid "plugins.generic.vestnikRules.precheck.column"
+msgstr "Автотексеру"
+
+msgid "plugins.generic.vestnikRules.precheck.back"
+msgstr "Материалдар тізіміне"
+
+msgid "plugins.generic.vestnikRules.precheck.hint"
+msgstr "Есепті тек редакторлар көреді. Сіздің әрекетіңізсіз авторға ештеңе жіберілмейді."
+
+msgid "plugins.generic.vestnikRules.precheck.state.none"
+msgstr "іске қосылмаған"
+
+msgid "plugins.generic.vestnikRules.precheck.state.queued"
+msgstr "кезекте"
+
+msgid "plugins.generic.vestnikRules.precheck.state.running"
+msgstr "тексеру жүріп жатыр"
+
+msgid "plugins.generic.vestnikRules.precheck.state.done"
+msgstr "дайын"
+
+msgid "plugins.generic.vestnikRules.precheck.state.failed"
+msgstr "орындалмады"
+
+msgid "plugins.generic.vestnikRules.precheck.state.unavailable"
+msgstr "қызмет қолжетімсіз"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.ready"
+msgstr "Антиплагиатқа жіберуге болады"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.rework"
+msgstr "Түзету қажет"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.human"
+msgstr "Адам қарауы қажет"
+
+msgid "plugins.generic.vestnikRules.precheck.incomplete"
+msgstr "Тексеру толық емес."
+
+msgid "plugins.generic.vestnikRules.precheck.open"
+msgstr "Есепті ашу"
+
+msgid "plugins.generic.vestnikRules.precheck.rerun"
+msgstr "Қайта тексеру"
+
+msgid "plugins.generic.vestnikRules.precheck.confirmReady"
+msgstr "Растау: антиплагиатқа жіберу"
+
+msgid "plugins.generic.vestnikRules.precheck.findings"
+msgstr "Ескертулер"
+
+msgid "plugins.generic.vestnikRules.precheck.noFindings"
+msgstr "Ескертулер жоқ."
+
+msgid "plugins.generic.vestnikRules.precheck.level"
+msgstr "Деңгей"
+
+msgid "plugins.generic.vestnikRules.precheck.finding"
+msgstr "Ескерту"
+
+msgid "plugins.generic.vestnikRules.precheck.level.critical"
+msgstr "маңызды"
+
+msgid "plugins.generic.vestnikRules.precheck.level.warning"
+msgstr "ескерту"
+
+msgid "plugins.generic.vestnikRules.precheck.level.hint"
+msgstr "кеңес"
+
+msgid "plugins.generic.vestnikRules.precheck.dismiss"
+msgstr "Келіспеймін"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissReason"
+msgstr "Себебі"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissed"
+msgstr "Жасырылған ескертулер"
+
+msgid "plugins.generic.vestnikRules.precheck.references"
+msgstr "Дереккөздер"
+
+msgid "plugins.generic.vestnikRules.precheck.refEntry"
+msgstr "Жазба"
+
+msgid "plugins.generic.vestnikRules.precheck.refStatus"
+msgstr "Тексеру"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.found"
+msgstr "табылды"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.unverified"
+msgstr "базалардан табылмады, қолмен тексеріңіз"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.mismatch"
+msgstr "табылғанға сәйкес келмейді"
+
+msgid "plugins.generic.vestnikRules.precheck.draft"
+msgstr "Авторға хат жобасы"
+
+msgid "plugins.generic.vestnikRules.precheck.draftHint"
+msgstr "Мәтінді өңдеңіз. Өрістегі мәтін ғана жіберіледі."
+
+msgid "plugins.generic.vestnikRules.precheck.sendFeedback"
+msgstr "Авторға жіберу"
+
+msgid "plugins.generic.vestnikRules.precheck.saved.rerun"
+msgstr "Тексеру қайта іске қосылды."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.dismiss"
+msgstr "Ескерту жасырылды."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.sendFeedback"
+msgstr "Ескертулер авторға жіберілді."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.confirmReady"
+msgstr "Материал антиплагиатқа жіберілді."
+
+msgid "plugins.generic.vestnikRules.precheck.error.empty"
+msgstr "Өрісті толтырыңыз: хат мәтіні немесе себеп."
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.subject"
+msgstr "Мақала бойынша ескертулер: {$title}"
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.body"
+msgstr "«{$journal}» журналындағы «{$title}» мақаласы бастапқы тексеруден өтті, редакция түзетулер енгізуді сұрайды. Мерзімі - {$days} жұмыс күні, {$deadline} дейін қоса алғанда; әйтпесе мақала қабылданбайды. Түзетілген нұсқаны осы талқылауға жауап ретінде жіберіңіз."

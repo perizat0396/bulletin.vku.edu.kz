@@ -496,3 +496,132 @@ msgstr "Journal emails about submissions, reviews and decisions will come in thi
 
 msgid "plugins.generic.vestnikRules.emailLocale.invalid"
 msgstr "Choose the email language from the list."
+
+msgid "plugins.generic.vestnikRules.precheck.title"
+msgstr "Automatic precheck"
+
+msgid "plugins.generic.vestnikRules.precheck.column"
+msgstr "Precheck"
+
+msgid "plugins.generic.vestnikRules.precheck.back"
+msgstr "Back to the list"
+
+msgid "plugins.generic.vestnikRules.precheck.hint"
+msgstr "Only editors see this report. Nothing is sent to the author without your action."
+
+msgid "plugins.generic.vestnikRules.precheck.state.none"
+msgstr "not run"
+
+msgid "plugins.generic.vestnikRules.precheck.state.queued"
+msgstr "queued"
+
+msgid "plugins.generic.vestnikRules.precheck.state.running"
+msgstr "checking"
+
+msgid "plugins.generic.vestnikRules.precheck.state.done"
+msgstr "done"
+
+msgid "plugins.generic.vestnikRules.precheck.state.failed"
+msgstr "failed"
+
+msgid "plugins.generic.vestnikRules.precheck.state.unavailable"
+msgstr "service unavailable"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.ready"
+msgstr "Ready for plagiarism check"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.rework"
+msgstr "Needs revision"
+
+msgid "plugins.generic.vestnikRules.precheck.verdict.human"
+msgstr "Needs a human look"
+
+msgid "plugins.generic.vestnikRules.precheck.incomplete"
+msgstr "The check is incomplete."
+
+msgid "plugins.generic.vestnikRules.precheck.open"
+msgstr "Open report"
+
+msgid "plugins.generic.vestnikRules.precheck.rerun"
+msgstr "Check again"
+
+msgid "plugins.generic.vestnikRules.precheck.confirmReady"
+msgstr "Confirm: send to plagiarism check"
+
+msgid "plugins.generic.vestnikRules.precheck.findings"
+msgstr "Findings"
+
+msgid "plugins.generic.vestnikRules.precheck.noFindings"
+msgstr "No findings."
+
+msgid "plugins.generic.vestnikRules.precheck.level"
+msgstr "Level"
+
+msgid "plugins.generic.vestnikRules.precheck.finding"
+msgstr "Finding"
+
+msgid "plugins.generic.vestnikRules.precheck.level.critical"
+msgstr "critical"
+
+msgid "plugins.generic.vestnikRules.precheck.level.warning"
+msgstr "warning"
+
+msgid "plugins.generic.vestnikRules.precheck.level.hint"
+msgstr "hint"
+
+msgid "plugins.generic.vestnikRules.precheck.dismiss"
+msgstr "Disagree"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissReason"
+msgstr "Reason"
+
+msgid "plugins.generic.vestnikRules.precheck.dismissed"
+msgstr "Dismissed findings"
+
+msgid "plugins.generic.vestnikRules.precheck.references"
+msgstr "References"
+
+msgid "plugins.generic.vestnikRules.precheck.refEntry"
+msgstr "Entry"
+
+msgid "plugins.generic.vestnikRules.precheck.refStatus"
+msgstr "Check"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.found"
+msgstr "found"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.unverified"
+msgstr "not found in databases, check manually"
+
+msgid "plugins.generic.vestnikRules.precheck.ref.mismatch"
+msgstr "does not match what was found"
+
+msgid "plugins.generic.vestnikRules.precheck.draft"
+msgstr "Draft letter to the author"
+
+msgid "plugins.generic.vestnikRules.precheck.draftHint"
+msgstr "Edit the text. Exactly what is in the box will be sent."
+
+msgid "plugins.generic.vestnikRules.precheck.sendFeedback"
+msgstr "Send to the author"
+
+msgid "plugins.generic.vestnikRules.precheck.saved.rerun"
+msgstr "The check was started again."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.dismiss"
+msgstr "The finding was dismissed."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.sendFeedback"
+msgstr "The comments were sent to the author."
+
+msgid "plugins.generic.vestnikRules.precheck.saved.confirmReady"
+msgstr "The submission was sent to the plagiarism check."
+
+msgid "plugins.generic.vestnikRules.precheck.error.empty"
+msgstr "Fill in the field: the letter text or the reason."
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.subject"
+msgstr "Comments on the article: {$title}"
+
+msgid "plugins.generic.vestnikRules.precheck.feedback.body"
+msgstr "The article "{$title}" in the journal "{$journal}" has passed the initial check, and the editorial office asks you to make corrections. The deadline is {$days} working days, up to and including {$deadline}; otherwise the article will be rejected. Please send the corrected version as a reply in this discussion."
