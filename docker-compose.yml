@@ -73,6 +73,20 @@ services:
     restart: unless-stopped
     logging: *logging
 
+  # Автопроверка статей: разбор DOCX, правила журнала, Gemini. Порт наружу не публикуется,
+  # доступен только из сети compose (http://checker:8000). Данных не хранит.
+  checker:
+    build: ./checker
+    container_name: vestnik_ojs_checker
+    environment:
+      CHECKER_SECRET: ${CHECKER_SECRET}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      MODEL_LIGHT: ${MODEL_LIGHT:-gemini-3.5-flash-lite}
+      MODEL_LIGHT_ALT: ${MODEL_LIGHT_ALT:-gemini-3.1-flash-lite}
+      MODEL_MAIN: ${MODEL_MAIN:-gemini-3.8-flash}
+    restart: unless-stopped
+    logging: *logging
+
   # Планировщик OJS: напоминания рецензентам, отметка просроченных рецензий,
   # очистка временных файлов.
   cron:
