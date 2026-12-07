@@ -260,6 +260,114 @@ class TestPrecheckTool extends CommandLineTool
         echo "{$path}: ok\n";
     }
 
+
+    // ---- D. Secretary buttons over real HTTP ---------------------------------------------
+
+    private const BASE = 'http://localhost';
+
+    private function post(PermissionBrowser $browser, string $path, array $fields): array
+    {
+        $fields['csrfToken'] = $browser->csrfToken();
+        return $browser->post(self::BASE . "/{$path}/ru/precheck/act", $fields, ['X-CSRF-TOKEN: ' . $browser->csrfToken()]);
+    }
+
+    private function notesWith(string $needle): int
+    {
+        return DB::table('notes')->where('contents', 'like', '%' . $needle . '%')->count();
+    }
+
+    private function checkButtons(string $path, string $token): void
+    {
+        $journal = DAORegistry::getDAO('JournalDAO')->getByPath($path);
+        $password = bin2hex(random_bytes(16));
+        $users = [];
+        $groups = ['author' => 'Author', 'chief' => 'Journal editor', 'editor' => 'Section editor', 'other' => 'Section editor'];
+        $prepared = [];
+        foreach ($groups as $role => $group) {
+            $name = "prechkqa_btn{$role}_{$path}_{$token}";
+            $users[$role] = $this->createUser($name, $password, 'Prechk' . ucfirst($role) . $token);
+            $prepared[$role] = $this->assignRole($name, $path, $group);
+        }
+        $browsers = [];
+        foreach (['chief', 'editor', 'other', 'author'] as $role) {
+            $browsers[$role] = new PermissionBrowser(self::BASE);
+            $browsers[$role]->login($path, "prechkqa_btn{$role}_{$path}_{$token}", $password);
+        }
+
+        $id = $this->submissionWithAuthors($journal, $prepared['author'], $users['author'], "Precheck buttons {$token}", true);
+        Repo::stageAssignment()->build($id, $prepared['editor'][2], $users['editor'], false, true);
+        $findings = [
+            ['rule_id' => 'font.family', 'level' => 'critical', 'detail' => 'Arial', 'location' => 'p1'],
+            ['rule_id' => 'abstract.words', 'level' => 'warning', 'detail' => '150', 'location' => 'abstract'],
+        ];
+        $draft = "DRAFT-{$token}: исходный черновик";
+        Repo::submission()->edit(Repo::submission()->get($id), [
+            VestnikRulesPlugin::PRECHECK_STATE => Precheck::STATE_DONE,
+            VestnikRulesPlugin::PRECHECK_REPORT => json_encode(['verdict' => 'rework', 'complete' => true, 'findings' => $findings, 'references' => [], 'feedback_draft' => $draft], JSON_UNESCAPED_UNICODE),
+        ]);
+        $key = \APP\plugins\generic\vestnikRules\PrecheckHandler::findingKey($findings[0]);
+        $status = fn () => Repo::submission()->get($id)->getData(VestnikRulesPlugin::ORIGINALITY_STATUS);
+
+        // D1. Report page: the secretary sees the draft, the author and an unassigned editor do not get the page.
+        [$code, $body] = $browsers['chief']->get(self::BASE . "/{$path}/ru/precheck/index/{$id}");
+        $this->require($code === 200 && str_contains($body, "DRAFT-{$token}"), 'chief must see the report with the draft');
+        [$code, $body] = $browsers['editor']->get(self::BASE . "/{$path}/ru/precheck/index/{$id}");
+        $this->require($code === 200, 'assigned section editor must see the report');
+        foreach (['other', 'author'] as $role) {
+            [$code, $body] = $browsers[$role]->get(self::BASE . "/{$path}/ru/precheck/index/{$id}");
+            $this->require($code !== 200 || !str_contains($body, "DRAFT-{$token}"), "{$role} must not see the report");
+        }
+        $this->require($status() === null && $this->notesWith("DRAFT-{$token}") === 0, 'nothing may reach the author before an editor acts');
+
+        // D2. Role scoping: unassigned editor and author cannot act.
+        foreach (['other', 'author'] as $role) {
+            $this->post($browsers[$role], $path, ['submissionId' => $id, 'action' => 'sendFeedback', 'feedback' => "HACK-{$token}"]);
+            $this->post($browsers[$role], $path, ['submissionId' => $id, 'action' => 'confirmReady']);
+        }
+        $this->require($status() === null && $this->notesWith("HACK-{$token}") === 0, 'unassigned user must not change anything');
+
+        // D3. dismiss: needs a reason and a known key; reason is stored.
+        $this->post($browsers['editor'], $path, ['submissionId' => $id, 'action' => 'dismiss', 'key' => $key, 'reason' => '  ']);
+        $this->require(!Repo::submission()->get($id)->getData(VestnikRulesPlugin::PRECHECK_DISMISSED), 'dismiss without a reason must be refused');
+        $this->post($browsers['editor'], $path, ['submissionId' => $id, 'action' => 'dismiss', 'key' => 'nope', 'reason' => 'r']);
+        $this->require(!Repo::submission()->get($id)->getData(VestnikRulesPlugin::PRECHECK_DISMISSED), 'dismiss of an unknown finding must be refused');
+        $this->post($browsers['editor'], $path, ['submissionId' => $id, 'action' => 'dismiss', 'key' => $key, 'reason' => "Reason-{$token}"]);
+        $stored = json_decode((string) Repo::submission()->get($id)->getData(VestnikRulesPlugin::PRECHECK_DISMISSED), true);
+        $this->require(($stored[$key] ?? null) === "Reason-{$token}", 'dismiss must store the reason');
+        [, $body] = $browsers['editor']->get(self::BASE . "/{$path}/ru/precheck/index/{$id}");
+        $this->require(str_contains($body, "Reason-{$token}"), 'page must show the dismissal reason');
+        $this->require($status() === null, 'dismiss must not touch the status');
+
+        // D4. sendFeedback: empty text refused; the edited text goes out, not the draft.
+        $this->post($browsers['editor'], $path, ['submissionId' => $id, 'action' => 'sendFeedback', 'feedback' => '   ']);
+        $this->require($status() === null, 'empty feedback must be refused');
+        $this->post($browsers['editor'], $path, ['submissionId' => $id, 'action' => 'sendFeedback', 'feedback' => "EDITED-{$token}: правленый текст"]);
+        $this->require($status() === VestnikRulesPlugin::STATUS_FAILED, 'feedback must put the article on rework');
+        $this->require($this->notesWith("EDITED-{$token}") === 1, 'the edited text must reach the author');
+        $this->require($this->notesWith("DRAFT-{$token}") === 0, 'the original draft must not be sent');
+
+        // D5. confirmReady: moves to the plagiarism check.
+        $this->post($browsers['chief'], $path, ['submissionId' => $id, 'action' => 'confirmReady']);
+        $this->require($status() === VestnikRulesPlugin::STATUS_CHECKING, 'confirmReady must start the plagiarism check');
+
+        // D6. rerun: queues the check again.
+        $this->post($browsers['chief'], $path, ['submissionId' => $id, 'action' => 'rerun']);
+        // Страница могла сразу выполнить задание (раннер заданий OJS), поэтому «в очереди» или уже дальше, но не прежний «готово» с чужим отчётом.
+        $rerunState = Repo::submission()->get($id)->getData(VestnikRulesPlugin::PRECHECK_STATE);
+        $this->require(in_array($rerunState, [Precheck::STATE_QUEUED, Precheck::STATE_RUNNING, Precheck::STATE_UNAVAILABLE, Precheck::STATE_FAILED], true), "rerun must restart the check, state is {$rerunState}");
+        $this->require(DB::table('jobs')->where('payload', 'like', '%PrecheckJob%')->exists() || $rerunState !== Precheck::STATE_QUEUED, 'rerun must leave a job or have run it');
+
+        // D7. Without a CSRF token nothing happens.
+        $browsers['chief']->post(self::BASE . "/{$path}/ru/precheck/act", ['submissionId' => $id, 'action' => 'sendFeedback', 'feedback' => "NOCSRF-{$token}"]);
+        $this->require($this->notesWith("NOCSRF-{$token}") === 0, 'a request without CSRF must be ignored');
+
+        // D8. Unavailable state renders without errors.
+        Repo::submission()->edit(Repo::submission()->get($id), [VestnikRulesPlugin::PRECHECK_STATE => Precheck::STATE_UNAVAILABLE]);
+        [$code] = $browsers['chief']->get(self::BASE . "/{$path}/ru/precheck/index/{$id}");
+        $this->require($code === 200, 'unavailable state must render');
+        echo "{$path}: buttons ok\n";
+    }
+
     public function execute()
     {
         $path = $this->argv[0] ?? 'tfm';
@@ -276,6 +384,7 @@ class TestPrecheckTool extends CommandLineTool
         try {
             $this->testClient();
             $this->checkJournal($path, $token);
+            $this->checkButtons($path, $token);
         } catch (Throwable $error) {
             $failure = $error;
             fwrite(STDERR, 'Scenario failed: ' . $error->getMessage() . PHP_EOL);
