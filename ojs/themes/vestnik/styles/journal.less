@@ -1,0 +1,1071 @@
+/**
+ * Главная серии (templates/frontend/pages/indexJournal.tpl и
+ * components/journalProfile.tpl).
+ */
+
+// --- первый экран: описание серии и факты строкой
+.vestnik_hero__lead {
+	max-width: 62ch;
+	margin: 0.5rem 0 1.1rem;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 1.02rem;
+	line-height: 1.6;
+
+	p {
+		margin: 0 0 0.4rem;
+	}
+}
+
+// Факты первого экрана - через точку, без «таблеток».
+.pkp_structure_main .vestnik_hero .vestnik_hero__issn li + li::before {
+	content: "·";
+	margin-right: 0.6rem;
+	opacity: 0.6;
+}
+
+.pkp_structure_main .vestnik_hero .vestnik_hero__issn {
+	gap: 0.25rem 0.6rem;
+}
+
+// Лента орнамента сразу под синей полосой первого экрана.
+.vestnik_ornament.vestnik_ornament--journal {
+	margin: 1.5rem 0 0;
+}
+
+// --- «Как опубликоваться»: заголовок и срок, четыре шага, действия
+.vestnik_publish {
+	margin: 1.75rem 0 2.5rem;
+
+	&__head {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.35rem 2rem;
+		margin-bottom: 1.25rem;
+	}
+
+	.pkp_structure_main & h2,
+	h2 {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		color: #1c315a;
+		font-size: 1.45rem;
+		font-weight: 600;
+	}
+
+	// Срок подачи - самое важное для автора: тёмным, рядом с заголовком.
+	&__deadline {
+		margin: 0;
+		color: #1c315a;
+		font-size: 0.98rem;
+		font-weight: 600;
+	}
+
+	&__steps {
+		display: grid;
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		gap: 1.25rem 2rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		counter-reset: vestnik-step;
+
+		li {
+			counter-increment: vestnik-step;
+			padding-top: 0.85rem;
+			border-top: 2px solid @vestnik-blue;
+
+			&::before {
+				content: counter(vestnik-step, decimal-leading-zero);
+				display: block;
+				margin-bottom: 0.35rem;
+				color: @vestnik-blue;
+				font-size: 0.85rem;
+				font-weight: 700;
+				letter-spacing: 0.04em;
+			}
+		}
+
+		b {
+			display: block;
+			margin-bottom: 0.25rem;
+			color: #1c315a;
+			font-size: 1.05rem;
+		}
+
+		span {
+			color: #4b5870;
+			font-size: 0.92rem;
+			line-height: 1.5;
+		}
+	}
+
+	// Действия под шагами: «Отправить статью» кнопкой, остальное ссылками
+	// (правила для ссылок - в index.less, «.vestnik_journal .vestnik_actions»).
+	.vestnik_journal &__actions.vestnik_actions {
+		margin: 1.5rem 0 0;
+		padding: 0;
+	}
+}
+
+@media (max-width: 991px) {
+	.vestnik_publish__steps {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 479px) {
+	.vestnik_publish__steps {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+// --- паспорт тремя группами
+.vestnik_profile__facts .vestnik_passport__group,
+.pkp_structure_main .vestnik_profile__facts h3.vestnik_passport__group {
+	margin: 1.5rem 0 0.35rem;
+	padding: 0;
+	border: 0;
+	color: #6b7489;
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+}
+
+.vestnik_profile__facts h2 + .vestnik_passport__group {
+	margin-top: 0.5rem;
+}
+
+.vestnik_passport__schedule {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		margin: 0;
+		padding: 0;
+	}
+}
+
+// --- текущий выпуск без обложки: обложка уже на первом экране
+.vestnik_journal_body .current_issue.vestnik_current.vestnik_current--plain .vestnik_current__banner {
+	display: block;
+	grid-template-columns: none;
+}
+
+// --- прошлые выпуски плитками: крупный номер, том и год, PDF
+.vestnik_tiles__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+	gap: 1.75rem 2rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.vestnik_tile {
+	display: flex;
+	flex-direction: column;
+	gap: 0.2rem;
+	margin: 0;
+	padding-top: 0.85rem;
+	border-top: 1px solid @vestnik-rule;
+
+	&__link {
+		display: flex;
+		flex-direction: column;
+		color: #1c315a;
+		text-decoration: none;
+
+		&:hover .vestnik_tile__number,
+		&:focus .vestnik_tile__number {
+			color: @vestnik-blue;
+			text-decoration: underline;
+			text-decoration-thickness: 2px;
+		}
+	}
+
+	&__image {
+		width: 120px;
+		height: auto;
+		margin-bottom: 0.6rem;
+		box-shadow: 0 2px 8px rgba(20, 38, 80, 0.15);
+	}
+
+	&__number {
+		color: #1c315a;
+		font-size: 2.1rem;
+		font-weight: 700;
+		line-height: 1.1;
+		font-variant-numeric: tabular-nums;
+	}
+
+	&__volume {
+		color: #4b5870;
+		font-size: 0.92rem;
+		font-weight: 600;
+	}
+
+	&__title {
+		color: #4b5870;
+		font-size: 0.88rem;
+	}
+
+	&__meta {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 0.45rem;
+		color: #6b7489;
+		font-size: 0.85rem;
+
+		// Точка после элемента: при переносе строка не начинается с точки.
+		> span:not(:last-child)::after {
+			content: "·";
+			margin-left: 0.45rem;
+			color: #a3acbd;
+		}
+	}
+
+	&__pdf {
+		margin-top: 0.25rem;
+		color: @vestnik-blue-dark;
+		font-size: 0.9rem;
+		font-weight: 600;
+		text-decoration: none;
+
+		&::after {
+			content: " \2192";
+		}
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+}
+
+// Серия без выпусков: строка о первом выпуске и сроке подачи.
+.vestnik_issues--empty p {
+	margin: 0 0 0.5rem;
+	color: #33405a;
+
+	a {
+		color: @vestnik-blue-dark;
+		font-weight: 600;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+}
+
+// --- журнал в цифрах: один ряд, переносится по ширине
+.pkp_structure_main .vestnik_journal .vestnik_numbers .vestnik_numbers__list,
+.vestnik_journal .vestnik_numbers .vestnik_numbers__list {
+	display: flex;
+	flex-wrap: wrap;
+	row-gap: 1.25rem;
+
+	li {
+		flex: 0 0 auto;
+		min-width: 7.5rem;
+	}
+}
+
+// Подпись графика и переключатель годов в одну строку.
+.vestnik_chart figcaption {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.25rem 1rem;
+}
+
+.vestnik_chart__year {
+	color: #6b7489;
+	font-weight: 400;
+}
+
+.vestnik_chart__years {
+	display: inline-flex;
+	gap: 0.85rem;
+
+	button {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: @vestnik-blue-dark;
+		font: inherit;
+		font-weight: 400;
+		cursor: pointer;
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+
+		&[aria-pressed="true"] {
+			color: #1c315a;
+			font-weight: 700;
+			text-decoration: underline;
+			text-decoration-thickness: 2px;
+			text-underline-offset: 4px;
+		}
+	}
+}
+
+.vestnik_chart__panel[hidden] {
+	display: none;
+}
+
+// Итоги рассмотрения - одна полоса из трёх частей и подписи под ней.
+.vestnik_review__bar {
+	display: flex;
+	height: 12px;
+	overflow: hidden;
+	margin: 0.35rem 0 0.85rem;
+	border-radius: 6px;
+	background: #e7ecf5;
+}
+
+.vestnik_review__part {
+	height: 100%;
+
+	&--accepted {
+		background: @vestnik-blue;
+	}
+
+	&--declined {
+		background: #c0583a;
+	}
+
+	&--work {
+		background: #a9b6cf;
+	}
+}
+
+.vestnik_review__legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	color: #4b5870;
+	font-size: 0.9rem;
+
+	b {
+		color: #1c315a;
+	}
+}
+
+.vestnik_review__key::before {
+	content: "";
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-right: 0.4rem;
+	border-radius: 2px;
+	vertical-align: 0;
+}
+
+.vestnik_review__key--accepted::before {
+	background: @vestnik-blue;
+}
+
+.vestnik_review__key--declined::before {
+	background: #c0583a;
+}
+
+.vestnik_review__key--work::before {
+	background: #a9b6cf;
+}
+
+// --- контакты: ссылка на карту рядом с адресом
+.vestnik_home_contacts__map {
+	margin-left: 0.5rem;
+	color: @vestnik-blue-dark;
+	font-size: 0.9rem;
+	font-weight: 600;
+	white-space: nowrap;
+
+	&::after {
+		content: " \2197";
+	}
+}
+
+// Зелёная точка «Активный» - только у статуса в первой группе, а не у
+// первой строки каждой группы.
+.vestnik_profile__facts .vestnik_passport__group ~ .vestnik_passport__group + .vestnik_passport__list dd:first-of-type::before {
+	content: none;
+}
+
+.pkp_structure_main .vestnik_profile__facts .vestnik_passport__schedule {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+// Отступ списков ядра (.pkp_structure_main ol) сдвигал шаги вправо от линий.
+.pkp_structure_main .vestnik_publish ol.vestnik_publish__steps,
+.pkp_structure_main .vestnik_tiles ul.vestnik_tiles__list {
+	margin: 0;
+	padding: 0;
+}
+
+// =========================================== Страница выпуска
+// Обложка и сведения прижаты к верху.
+.vestnik_issue_page .current_issue.vestnik_current .vestnik_current__banner {
+	align-items: start;
+	gap: 2rem;
+}
+
+// Описание выпуска было белым (от старой тёмной плашки) и на белом фоне
+// выглядело пустым местом между цифрами и кнопками.
+.vestnik_issue_page .current_issue.vestnik_current .vestnik_current__description {
+	max-width: 65ch;
+	margin: 0 0 1.25rem;
+	color: #4b5870;
+	font-size: 0.95rem;
+
+	a {
+		color: @vestnik-blue-dark;
+	}
+}
+
+.vestnik_issue_page .current_issue.vestnik_current .vestnik_current__stats {
+	margin-bottom: 1.1rem;
+}
+
+// Соседние выпуски под содержанием: слева предыдущий, справа следующий.
+.vestnik_issue_nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 1rem 2rem;
+	margin-top: 2rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid @vestnik-rule;
+
+	a {
+		display: flex;
+		flex-direction: column;
+		color: #1c315a;
+		font-weight: 600;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			color: @vestnik-blue-dark;
+			text-decoration: underline;
+		}
+	}
+
+	span {
+		color: #6b7489;
+		font-size: 0.85rem;
+		font-weight: 400;
+	}
+
+	&__prev span::before {
+		content: "\2190  ";
+	}
+
+	&__next {
+		margin-left: auto;
+		text-align: right;
+
+		span::after {
+			content: "  \2192";
+		}
+	}
+}
+
+// Содержание выпуска без лишних линий: ни черты справа от названия раздела, ни
+// линии под каждой статьёй (под последней она вставала вплотную к линии над
+// соседними выпусками).
+.pkp_structure_main .obj_issue_toc.obj_issue_toc .sections .section.section > h2::after,
+.pkp_structure_main .obj_issue_toc.obj_issue_toc .sections .section.section > h3::after {
+	content: none;
+	display: none;
+}
+
+.obj_issue_toc .obj_article_summary,
+.vestnik_journal_body .obj_issue_toc .obj_article_summary,
+.vestnik_issue_page .current_issue.vestnik_current .obj_issue_toc .obj_article_summary {
+	padding-bottom: 0;
+	border-bottom: 0 !important;
+}
+
+.pkp_structure_main .obj_issue_toc .cmp_article_list > li {
+	margin-bottom: 1.75rem;
+	border: 0;
+}
+
+.pkp_structure_main .obj_issue_toc.obj_issue_toc .sections .section.section + .section > h2,
+.pkp_structure_main .obj_issue_toc.obj_issue_toc .sections .section.section + .section > h3 {
+	margin-top: 2.5rem;
+}
+
+// =========================================== Архив
+// «Статьи» - строки как в результатах поиска, но без номеров: в архиве
+// порядок задают годы, номер строки ничего не значит.
+.vestnik_results.vestnik_results--plain .vestnik_result {
+	padding-left: 0;
+
+	&::before {
+		content: none;
+	}
+}
+
+.pkp_structure_main ol.vestnik_results.vestnik_results--plain,
+.pkp_structure_main ul.vestnik_archive_tiles {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+// «Выпуски» - те же плитки, что на главной серии.
+.pkp_structure_main ul.vestnik_archive_tiles {
+	margin-top: 1.25rem;
+}
+
+// Переход по годам: год и число выпусков или статей за год.
+.vestnik_archive_page__years a span {
+	margin-left: 0.2rem;
+	color: #6b7489;
+	font-size: 0.8em;
+	font-weight: 400;
+}
+
+// Плитки архива шире: в колонке 170 px дата выпуска уходила на вторую
+// строку. Линия над плиткой не нужна - год уже отчёркнут.
+.vestnik_tiles__list.vestnik_archive_tiles {
+	grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+.vestnik_archive_tiles .vestnik_tile {
+	padding-top: 0;
+	border-top: 0;
+}
+
+// «О журнале»: «Политики и правила» тем же списком «ссылка и строка пояснения»,
+// что на страницах «Читателям» и «Библиотекам».
+.vestnik_about_page .vestnik_profile {
+	grid-template-areas: "intro facts" "links facts";
+	grid-template-rows: auto 1fr;
+	row-gap: 2.5rem;
+	margin-bottom: 0;
+	padding-bottom: 0;
+	border-bottom: 0;
+
+	.vestnik_profile__intro { grid-area: intro; }
+	.vestnik_profile__facts { grid-area: facts; }
+	.vestnik_profile__links { grid-area: links; align-self: start; }
+
+	@media (max-width: 991px) {
+		grid-template-areas: "intro" "facts" "links";
+		grid-template-rows: none;
+		row-gap: 2.5rem;
+	}
+}
+
+.pkp_structure_main .vestnik_profile .vestnik_profile__links {
+	margin-top: 0;
+	padding-top: 0;
+	border-top: 0;
+
+	h2 {
+		margin: 0 0 0.6rem;
+		color: inherit;
+		font-size: 1.35rem;
+	}
+
+	li {
+		padding: 0.6rem 0;
+	}
+
+	li > a {
+		font-size: 0.98rem;
+		font-weight: 600;
+	}
+
+	p {
+		font-size: 0.88rem;
+	}
+}
+
+// «Выходные данные»: карточка издания тем же видом, что паспорт на «О журнале»
+// (подпись группы капсом, строки «подпись - значение» с линией).
+.pkp_structure_main .vestnik_imprint {
+	max-width: 52rem;
+	margin: 0 0 1rem;
+
+	h2.vestnik_passport__group {
+		margin: 1.75rem 0 0.35rem;
+		padding: 0;
+		border: 0;
+		color: #6b7489;
+		font-size: 0.8rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		line-height: 1.4;
+		text-transform: uppercase;
+
+		&::before {
+			content: none;
+		}
+	}
+
+	h2.vestnik_passport__group:first-child {
+		margin-top: 0.5rem;
+	}
+
+	.vestnik_passport__list {
+		grid-template-columns: minmax(150px, 0.4fr) minmax(0, 1fr);
+
+		dt,
+		dd {
+			padding: 0.6rem 1rem;
+		}
+	}
+
+	.vestnik_passport__schedule {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		// Строка пункта - как у значения в строке (1.4), а не 1.7 общего
+		// текста: перенесённые пункты иначе расползались.
+		li {
+			margin: 0 0 0.3rem;
+			line-height: 1.4;
+
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	// На телефоне подписи уже, отступы меньше: значения не рвутся по слову.
+	@media (max-width: 575px) {
+		.vestnik_passport__list {
+			grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);
+
+			dt,
+			dd {
+				padding: 0.55rem 0.4rem;
+			}
+		}
+	}
+}
+
+// «Все выходные данные →» под паспортом.
+.vestnik_profile__facts .vestnik_profile__all {
+	margin-top: 1.1rem;
+}
+
+// «Другие страницы раздела» на страницах политик - тем же простым списком, что
+// «Политики и правила» на «О журнале», а не карточками со стрелкой.
+.pkp_structure_main .vestnik_policy_page .vestnik_related,
+.pkp_structure_main .vestnik_privacy_page .vestnik_related,
+.pkp_structure_main .vestnik_contact_page .vestnik_related,
+.pkp_structure_main .vestnik_masthead_page .vestnik_related,
+.pkp_structure_main .vestnik_announcements_page .vestnik_related,
+.pkp_structure_main .vestnik_announcement_full .vestnik_related {
+	max-width: 52rem;
+	margin-top: 2.75rem;
+	padding-top: 0;
+	border-top: 0;
+
+	h2 {
+		margin: 0 0 0.6rem;
+		color: inherit;
+		font-size: 1.35rem;
+	}
+
+	ul {
+		display: block;
+		margin: 0;
+		padding: 0;
+	}
+
+	li {
+		padding: 0.6rem 0;
+		border-bottom: 1px solid @vestnik-rule;
+	}
+
+	a {
+		display: inline;
+		min-height: 0;
+		height: auto;
+		padding: 0;
+		border: 0;
+		border-radius: 0;
+		background: none;
+		color: @vestnik-blue-dark;
+		font-size: 0.98rem;
+		font-weight: 600;
+		line-height: 1.35;
+		text-decoration: none;
+
+		&::after {
+			content: none;
+		}
+
+		&:hover,
+		&:focus {
+			background: none;
+			text-decoration: underline;
+		}
+	}
+}
+
+// Вводная строка над карточкой «Открытого доступа» - как описание под названием
+// на «О журнале»: серым, в ширину карточки.
+.pkp_structure_main .vestnik_policy_page > .vestnik_policy_lead,
+.pkp_structure_main .vestnik_privacy_page > .vestnik_policy_lead,
+.pkp_structure_main .vestnik_contact_page > .vestnik_policy_lead,
+.pkp_structure_main .vestnik_masthead_page > .vestnik_policy_lead,
+.pkp_structure_content.has_vestnik_aside .pkp_structure_main .page > p.vestnik_policy_lead {
+	max-width: 52rem;
+	margin: 0 0 1.5rem;
+	color: #59667c;
+	font-size: 1rem;
+	line-height: 1.7;
+}
+
+.pkp_structure_main .vestnik_privacy_page > .vestnik_policy_lead p {
+	margin: 0 0 0.6rem;
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+}
+
+// Редакционная коллегия: роли группами, как паспорт; человек - строка с
+// линией: слева имя и степень, справа место работы, город, ORCID.
+.pkp_structure_main .vestnik_people {
+	.vestnik_people__list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.vestnik_people__item {
+		display: grid;
+		grid-template-columns: minmax(150px, 0.4fr) minmax(0, 1fr);
+		gap: 0.2rem 1rem;
+		margin: 0;
+		padding: 0.6rem 1rem;
+		border-bottom: 1px solid @vestnik-rule;
+		font-size: 0.88rem;
+		line-height: 1.45;
+	}
+
+	.vestnik_people__who,
+	.vestnik_people__where {
+		display: flex;
+		flex-direction: column;
+		gap: 0.1rem;
+	}
+
+	.vestnik_people__name {
+		color: #1c315a;
+		font-weight: 600;
+	}
+
+	.vestnik_people__degree,
+	.vestnik_people__note {
+		color: #637086;
+	}
+
+	.vestnik_people__where {
+		color: #2e3749;
+
+		a {
+			align-self: flex-start;
+		}
+	}
+
+	.vestnik_people__note {
+		max-width: none;
+		margin: 0 0 0.35rem;
+		font-size: 0.88rem;
+	}
+
+	@media (max-width: 575px) {
+		.vestnik_people__item {
+			grid-template-columns: minmax(0, 1fr);
+			padding: 0.6rem 0.4rem;
+		}
+	}
+}
+
+// Текст редакционной истории из настроек журнала - под списком, в ширину
+// карточки.
+.pkp_structure_main .vestnik_masthead_page__history {
+	max-width: 52rem;
+	margin-top: 1.5rem;
+	line-height: 1.65;
+}
+
+// Текстовые страницы политик (этика, рецензирование, как подать статью,
+// инструкция рецензенту) - в общем виде с карточками: вводный абзац серым,
+// текст, оглавление и «Другие страницы раздела» в одну ширину 52rem.
+.pkp_structure_main .vestnik_policy_page,
+.pkp_structure_content.has_vestnik_aside .pkp_structure_main .page.vestnik_policy_page {
+	> p,
+	> ul,
+	> ol,
+	> h2,
+	> h3,
+	> table,
+	> blockquote {
+		max-width: 52rem;
+	}
+
+	> h1 + p {
+		margin: 0 0 1.5rem;
+		color: #59667c;
+		font-size: 1rem;
+		line-height: 1.7;
+	}
+}
+
+// Разделы текстовых страниц политик пронумерованы: «1. Обязанности редакторов».
+.pkp_structure_main .vestnik_policy_page {
+	counter-reset: vestnik-section;
+
+	> h2:not(:only-of-type) {
+		counter-increment: vestnik-section;
+
+		&::before {
+			content: counter(vestnik-section) ". ";
+		}
+	}
+}
+
+// «Отправка материалов»: вход или подача под вводной строкой - одна
+// кнопка и ссылка рядом, без плашки.
+.pkp_structure_main .vestnik_submit_buttons {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.9rem 1.4rem;
+	margin: 0 0 2rem;
+
+	a {
+		font-weight: 600;
+	}
+
+	a.vestnik_submit_buttons__primary {
+		display: inline-block;
+		padding: 0.65rem 1.1rem;
+		border-radius: 3px;
+		background: @vestnik-blue-dark;
+		color: #fff;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			background: @vestnik-blue;
+			color: #fff;
+		}
+	}
+}
+
+// Объявления - список и объявление целиком - в общем виде страниц: одна колонка
+// 52rem, дата словами подписью капсом (как группы паспорта), заголовок цветом
+// заголовков, краткий текст серым, «Читать полностью» ссылкой со стрелкой.
+.pkp_structure_main .vestnik_announcements_page,
+.pkp_structure_main .vestnik_announcement_full {
+	> p,
+	> ul,
+	> .vestnik_announcements__intro,
+	> .vestnik_announcement_full__text,
+	> .vestnik_announcement_full__others,
+	> .vestnik_related {
+		max-width: 52rem;
+	}
+}
+
+// Краткий текст под заголовком объявления - серой вводной строкой, как на
+// страницах политик.
+.pkp_structure_main .vestnik_announcement_full > .vestnik_policy_lead {
+	max-width: 52rem;
+	margin: 0 0 1.5rem;
+	color: #59667c;
+	line-height: 1.7;
+
+	p {
+		margin: 0 0 0.6rem;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+	}
+}
+
+// «Другие объявления» - тем же списком с датой слева, заголовки мельче.
+.pkp_structure_main .vestnik_announcement_full__others {
+	margin-top: 2.75rem;
+
+	> h2 {
+		margin: 0 0 0.6rem;
+		font-size: 1.35rem;
+	}
+
+	.vestnik_announcements {
+		margin: 0;
+		max-width: none;
+
+		> li {
+			padding: 1rem 0;
+		}
+
+		h3 {
+			margin: 0;
+			font-family: @vestnik-font;
+			font-size: 1.05rem;
+			font-weight: 600;
+			line-height: 1.35;
+
+			a {
+				color: #1c315a;
+				text-decoration: none;
+
+				&:hover,
+				&:focus {
+					color: @vestnik-blue;
+					text-decoration: underline;
+				}
+			}
+		}
+	}
+}
+
+// Перебивает «списки во всю ширину» страниц с боковой колонкой.
+.pkp_structure_content .pkp_structure_main .page > ul.vestnik_announcements {
+	max-width: 52rem;
+}
+
+.pkp_structure_main .vestnik_announcements {
+	margin: 0.5rem 0 0;
+	padding: 0;
+	list-style: none;
+
+	> li {
+		margin: 0;
+		padding: 1.6rem 0;
+		border-top: 1px solid @vestnik-rule;
+
+		&:last-child {
+			border-bottom: 1px solid @vestnik-rule;
+		}
+	}
+
+	h2 {
+		margin: 0 0 0.55rem;
+		font-family: @vestnik-font;
+		font-size: 1.3rem;
+		font-weight: 600;
+		line-height: 1.3;
+
+		a {
+			color: #1c315a;
+			text-decoration: none;
+
+			&:hover,
+			&:focus {
+				color: @vestnik-blue;
+				text-decoration: underline;
+			}
+		}
+	}
+}
+
+// На широком экране дата - отдельной колонкой слева, как в ленте новостей;
+// на телефоне - подписью над заголовком.
+@media (min-width: 768px) {
+	.pkp_structure_main .vestnik_announcements__item {
+		display: grid;
+		grid-template-columns: 9rem minmax(0, 1fr);
+		column-gap: 2rem;
+
+		> * {
+			grid-column: 2;
+		}
+
+		> .vestnik_announcements__date {
+			grid-column: 1;
+			grid-row: 1 / span 3;
+			margin: 0;
+			padding-top: 0.35rem;
+			white-space: nowrap;
+		}
+	}
+
+	// Казахская дата длиннее («2026 жылғы 30 желтоқсан» - до 202 px против
+	// 140 px у русской и английской): колонка шире, дата одной строкой.
+	.pkp_structure_main .vestnik_announcements__item:lang(kk) {
+		grid-template-columns: 13rem minmax(0, 1fr);
+	}
+}
+
+.pkp_structure_main .vestnik_announcements__date {
+	margin: 0 0 0.45rem;
+	color: #5d6b84;
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.pkp_structure_main .vestnik_announcements__summary {
+	color: #3b475c;
+	line-height: 1.65;
+
+	p {
+		margin: 0 0 0.6rem;
+	}
+}
+
+.pkp_structure_main .vestnik_announcements__more {
+	display: inline-block;
+	margin-top: 0.35rem;
+	font-weight: 600;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+}
+
+.pkp_structure_main .vestnik_announcements__empty {
+	color: #5d6b84;
+}
+
+.pkp_structure_main .vestnik_announcement_full {
+	> h1 {
+		margin-top: 0;
+	}
+
+	&__text {
+		line-height: 1.7;
+	}
+
+	.obj_announcement_full_image {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin: 0 0 1.5rem;
+	}
+}

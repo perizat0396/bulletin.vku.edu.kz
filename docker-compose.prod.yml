@@ -1,0 +1,43 @@
+# Вестник ВКУ имени С. Аманжолова - сервер: HTTPS через обратный прокси.
+
+services:
+  proxy:
+    image: caddy:2.8.4-alpine
+    container_name: vestnik_ojs_proxy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?SITE_DOMAIN не задан в .env}
+      ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL не задан в .env}
+    volumes:
+      - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      # Сертификаты и ключи Let's Encrypt: без тома при каждом пересоздании
+      # контейнера запрашивались бы заново и упёрлись бы в лимиты.
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - ojs
+    restart: unless-stopped
+    # Как у остальных контейнеров (x-logging в docker-compose.yml): якоря
+    # YAML между файлами не работают.
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  ojs:
+    ports: !reset []
+    volumes:
+      - ./docker/apache-proxy.conf:/etc/apache2/conf-enabled/zz-proxy.conf:ro
+
+  # Перехватчик почты на сервере не нужен: запускается только по профилю
+  # (docker compose --profile local-mail ...), если понадобится для проверки.
+  mail:
+    profiles: ["local-mail"]
+
+volumes:
+  caddy-data:
+  caddy-config:

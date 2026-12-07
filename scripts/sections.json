@@ -1,0 +1,300 @@
+{
+ "journalPath": "vestnik",
+ "series": [
+  {
+   "code": "TFM",
+   "path": "tfm",
+   "title": {
+    "ru": "Технические и физико-математические науки",
+    "kk": "Техникалық және физика-математика ғылымдары",
+    "en": "Technical and Physical-Mathematical Sciences"
+   },
+   "sections": [
+    {
+     "abbrev": "TFM1",
+     "title": {
+      "ru": "Теория вероятностей, математическое моделирование, вычислительная математика",
+      "kk": "Ықтималдықтар теориясы, математикалық модельдеу, есептеу математикасы",
+      "en": "Probability theory, mathematical modeling, computational mathematics"
+     }
+    },
+    {
+     "abbrev": "TFM2",
+     "title": {
+      "ru": "Теоретическая и экспериментальная физика, астрофизика, квантовая механика",
+      "kk": "Теориялық және эксперименттік физика, астрофизика, кванттық механика",
+      "en": "Theoretical and experimental physics, astrophysics, quantum mechanics"
+     }
+    },
+    {
+     "abbrev": "TFM3",
+     "title": {
+      "ru": "Искусственный интеллект, машинное обучение, большие данные, кибербезопасность",
+      "kk": "Жасанды интеллект, машиналық оқыту, үлкен деректер, киберқауіпсіздік",
+      "en": "Artificial intelligence, machine learning, big data, cybersecurity"
+     }
+    },
+    {
+     "abbrev": "TFM4",
+     "title": {
+      "ru": "Системы управления, промышленная автоматизация, интеллектуальные системы",
+      "kk": "Басқару жүйелері, өнеркәсіптік автоматтандыру, зияткерлік жүйелер",
+      "en": "Control systems, industrial automation, intelligent systems"
+     }
+    },
+    {
+     "abbrev": "TFM5",
+     "title": {
+      "ru": "Возобновляемые источники энергии, энергосбережение, электроэнергетика",
+      "kk": "Жаңартылатын энергия көздері, энергия үнемдеу, электр энергетикасы",
+      "en": "Renewable energy, energy efficiency, electric power engineering"
+     }
+    },
+    {
+     "abbrev": "TFM6",
+     "title": {
+      "ru": "Новые материалы, технологии обработки, конструирование",
+      "kk": "Жаңа материалдар, өңдеу технологиялары, жобалау және конструирлеу",
+      "en": "Advanced materials, processing technologies, engineering design"
+     }
+    }
+   ]
+  },
+  {
+   "code": "NAT",
+   "path": "nat",
+   "title": {
+    "ru": "Естественные науки",
+    "kk": "Жаратылыстану ғылымдары",
+    "en": "Natural Sciences"
+   },
+   "sections": [
+    {
+     "abbrev": "NAT1",
+     "title": {
+      "ru": "Ботаника, зоология, экология, биоразнообразие",
+      "kk": "Ботаника, зоология, экология, биоалуантүрлілік",
+      "en": "Botany, zoology, ecology, biodiversity"
+     }
+    },
+    {
+     "abbrev": "NAT2",
+     "title": {
+      "ru": "Органическая, неорганическая, аналитическая и физическая химия",
+      "kk": "Органикалық, бейорганикалық, аналитикалық және физикалық химия",
+      "en": "Organic, inorganic, analytical and physical chemistry"
+     }
+    },
+    {
+     "abbrev": "NAT3",
+     "title": {
+      "ru": "Физическая география, геоморфология, климатология",
+      "kk": "Физикалық география, геоморфология, климатология",
+      "en": "Physical geography, geomorphology, climatology"
+     }
+    },
+    {
+     "abbrev": "NAT4",
+     "title": {
+      "ru": "Геология, гидрология, почвоведение",
+      "kk": "Геология, гидрология, топырақтану",
+      "en": "Geology, hydrology, soil science"
+     }
+    },
+    {
+     "abbrev": "NAT5",
+     "title": {
+      "ru": "Экологический мониторинг, природопользование",
+      "kk": "Экологиялық мониторинг, табиғатты пайдалану",
+      "en": "Environmental monitoring, natural resource management"
+     }
+    },
+    {
+     "abbrev": "NAT6",
+     "title": {
+      "ru": "Молекулярная биология, генетика, биоинженерия",
+      "kk": "Молекулалық биология, генетика, биоинженерия",
+      "en": "Molecular biology, genetics, bioengineering"
+     }
+    }
+   ]
+  },
+  {
+   "code": "PP",
+   "path": "pp",
+   "title": {
+    "ru": "Психолого-педагогические науки",
+    "kk": "Психологиялық-педагогикалық ғылымдар",
+    "en": "Psychological and Pedagogical Sciences"
+   },
+   "sections": [
+    {
+     "abbrev": "PP1",
+     "title": {
+      "ru": "Теория и методика обучения, педагогические технологии",
+      "kk": "Оқыту теориясы мен әдістемесі, педагогикалық технологиялар",
+      "en": "Theory and methodology of education, pedagogical technologies"
+     }
+    },
+    {
+     "abbrev": "PP2",
+     "title": {
+      "ru": "Когнитивная психология, психология развития",
+      "kk": "Когнитивтік психология, даму психологиясы",
+      "en": "Cognitive psychology, developmental psychology"
+     }
+    },
+    {
+     "abbrev": "PP3",
+     "title": {
+      "ru": "Психология обучения и воспитания",
+      "kk": "Оқыту және тәрбие психологиясы",
+      "en": "Psychology of teaching and learning"
+     }
+    },
+    {
+     "abbrev": "PP4",
+     "title": {
+      "ru": "Методики преподавания различных дисциплин",
+      "kk": "Әртүрлі пәндерді оқыту әдістемелері",
+      "en": "Methods of teaching various academic disciplines"
+     }
+    },
+    {
+     "abbrev": "PP5",
+     "title": {
+      "ru": "Цифровые технологии, онлайн-обучение",
+      "kk": "Цифрлық технологиялар, онлайн оқыту",
+      "en": "Digital technologies and online education"
+     }
+    },
+    {
+     "abbrev": "PP6",
+     "title": {
+      "ru": "Инклюзивное образование, коррекционная педагогика",
+      "kk": "Инклюзивті білім беру, түзету педагогикасы",
+      "en": "Inclusive education, special and corrective pedagogy"
+     }
+    }
+   ]
+  },
+  {
+   "code": "SH",
+   "path": "sh",
+   "title": {
+    "ru": "Социально-гуманитарные науки",
+    "kk": "Әлеуметтік-гуманитарлық ғылымдар",
+    "en": "Social and Humanities Sciences"
+   },
+   "sections": [
+    {
+     "abbrev": "SH1",
+     "title": {
+      "ru": "Всеобщая история, история Казахстана, археология",
+      "kk": "Жалпы тарих, Қазақстан тарихы, археология",
+      "en": "World history, history of Kazakhstan, archaeology"
+     }
+    },
+    {
+     "abbrev": "SH2",
+     "title": {
+      "ru": "Литературоведение, языкознание, лингвистика",
+      "kk": "Әдебиеттану, тіл білімі, лингвистика",
+      "en": "Literary studies, linguistics, philology"
+     }
+    },
+    {
+     "abbrev": "SH3",
+     "title": {
+      "ru": "История философии, этика, эстетика",
+      "kk": "Философия тарихы, этика, эстетика",
+      "en": "History of philosophy, ethics, aesthetics"
+     }
+    },
+    {
+     "abbrev": "SH4",
+     "title": {
+      "ru": "Социальные процессы, социальная структура",
+      "kk": "Әлеуметтік үдерістер, қоғамның әлеуметтік құрылымы",
+      "en": "Social processes, social structure of society"
+     }
+    },
+    {
+     "abbrev": "SH5",
+     "title": {
+      "ru": "Теория культуры, культурное наследие",
+      "kk": "Мәдениет теориясы, мәдени мұра",
+      "en": "Cultural theory, cultural heritage studies"
+     }
+    },
+    {
+     "abbrev": "SH6",
+     "title": {
+      "ru": "Политические системы, международные отношения",
+      "kk": "Саяси жүйелер, халықаралық қатынастар",
+      "en": "Political systems, international relations"
+     }
+    }
+   ]
+  },
+  {
+   "code": "EL",
+   "path": "el",
+   "title": {
+    "ru": "Экономические и юридические науки",
+    "kk": "Экономикалық және заң ғылымдары",
+    "en": "Economic and Legal Sciences"
+   },
+   "sections": [
+    {
+     "abbrev": "EL1",
+     "title": {
+      "ru": "Макроэкономика, микроэкономика, экономический анализ",
+      "kk": "Макроэкономика, микроэкономика, экономикалық талдау",
+      "en": "Macroeconomics, microeconomics, economic analysis"
+     }
+    },
+    {
+     "abbrev": "EL2",
+     "title": {
+      "ru": "Управление организацией, стратегический менеджмент",
+      "kk": "Ұйымдарды басқару, стратегиялық менеджмент",
+      "en": "Organizational management, strategic management"
+     }
+    },
+    {
+     "abbrev": "EL3",
+     "title": {
+      "ru": "Банковское дело, страхование, инвестиции",
+      "kk": "Банк ісі, сақтандыру, инвестициялар",
+      "en": "Banking, insurance, investments"
+     }
+    },
+    {
+     "abbrev": "EL4",
+     "title": {
+      "ru": "Гражданское, уголовное, административное право",
+      "kk": "Азаматтық, қылмыстық және әкімшілік құқық",
+      "en": "Civil, criminal and administrative law"
+     }
+    },
+    {
+     "abbrev": "EL5",
+     "title": {
+      "ru": "Финансовый и управленческий учет, аудит",
+      "kk": "Қаржылық және басқарушылық есеп, аудит",
+      "en": "Financial and managerial accounting, auditing"
+     }
+    },
+    {
+     "abbrev": "EL6",
+     "title": {
+      "ru": "Экономика регионов, пространственное развитие",
+      "kk": "Аймақтық экономика, кеңістіктік даму",
+      "en": "Regional economics, spatial development"
+     }
+    }
+   ]
+  }
+ ]
+}

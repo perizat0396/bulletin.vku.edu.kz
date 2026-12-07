@@ -1,0 +1,41 @@
+/**
+ * Ширина страницы на ПК.
+ */
+
+@vestnik-wide-from: 1200px;
+@vestnik-wide-max: 1600px;
+@vestnik-wide-gutter: ~"clamp(1.25rem, 1.5vw, 6rem)";
+
+@media (min-width: @vestnik-wide-from) {
+	// Служебная полоса, шапка, содержимое и подвал - по одним краям.
+	.vestnik_topbar__inner,
+	.pkp_head_wrapper,
+	.has_site_logo .pkp_head_wrapper,
+	.pkp_structure_content,
+	.pkp_structure_footer {
+		width: ~"calc(100% - 2 * @{vestnik-wide-gutter})";
+		max-width: @vestnik-wide-max;
+	}
+
+	// Боковая колонка чуть шире: длинные названия статей в «Самых читаемых»
+	// переносились на 4-5 строк.
+	.pkp_structure_content.has_vestnik_aside {
+		grid-template-columns: minmax(0, 1fr) 340px;
+	}
+
+	.vestnik_journal_layout {
+		grid-template-columns: minmax(0, 1fr) 340px;
+	}
+
+	// Ограничения ширины отдельных страниц были подобраны под 1160 px и на
+	// широкой странице оставляли пустоту справа от содержимого.
+	.vestnik_search_page,
+	.vestnik_about_page,
+	.vestnik_masthead_page,
+	.vestnik_archive_page,
+	.vestnik_issue_page,
+	.vestnik_journal_body,
+	.page_article {
+		max-width: none;
+	}
+}

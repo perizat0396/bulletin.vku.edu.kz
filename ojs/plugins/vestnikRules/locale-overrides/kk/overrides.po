@@ -1,0 +1,1469 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Исправления перевода ядра OJS. В ядре «Аты» (только имя) и «Қосылу»
+# («подключение») вместо места работы.
+msgid "user.name"
+msgstr "Аты-жөні"
+
+msgid "user.affiliation"
+msgstr "Ұйым"
+
+# В ядре «Берілген аты» (дословно «данное имя»).
+msgid "user.givenName"
+msgstr "Аты"
+
+# В ядре «Нөмір» (номер), из-за чего выходило «Нөмір 2 № 1».
+msgid "issue.vol"
+msgstr "Том"
+
+# Редакциялық тарих: в казахском переводе ядра этих строк нет, на странице
+# выводились ключи вида ##common.editorialHistory##.
+msgid "common.editorialHistory"
+msgstr "Редакциялық тарих"
+
+msgid "common.editorialHistory.page"
+msgstr "Редакциялық тарих"
+
+msgid "common.editorialHistory.page.description"
+msgstr "Бұл бөлімде редакцияның бұрынғы мүшелері көрсетілген."
+
+msgid "common.editorialHistory.page.orcidLink"
+msgstr "{$name} ORCID профилін қарау"
+
+msgid "about.editorialMasthead.linkToEditorialHistory"
+msgstr "<a href=\"{$url}\">Редакциялық тарихты</a> қарау"
+
+msgid "common.fromUntil"
+msgstr "{$from} - {$until}"
+
+
+# Заголовок страницы чтения PDF: «қаралуда» значит «на рассмотрении».
+msgid "article.pageTitle"
+msgstr "Қарау: «{$title}»"
+
+# У модуля цитирования ядра нет казахского перевода: на странице статьи
+# вместо названий стилей и форматов выводились ключи вида ##...##.
+msgid "plugins.generic.citationStyleLanguage.style.apa"
+msgstr "APA"
+
+msgid "plugins.generic.citationStyleLanguage.style.ama"
+msgstr "AMA"
+
+msgid "plugins.generic.citationStyleLanguage.style.ieee"
+msgstr "IEEE"
+
+msgid "plugins.generic.citationStyleLanguage.style.vancouver"
+msgstr "Vancouver"
+
+msgid "plugins.generic.citationStyleLanguage.download.bibtex"
+msgstr "BibTeX"
+
+msgid "plugins.generic.citationStyleLanguage.download.ris"
+msgstr "Endnote/Zotero/Mendeley (RIS)"
+
+msgid "plugins.generic.citationStyleLanguage.style.acm-sig-proceedings"
+msgstr "ACM"
+
+msgid "plugins.generic.citationStyleLanguage.style.acs-nano"
+msgstr "ACS"
+
+msgid "plugins.generic.citationStyleLanguage.style.associacao-brasileira-de-normas-tecnicas"
+msgstr "ABNT"
+
+msgid "plugins.generic.citationStyleLanguage.style.chicago-author-date"
+msgstr "Chicago"
+
+msgid "plugins.generic.citationStyleLanguage.style.harvard-cite-them-right"
+msgstr "Harvard"
+
+msgid "plugins.generic.citationStyleLanguage.style.modern-language-association"
+msgstr "MLA"
+
+msgid "plugins.generic.citationStyleLanguage.style.turabian-fullnote-bibliography"
+msgstr "Turabian"
+
+# Страница подтверждения почты: в казахском переводе OJS строки нет.
+msgid "user.login.activate.description"
+msgstr "Есептік жазбаңызды растап, іске қосыңыз"
+
+# Сайт параметрлері > ORCID: OJS қазақ аудармасында бұл жолдар жоқ.
+msgid "orcid.manager.siteWide.orcidCustomRedirectBaseUrl"
+msgstr "ORCID-тен қайтарудың өз базалық мекенжайы"
+
+msgid "orcid.manager.siteWide.orcidCustomRedirectBaseUrl.description"
+msgstr "orcid.org-тан қайтару мекенжайлары құрылатын базалық мекенжай. Сайт сырттан base_url-дан басқа мекенжаймен ашылса ғана қажет (мысалы, прокси арқылы). Жоғарыдағы жалпы ORCID параметрлері қосылмаса да, бүкіл сайтқа әсер етеді. Әдетте өріс бос."
+
+# Кабинет редакции: строки, которых нет в казахском переводе OJS 3.5.0-6.
+
+msgid "common.details"
+msgstr "Толығырақ"
+
+msgid "common.downloadReport"
+msgstr "Есепті жүктеп алу"
+
+msgid "common.editorialMasthead"
+msgstr "Редакция құрамы"
+
+msgid "common.emailTemplates"
+msgstr "Хат үлгілері"
+
+msgid "common.formatting"
+msgstr "Пішімдеу"
+
+msgid "common.highlights"
+msgstr "Ерекшеленген материалдар"
+
+msgid "common.searchPhrase"
+msgstr "Іздеу тіркесі"
+
+msgid "common.showingSteps"
+msgstr "{$current}/{$total} қадам"
+
+msgid "dashboard.startNewSubmission"
+msgstr "Жаңа материал жіберуді бастау"
+
+msgid "default.groups.name.editorialBoardMember"
+msgstr "Редакциялық алқа мүшесі"
+
+msgid "default.submission.step.beforeYouBegin"
+msgstr "<p>«{$contextName}» журналына материал жібергеніңізге рахмет. Сізден файлдарды жүктеу, тең авторларды көрсету және атауы мен аңдатпасы сияқты мәліметтерді беру сұралады.</p><p>Егер әлі оқымаған болсаңыз, <a href=\"{$submissionGuidelinesUrl}\" target=\"_blank\">материал жіберу ережелерімен</a> танысыңыз. Редакторларымыз жұмысыңызды бағалай алуы үшін нысандарды толтырғанда мүмкіндігінше толық мәлімет беріңіз.</p><p>Бастағаннан кейін материалды сақтап, кейін оған қайта оралуға болады. Жіберер алдында барлық мәліметті қарап, түзете аласыз.</p>"
+
+msgid "default.submission.step.contributors"
+msgstr "<p>Осы материалдың барлық авторлары туралы мәлімет қосыңыз. Мұнда қосылған қатысушыларға материалдың жіберілгені туралы растау хаты және осы материал бойынша қабылданған барлық редакциялық шешімдердің көшірмесі электрондық поштамен жіберіледі.</p><p>Егер қатысушымен электрондық пошта арқылы байланысу мүмкін болмаса (ол жасырын қалуы керек немесе оның поштасы жоқ болса), ойдан шығарылған мекенжай енгізбеңіз. Ол туралы мәліметті жіберудің келесі қадамында редакторға хабарламада көрсете аласыз.</p>"
+
+msgid "default.submission.step.details"
+msgstr "<p>Жүйеде материалыңызбен жұмыс істеуге көмектесу үшін келесі мәліметтерді көрсетіңіз.</p>"
+
+msgid "default.submission.step.forTheEditors"
+msgstr "<p>Редакцияға материалыңызбен жұмыс істеуге көмектесу үшін келесі мәліметтерді көрсетіңіз.</p><p>Метадеректерді енгізгенде материалмен жұмыс істейтін маманға ең пайдалы деп ойлайтын мәліметтерді беріңіз. Бұл мәліметтерді жарияланғанға дейін өзгертуге болады.</p>"
+
+msgid "default.submission.step.review"
+msgstr "<p>Жіберуді аяқтамас бұрын енгізген мәліметтеріңізді қарап шығыңыз. Әр бөлімнің жоғарғы жағындағы өңдеу батырмасын басып, кез келген мәліметті өзгерте аласыз.</p><p>Жіберуді аяқтағаннан кейін материалды редакция мүшелерінің бірі қарайды. Енгізген мәліметтердің барынша дәл екеніне көз жеткізіңіз.</p>"
+
+msgid "default.submission.step.reviewerSuggestions"
+msgstr "<p>Материал жібергенде бірнеше әлеуетті рецензентті ұсына аласыз. Бұл рецензиялауды жеделдетіп, редакцияға пайдалы мәлімет беруі мүмкін. Өз саласыңыздың мамандарын және жұмысыңызбен мүдделер қақтығысы жоқ рецензенттерді таңдаңыз. Бұл мүмкіндік рецензиялауды жақсартуға және авторлар мен редакция арасындағы жұмысты тиімдірек етуге арналған.</p>"
+
+msgid "default.submission.step.uploadFiles"
+msgstr "<p>Редакцияға материалыңызды бағалау үшін қажет болуы мүмкін барлық файлдарды жүктеңіз. Негізгі жұмыстан бөлек, редакторларға пайдалы болса, деректер жиынтығын, мүдделер қақтығысы туралы мәлімдемені немесе басқа қосымша файлдарды жіберуге болады.</p>"
+
+msgid "doi.manager.settings.doiSuffix.custom"
+msgstr "DOI жұрнағының өз үлгісі"
+
+msgid "doi.manager.settings.doiSuffixManual"
+msgstr "Жоқ - жұрнақтарды <a href=\"{$doiManagementUrl}\">DOI басқару бетінде</a> қолмен енгізу керек, олар автоматты түрде жасалмайды"
+
+msgid "doi.manager.settings.doiSuffixUserDefined"
+msgstr "Өз үлгісі (ұсынылмайды)"
+
+msgid "doi.manager.settings.galleysWithDescription"
+msgstr "Мақала нұсқалары, мысалы жарияланған PDF"
+
+msgid "editor.review.logResponse"
+msgstr "Жауапты тіркеу"
+
+msgid "editor.review.logResponse.form.detail"
+msgstr "Рецензенттің атынан жауапты тіркеу"
+
+msgid "editor.review.logResponse.form.option.accepted"
+msgstr "Рецензент рецензиялауға шақыруды қабылдады"
+
+msgid "editor.review.logResponse.form.option.declined"
+msgstr "Рецензент рецензиялауға шақырудан бас тартты"
+
+msgid "editor.review.logResponse.form.subDetail"
+msgstr "Егер рецензент сізбен электрондық пошта немесе басқа жолмен байланысса, оның жауабын оның атынан тіркей аласыз"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "Журналдың қысқаша атауы"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Журналдың пошталық мекенжайы"
+
+msgid "emailTemplate.variable.context.userProfileUrl"
+msgstr "Пайдаланушы өз профилін көріп, өңдейтін бет мекенжайы"
+
+msgid "emailTemplate.variable.submission.submissionPublishedUrl"
+msgstr "Жарияланған материалдың мекенжайы"
+
+msgid "emailTemplate.variable.submission.submissionWizardUrl"
+msgstr "Жіберу шеберіндегі материалдың мекенжайы"
+
+msgid "institution.institutions"
+msgstr "Ұйымдар"
+
+msgid "mailable.submissionAck.name"
+msgstr "Материалдың жіберілгенін растау"
+
+msgid "manager.dois.filters.doiAssigned"
+msgstr "DOI берілген"
+
+msgid "manager.dois.status.error.filterTitle"
+msgstr "Қатесі бар"
+
+msgid "manager.editorialDecisions"
+msgstr "Редакциялық шешімдер"
+
+msgid "manager.editorialDecisions.description"
+msgstr "Редакциялық шешім қабылданғанда авторларға жіберілетін хабарламаларды баптаңыз."
+
+msgid "manager.editorialStatistics"
+msgstr "Редакция статистикасы"
+
+msgid "manager.editorialStatistics.description"
+msgstr "Редакторларға журналдың редакциялық статистикасы (қабылданған және қабылданбаған материалдар үлесі сияқты) бар ай сайынғы хатты жіберу-жібермеу. Редакторлар бұл хаттан өз профилінде бас тарта алады."
+
+msgid "manager.editorialStatistics.off"
+msgstr "Редакторларға хат жібермеу."
+
+msgid "manager.editorialStatistics.on"
+msgstr "Редакторларға ай сайын хат жіберу."
+
+msgid "manager.forEditors"
+msgstr "Редакторларға"
+
+msgid "manager.forEditors.description"
+msgstr "Редакторларға жіберілетін хабарламаларды баптаңыз."
+
+msgid "manager.highlights.add"
+msgstr "Ерекшелеу қосу"
+
+msgid "manager.highlights.confirmDelete"
+msgstr "{$title} өшірілсін бе? Бұл әрекетті қайтару мүмкін емес."
+
+msgid "manager.highlights.delete"
+msgstr "Ерекшелеуді өшіру"
+
+msgid "manager.highlights.edit"
+msgstr "Ерекшелеуді өңдеу"
+
+msgid "manager.highlights.image"
+msgstr "Сурет"
+
+msgid "manager.highlights.url.description"
+msgstr "Ерекшелеудегі батырманың толық мекенжайы, https:// қоса."
+
+msgid "manager.highlights.urlText"
+msgstr "Батырма жазуы"
+
+msgid "manager.highlights.urlText.description"
+msgstr "Ерекшелеудегі батырманың жазуы, мысалы «Толығырақ»."
+
+msgid "manager.image"
+msgstr "Сурет"
+
+msgid "manager.manageEmailTemplates.description"
+msgstr "<p>Жүйе жіберетін барлық хаттардың <a href=\"{$url}\">үлгілерін қосу және өңдеу</a>.</p>"
+
+msgid "manager.manageEmails"
+msgstr "Хаттарды басқару"
+
+msgid "manager.manageEmails.description"
+msgstr "Осы журналдан жіберілетін хаттардың мәтінін өңдеу."
+
+msgid "manager.newSubmission"
+msgstr "Жаңа материал"
+
+msgid "manager.newSubmission.description"
+msgstr "Жаңа материал жіберілгенде жіберілетін хабарламаларды баптаңыз."
+
+msgid "manager.settings.statistics.publicSushiApi"
+msgstr "Ашық API"
+
+msgid "manager.settings.statistics.publicSushiApi.description"
+msgstr "COUNTER SUSHI статистикасының API-іне қолжетімділікті шектеу-шектемеу. Белгі алынып тасталса, API-ге тек әкімші немесе журнал меңгерушісі рөлі бар пайдаланушылар қол жеткізе алады."
+
+msgid "manager.settings.statistics.publicSushiApi.public"
+msgstr "COUNTER SUSHI статистикасын баршаға ашу"
+
+msgid "manager.setup.contextSummary.description"
+msgstr "Журналдың мазмұны мен мақсатын түсіндіретін қысқаша сипаттама беріңіз."
+
+msgid "manager.setup.editorialMasthead.editorialHistory.description"
+msgstr "Редакция тарихын көрсетіңіз: әр редактордың толық аты-жөні, жұмыс орны, жұмысының басталған және аяқталған күндері."
+
+msgid "manager.setup.editorialMasthead.order.description"
+msgstr "Редакция құрамындағы рөлдердің сайтта көрсетілу ретін белгілеңіз."
+
+msgid "manager.setup.editorialMasthead.order.reviewers.description"
+msgstr "Өткен күнтізбелік жылы рецензия жазған рецензенттер бірізділік үшін және оңай табылуы үшін бұл бөлімде бірыңғай түрде көрсетіледі."
+
+msgid "manager.setup.enableEnrollmentMasthead"
+msgstr "Рөлдер бойынша редакция құрамы"
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "Қажет болса, редакция құрамы пайдаланушылардың рөлдері бойынша (басталған және аяқталған күндерімен) автоматты түрде жасалады. Сондай-ақ: Баптаулар > Журнал > Редакция құрамы."
+
+msgid "manager.setup.enableEnrollmentMasthead.enable"
+msgstr "Редакция құрамын пайдаланушылардың рөлдері бойынша көрсету"
+
+msgid "manager.setup.enableEnrollmentMastheadReviewers.enable"
+msgstr "Редакция құрамында рецензенттер тізімін көрсету"
+
+msgid "manager.setup.metadata.dataAvailability.description"
+msgstr "Автор(лар) зерттеу деректерін қолжетімді еткен-етпегені және, етсе, оқырмандар оларды қайдан таба алатыны туралы қысқа мәлімдеме."
+
+msgid "manager.setup.metadata.dataAvailability.enable"
+msgstr "Деректердің қолжетімділігі туралы мәлімдеме метадеректерін қосу"
+
+msgid "manager.setup.metadata.dataAvailability.noRequest"
+msgstr "Материал жіберу кезінде автордан деректердің қолжетімділігі туралы мәлімдеме сұрамау."
+
+msgid "manager.setup.metadata.dataAvailability.request"
+msgstr "Материал жіберу кезінде автордан деректердің қолжетімділігі туралы мәлімдеме беруді сұрау."
+
+msgid "manager.setup.metadata.dataAvailability.require"
+msgstr "Материалды қабылдамас бұрын автордан деректердің қолжетімділігі туралы мәлімдемені міндетті түрде талап ету."
+
+msgid "manager.setup.reviewOptions.numReviewsPerSubmission"
+msgstr "Расталған рецензиялардың ең аз саны"
+
+msgid "manager.setup.reviewOptions.numReviewsPerSubmission.description"
+msgstr "Бір материалға қажетті расталған рецензиялардың ең аз саны"
+
+msgid "manager.setup.reviewOptions.reminders"
+msgstr "Рецензия туралы еске салғыштар"
+
+msgid "manager.setup.reviewOptions.reminders.description"
+msgstr "Рецензиялауға шақыруға жауап (рецензент шақыруға әлі жауап бермесе) немесе рецензияны тапсыру (рецензент рецензияны әлі тапсырмаса) мерзімінен бұрын немесе кейін электрондық пошта арқылы еске салу"
+
+msgid "manager.setup.reviewOptions.reminders.disbale.label"
+msgstr "Еске салғыш қойылмаған"
+
+msgid "manager.setup.reviewOptions.reminders.label.after.days"
+msgstr "мерзімнен {$value} күн кейін"
+
+msgid "manager.setup.reviewOptions.reminders.label.before.days"
+msgstr "мерзімнен {$value} күн бұрын"
+
+msgid "manager.setup.reviewOptions.reminders.min.label"
+msgstr "Жоқ"
+
+msgid "manager.setup.reviewOptions.reminders.response.after"
+msgstr "Шақыруға жауап - мерзімнен кейін"
+
+msgid "manager.setup.reviewOptions.reminders.response.before"
+msgstr "Шақыруға жауап - мерзімнен бұрын"
+
+msgid "manager.setup.reviewOptions.reminders.submit.after"
+msgstr "Рецензияны тапсыру - мерзімнен кейін"
+
+msgid "manager.setup.reviewOptions.reminders.submit.before"
+msgstr "Рецензияны тапсыру - мерзімнен бұрын"
+
+msgid "manager.setup.reviewOptions.reviewerSuggestionEnabled"
+msgstr "Жіберу кезінде рецензент ұсыну"
+
+msgid "manager.setup.reviewOptions.reviewerSuggestionEnabled.description"
+msgstr "Автор жіберуді аяқтамас бұрын бірнеше әлеуетті рецензентті ұсына алады: бұл рецензиялауды жеделдетіп, редакцияға пайдалы мәлімет береді."
+
+msgid "manager.setup.reviewOptions.reviewerSuggestionEnabled.label"
+msgstr "Авторларға жіберу кезінде әлеуетті рецензенттерді ұсынуға рұқсат беру"
+
+msgid "manager.setup.statistics"
+msgstr "Статистика"
+
+msgid "manager.setup.workflow.beginSubmissionHelp.description"
+msgstr "Мына мәтін авторларға материал жіберуді бастамас бұрын көрсетіледі. Автор не күтетінін білуі үшін жіберу тәртібін қысқаша түсіндіріңіз."
+
+msgid "manager.setup.workflow.contributorsHelp.description"
+msgstr "Мына мәтін авторларға «Авторлар» қадамында көрсетіледі. Автор өзі, тең авторлары және басқа қатысушылар туралы қандай мәлімет беруі керегін қысқаша түсіндіріңіз."
+
+msgid "manager.setup.workflow.detailsHelp.description"
+msgstr "Мына мәтін авторларға «Мәліметтер» қадамында, атауын, аңдатпасын және материал туралы басқа негізгі мәліметтерді енгізгенде көрсетіледі."
+
+msgid "manager.setup.workflow.forTheEditorsHelp.description"
+msgstr "Мына мәтін авторларға «Редакторларға» қадамында, түйін сөздер, редакторға түсініктеме сияқты метадеректерді және редакциялық қарауға көмектесетін басқа мәліметтерді енгізгенде көрсетіледі."
+
+msgid "manager.setup.workflow.guidance"
+msgstr "Авторларға нұсқаулық"
+
+msgid "manager.setup.workflow.reviewHelp.description"
+msgstr "Мына мәтін авторларға жіберу шеберінің соңғы қадамында, жұмысын жіберер алдында енгізген барлық мәліметті қарап шығу сұралғанда көрсетіледі."
+
+msgid "manager.setup.workflow.reviewerSuggestionsHelp.description"
+msgstr "Мына мәтін авторларға рецензент ұсыну қадамында көрсетіледі. Ұсынылатын рецензенттер туралы қандай мәлімет беру керегін қысқаша түсіндіріңіз."
+
+msgid "manager.setup.workflow.uploadFilesHelp.description"
+msgstr "Мына мәтін авторларға файлдарды жүктеу қадамында көрсетіледі. Авторлар материалмен бірге қандай файлдарды жіберуі керегін қысқаша түсіндіріңіз."
+
+msgid "manager.statistics.counterR5"
+msgstr "Counter R5"
+
+msgid "manager.statistics.counterR5Report.settings.attributesToShow"
+msgstr "Көрсетілетін атрибуттар"
+
+msgid "manager.statistics.counterR5Report.settings.customerId"
+msgstr "Клиент ID"
+
+msgid "manager.statistics.counterR5Report.settings.date.endDate.description"
+msgstr "Күн ЖЖЖЖ-АА-КК немесе ЖЖЖЖ-АА пішімінде болуы керек. Ең кеш мүмкін күн - {$lastDate}."
+
+msgid "manager.statistics.counterR5Report.settings.date.startDate.description"
+msgstr "Күн ЖЖЖЖ-АА-КК немесе ЖЖЖЖ-АА пішімінде болуы керек. Ең ерте мүмкін күн - {$earliestDate}."
+
+msgid "manager.statistics.counterR5Report.settings.date.yop.description"
+msgstr "Жауапта қайтарылатын жариялану жылдарының тізімі немесе аралығы, жжжж|жжжж|жжжж-жжжж пішімінде."
+
+msgid "manager.statistics.counterR5Report.settings.endDate"
+msgstr "Аяқталу күні"
+
+msgid "manager.statistics.counterR5Report.settings.excludeMonthlyDetails"
+msgstr "Айлар бойынша бөлшектемеу"
+
+msgid "manager.statistics.counterR5Report.settings.includeParentDetails"
+msgstr "Жоғары деңгейдегі элемент туралы мәліметті қосу"
+
+msgid "manager.statistics.counterR5Report.settings.itemId"
+msgstr "Материал ID"
+
+msgid "manager.statistics.counterR5Report.settings.metricType"
+msgstr "Көрсеткіш түрі"
+
+msgid "manager.statistics.counterR5Report.settings.startDate"
+msgstr "Басталу күні"
+
+msgid "manager.statistics.counterR5Report.settings.yop"
+msgstr "Жарияланған жылы"
+
+msgid "manager.statistics.counterR5Reports"
+msgstr "Counter R5 есептері"
+
+msgid "manager.submissionAck.allAuthors"
+msgstr "Барлық авторларға хат жіберу."
+
+msgid "manager.submissionAck.description"
+msgstr "Жаңа материал жіберілгенде хатты кім алады."
+
+msgid "manager.submissionAck.off"
+msgstr "Хат жібермеу."
+
+msgid "manager.submissionAck.submittingAuthor"
+msgstr "Хатты тек материалды жіберген авторға жіберу."
+
+msgid "manager.submitWithCategories.description"
+msgstr "Материал жіберетін автордан санат таңдауды сұрау керек пе?"
+
+msgid "manager.submitWithCategories.no"
+msgstr "Жоқ, авторларға бұл өрісті көрсетпеу."
+
+msgid "manager.submitWithCategories.yes"
+msgstr "Иә, жіберу шеберіне санат өрісін қосу."
+
+msgid "navigation.dashboards"
+msgstr "Редактор панелі"
+
+msgid "navigation.mySubmissions"
+msgstr "Автор ретіндегі материалдарым"
+
+msgid "navigation.reviewAssignments"
+msgstr "Рецензент ретіндегі тапсырмаларым"
+
+msgid "orcid.displayName"
+msgstr "ORCID"
+
+msgid "orcid.fieldset"
+msgstr "ORCID"
+
+msgid "orcid.manager.context.enabled"
+msgstr "ORCID мүмкіндігін қосу"
+
+msgid "orcid.manager.settings.city"
+msgstr "Қала"
+
+msgid "orcid.manager.settings.description"
+msgstr "ORCID профиліндегі мәліметтерді пайдаланушы мен автор профильдеріне алу және байланыстырылған ORCID жазбаларына жаңа жарияланымдарды қосу (тек ORCID мүшелеріне) үшін ORCID API қолжетімділігін баптаңыз."
+
+msgid "orcid.manager.settings.logLevel.all"
+msgstr "Барлығы"
+
+msgid "orcid.manager.settings.logLevel.error"
+msgstr "Қателер"
+
+msgid "orcid.manager.settings.logLevel.help"
+msgstr "ORCID мүмкіндігі журналға қаншалықты толық жазатынын таңдаңыз"
+
+msgid "orcid.manager.settings.logSectionTitle"
+msgstr "ORCID сұраулар журналы"
+
+msgid "orcid.manager.settings.mailSectionTitle"
+msgstr "Электрондық пошта баптаулары"
+
+msgid "orcid.manager.settings.orcidClientId"
+msgstr "Client ID"
+
+msgid "orcid.manager.settings.orcidClientSecret"
+msgstr "Client Secret"
+
+msgid "orcid.manager.settings.orcidProfileAPIPath"
+msgstr "ORCID API"
+
+msgid "orcid.manager.settings.orcidProfileAPIPath.member"
+msgstr "Member"
+
+msgid "orcid.manager.settings.orcidProfileAPIPath.memberSandbox"
+msgstr "Member Sandbox"
+
+msgid "orcid.manager.settings.orcidProfileAPIPath.public"
+msgstr "Public"
+
+msgid "orcid.manager.settings.orcidProfileAPIPath.publicSandbox"
+msgstr "Public Sandbox"
+
+msgid "orcid.manager.settings.sendMailToAuthorsOnPublication"
+msgstr "Мақала қабылданғанда, яғни әдеби редакциялауға жіберілгенде, авторларға ORCID авторизациясын сұрайтын хат жіберу"
+
+msgid "plugins.generic.crossref.registrationAgency.name"
+msgstr "Crossref"
+
+msgid "plugins.importexport.common.settings.form.testMode.label"
+msgstr "Сынақ"
+
+msgid "plugins.importexport.crossref.error.issnNotConfigured"
+msgstr "Журналдың ISSN-і көрсетілмеген! ISSN-ді <a href=\"{$journalSettingsUrl}\" target=\"_blank\">журнал баптаулары бетінде</a> қосу керек."
+
+msgid "plugins.importexport.crossref.registrationIntro"
+msgstr "<p>Бұл модуль арқылы цифрлық объект идентификаторларын (DOI) тікелей <a href=\"http://www.crossref.org/\">Crossref</a> жүйесінде тіркегіңіз келсе, төмендегі пайдаланушы аты мен құпиясөз өрістеріне <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/\">Crossref есептік жазбасының деректерін</a> енгізіңіз.</p><p>Crossref мүшелігіңізге қарай пайдаланушы аты мен құпиясөзді енгізудің екі жолы бар:</p><ul><li>Ұйымның есептік жазбасын пайдалансаңыз, <a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00376\">ортақ пайдаланушы аты мен құпиясөзді</a> енгізіңіз</li><li><a href=\"https://www.crossref.org/documentation/member-setup/account-credentials/#00368\">Жеке есептік жазбаны</a> пайдалансаңыз, пайдаланушы аты өрісіне электрондық поштаңыз бен рөліңізді енгізіңіз. Пайдаланушы аты былай болады: email@example.com/role</li><li>Crossref деректерін білмесеңіз немесе оларға қолыңыз жетпесе, көмек алу үшін <a href=\"https://support.crossref.org/\">Crossref қолдау қызметіне</a> жазыңыз. Деректерсіз метадеректерді Crossref XML пішіміне экспорттауға болады, бірақ DOI-ді OJS-тен Crossref жүйесінде тіркеу мүмкін емес.</li></ul>"
+
+msgid "plugins.importexport.crossref.settings"
+msgstr "Crossref баптаулары"
+
+msgid "plugins.importexport.crossref.settings.depositorIntro"
+msgstr "Crossref жүйесіне сәтті депонирлеу үшін мына мәліметтер қажет."
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail"
+msgstr "Депонирлеушінің электрондық поштасы"
+
+msgid "plugins.importexport.crossref.settings.form.depositorEmail.description"
+msgstr "Материалдарды Crossref жүйесінде тіркеуге жауапты адамның электрондық поштасы. Ол депонирленетін метадеректерге қосылады және депонирлеуді растау хатын жіберуге пайдаланылады."
+
+msgid "plugins.importexport.crossref.settings.form.depositorName"
+msgstr "Депонирлеушінің атауы"
+
+msgid "plugins.importexport.crossref.settings.form.depositorName.description"
+msgstr "DOI тіркейтін ұйымның атауы. Ол депонирленетін метадеректерге қосылады және депонирлеуді кім жібергенін көрсетеді."
+
+msgid "plugins.importexport.crossref.settings.form.testMode.description"
+msgstr "DOI депонирлеу үшін Crossref сынақ API-ін (сынақ ортасы) пайдалану. Нақты жұмыста бұл белгіні алып тастауды ұмытпаңыз."
+
+msgid "plugins.importexport.crossref.settings.form.username"
+msgstr "Пайдаланушы аты"
+
+msgid "plugins.importexport.crossref.settings.form.username.description"
+msgstr "Депонирлеуді растау үшін пайдаланылатын Crossref пайдаланушы аты. Жеке есептік жазбаны пайдалансаңыз, жоғарыдағы кеңесті қараңыз."
+
+msgid "plugins.reports.reviews.displayName"
+msgstr "Рецензиялар туралы есеп"
+
+
+
+
+
+msgid "stats.context.tooltip.label"
+msgstr "Журнал статистикасы туралы"
+
+msgid "stats.context.tooltip.text"
+msgstr "Журналдың басты бетін қараған келушілер саны."
+
+msgid "stats.contextStats"
+msgstr "Журнал статистикасы"
+
+msgid "stats.downloadReport.allFilters"
+msgstr "Барлық {$filter}"
+
+msgid "stats.downloadReport.betweenDates"
+msgstr "{$startDate} - {$endDate}"
+
+msgid "stats.downloads"
+msgstr "Жүктеп алулар"
+
+msgid "stats.downloads.timelineInterval"
+msgstr "Күндер бойынша жүктеп алулардың жалпы саны"
+
+msgid "stats.issueStats"
+msgstr "Шығарылым статистикасы"
+
+msgid "stats.issues.countOfTotal"
+msgstr "{$total} шығарылымның {$count}"
+
+msgid "stats.issues.details"
+msgstr "Қараулар мен жүктеп алулар"
+
+msgid "stats.issues.none"
+msgstr "Осы параметрлерге сәйкес пайдалану статистикасы бар шығарылымдар табылмады."
+
+msgid "stats.issues.searchIssueDescription"
+msgstr "Шығарылым атауы, томы және нөмірі бойынша іздеу"
+
+msgid "stats.issues.tooltip.label"
+msgstr "Шығарылым статистикасы туралы"
+
+msgid "stats.issues.tooltip.text"
+msgstr "<strong>Қараулар</strong>: шығарылымның мазмұнын қараған келушілер саны.<br><strong>Жүктеп алулар</strong>: шығарылымның толық файлы болса, оны жүктеп алулар саны."
+
+msgid "stats.name.submissionsImported"
+msgstr "Импортталған материалдар"
+
+msgid "stats.name.submissionsInProgress"
+msgstr "Жұмыстағы материалдар"
+
+msgid "stats.timeline.downloadReport.description"
+msgstr "Әр {$interval} бойынша {$type} саны."
+
+msgid "stats.timelineInterval"
+msgstr "Уақыт шкаласының аралығы"
+
+msgid "stats.timelineType"
+msgstr "Уақыт шкаласының түрі"
+
+msgid "stats.views"
+msgstr "Қараулар"
+
+msgid "stats.views.timelineInterval"
+msgstr "Күндер бойынша қараулардың жалпы саны"
+
+msgid "submission.dashboard.view.active"
+msgstr "Белсенді материалдар"
+
+msgid "submission.dashboard.view.assigned"
+msgstr "Маған тағайындалған"
+
+msgid "submission.dashboard.view.awaitingReviews"
+msgstr "Рецензияларды күтуде"
+
+msgid "submission.dashboard.view.copyediting"
+msgstr "Барлығы әдеби редакциялау кезеңінде"
+
+msgid "submission.dashboard.view.declined"
+msgstr "Қабылданбаған"
+
+msgid "submission.dashboard.view.incompleteSubmissions"
+msgstr "Аяқталмаған материалдар"
+
+msgid "submission.dashboard.view.needsEditor"
+msgstr "Редактор қажет"
+
+msgid "submission.dashboard.view.needsReviews"
+msgstr "Рецензиялар қажет"
+
+msgid "submission.dashboard.view.production"
+msgstr "Барлығы жарияланымға дайындау кезеңінде"
+
+msgid "submission.dashboard.view.published"
+msgstr "Жарияланған"
+
+msgid "submission.dashboard.view.reviewAll"
+msgstr "Барлығы рецензиялау кезеңінде"
+
+msgid "submission.dashboard.view.reviewAssignments.actionRequired"
+msgstr "Менен әрекет күтіледі"
+
+msgid "submission.dashboard.view.reviewAssignments.all"
+msgstr "Барлық тапсырмалар"
+
+msgid "submission.dashboard.view.reviewAssignments.archived"
+msgstr "Мұрағатталған"
+
+msgid "submission.dashboard.view.reviewAssignments.completed"
+msgstr "Аяқталған"
+
+msgid "submission.dashboard.view.reviewAssignments.declined"
+msgstr "Бас тартылған"
+
+msgid "submission.dashboard.view.reviewAssignments.published"
+msgstr "Жарияланған"
+
+msgid "submission.dashboard.view.reviewsOverdue"
+msgstr "Рецензиялар мерзімі өткен"
+
+msgid "submission.dashboard.view.reviewsSubmitted"
+msgstr "Рецензиялар тапсырылған"
+
+msgid "submission.dashboard.view.revisionsRequested"
+msgstr "Түзетулер сұралған"
+
+msgid "submission.dashboard.view.revisionsSubmitted"
+msgstr "Автор түзетулерді жіберген"
+
+msgid "submission.dashboard.view.scheduled"
+msgstr "Жариялауға жоспарланған"
+
+msgid "submission.dashboard.view.submissionStageAll"
+msgstr "Барлығы жіберу кезеңінде"
+
+msgid "submission.dataAvailability"
+msgstr "Деректердің қолжетімділігі туралы мәлімдеме"
+
+msgid "submission.forReviewerSuggestion"
+msgstr "Рецензент ұсыну үшін"
+
+msgid "submission.forTheEditors"
+msgstr "Редакторларға"
+
+msgid "submission.list.viewSubmissionSummary"
+msgstr "Материал туралы қысқаша мәліметті қарау"
+
+msgid "submission.reviewAndSubmit"
+msgstr "Қарап шығу және жіберу"
+
+msgid "submission.submit.submissionChecklistConfirm"
+msgstr "Иә, материалым осы талаптардың барлығына сай."
+
+msgid "submission.viewingPreview"
+msgstr "Бұл алдын ала көрініс, материал әлі жарияланбаған. <a href=\"{$url}\">Материалды қарау</a>"
+
+msgid "submission.wizard.beforeStart"
+msgstr "Бастамас бұрын"
+
+msgid "submission.wizard.privacyConsent"
+msgstr "Дербес деректерді өңдеуге келісім"
+
+msgid "submission.wizard.start"
+msgstr "Жіберуді бастау"
+
+msgid "submission.wizard.title"
+msgstr "Материал жіберу"
+
+msgid "user.affiliations.description"
+msgstr "Төменде ұйымның толық атауын қысқартусыз енгізіңіз. Атауды тізімнен таңдап, жұмыс орнын профиліңізге қосу үшін «Қосу» батырмасын басыңыз (мысалы, «Сәрсен Аманжолов атындағы Шығыс Қазақстан университеті»)."
+
+# Сокращение группы «Член редакционной коллегии» (в базе было ##ключ##,
+# исправляет scripts/seed-kk-defaults.php).
+msgid "default.groups.abbrev.editorialBoardMember"
+msgstr "РАМ"
+
+# Управление письмами (Баптаулар > Хаттар): названия, описания и
+# переменные шаблонов писем.
+
+msgid "emailTemplate.variable.activateUrl"
+msgstr "Электрондық поштаны растау сілтемесі"
+
+msgid "emailTemplate.variable.announcementSummary"
+msgstr "Хабарландырудың қысқаша сипаттамасы"
+
+msgid "emailTemplate.variable.announcementTitle"
+msgstr "Хабарландырудың тақырыбы"
+
+msgid "emailTemplate.variable.announcementUrl"
+msgstr "Хабарландырудың мекенжайы"
+
+msgid "emailTemplate.variable.authorOrcidUrl"
+msgstr "ORCID OAuth авторизациясының сілтемесі"
+
+msgid "emailTemplate.variable.editorialReminder.numberOfSubmissions"
+msgstr "Осы редакторға тағайындалған материалдар саны"
+
+msgid "emailTemplate.variable.editorialReminder.outstandingTasks"
+msgstr "Орындалмаған тапсырмалары бар материалдар тізімі"
+
+msgid "emailTemplate.variable.invitation.acceptUrl"
+msgstr "Шақыруды қабылдау сілтемесі"
+
+msgid "emailTemplate.variable.invitation.declineUrl"
+msgstr "Шақырудан бас тарту сілтемесі"
+
+msgid "emailTemplate.variable.invitation.existingRoles"
+msgstr "Пайдаланушының бұрыннан бар рөлдері."
+
+msgid "emailTemplate.variable.invitation.inviterName"
+msgstr "Шақыру жіберушінің аты"
+
+msgid "emailTemplate.variable.invitation.inviterRole"
+msgstr "Шақыру жіберушінің рөлі"
+
+msgid "emailTemplate.variable.invitation.recipientName"
+msgstr "Шақыру алушының аты"
+
+msgid "emailTemplate.variable.invitation.rolesAdded"
+msgstr "Шақыру қабылданғанда пайдаланушыға қосылатын рөлдер"
+
+msgid "emailTemplate.variable.issue.issueIdentification"
+msgstr "Шығарылымның деректері: томы, нөмірі, жылы және атауы"
+
+msgid "emailTemplate.variable.issue.issuePublishedUrl"
+msgstr "Жарияланған шығарылымның мекенжайы"
+
+msgid "emailTemplate.variable.issue.issueTableOfContents"
+msgstr "Шығарылымның мазмұны, яғни оған кірген барлық материалдардың тізімі."
+
+msgid "emailTemplate.variable.issueId"
+msgstr "Шығарылым ID"
+
+msgid "emailTemplate.variable.orcidAboutUrl"
+msgstr "ORCID туралы беттің мекенжайы"
+
+msgid "emailTemplate.variable.password"
+msgstr "Пайдаланушының жаңа кездейсоқ құпиясөзі"
+
+msgid "emailTemplate.variable.queuedPaymentUrl"
+msgstr "Автор төлем жасайтын беттің мекенжайы"
+
+msgid "emailTemplate.variable.recipient.responseDueDate"
+msgstr "Рецензент тапсырманы қабылдауы немесе одан бас тартуы тиіс күн"
+
+msgid "emailTemplate.variable.recipient.reviewDueDate"
+msgstr "Рецензия аяқталуы тиіс күн"
+
+msgid "emailTemplate.variable.review.assignedDate"
+msgstr "Рецензия тағайындалған күн"
+
+msgid "emailTemplate.variable.review.method"
+msgstr "Рецензиялау түрі: жасырын, екі жақты жасырын немесе ашық"
+
+msgid "emailTemplate.variable.review.name"
+msgstr "Рецензенттің аты"
+
+msgid "emailTemplate.variable.review.recommendation"
+msgstr "Рецензенттің ұсынымы, мысалы «Материалды қабылдау» немесе «Қабылдамау»"
+
+msgid "emailTemplate.variable.review.round"
+msgstr "Рецензиялау кезеңі, мысалы 1-кезең немесе 2-кезең"
+
+msgid "emailTemplate.variable.statisticsReportNotify.acceptedSubmissions"
+msgstr "Қабылданған материалдар саны"
+
+msgid "emailTemplate.variable.statisticsReportNotify.declinedSubmissions"
+msgstr "Қабылданбаған материалдар саны"
+
+msgid "emailTemplate.variable.statisticsReportNotify.editorialStatsLink"
+msgstr "Редакция жұмысы бетінің сілтемесі"
+
+msgid "emailTemplate.variable.statisticsReportNotify.month"
+msgstr "Есептің айы"
+
+msgid "emailTemplate.variable.statisticsReportNotify.newSubmissions"
+msgstr "Осы айда түскен материалдар саны"
+
+msgid "emailTemplate.variable.statisticsReportNotify.otherSubmissions"
+msgstr "Басқа жиынтықтарға кірмеген материалдар саны"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Жарияланған мақалалар статистикасы бетінің сілтемесі"
+
+msgid "emailTemplate.variable.statisticsReportNotify.totalSubmissions"
+msgstr "Түскен материалдардың жалпы саны"
+
+msgid "emailTemplate.variable.statisticsReportNotify.year"
+msgstr "Есептің жылы"
+
+msgid "emailTemplate.variable.submissionGuidelinesUrl"
+msgstr "Материал жіберу ережелерінің мекенжайы"
+
+msgid "emailTemplate.variable.submitterName"
+msgstr "Материал файлын жүктеген пайдаланушының толық аты-жөні"
+
+msgid "emailTemplate.variable.subscription.domain"
+msgstr "Осы жазылымның жарамды IP мекенжай(лар)ының домендік атауы"
+
+msgid "emailTemplate.variable.subscription.institutionMailingAddress"
+msgstr "Жазылған ұйымның пошталық мекенжайы"
+
+msgid "emailTemplate.variable.subscription.institutionName"
+msgstr "Жазылған ұйымның атауы"
+
+msgid "emailTemplate.variable.subscription.ipRanges"
+msgstr "Осы жазылымның жарамды IP аралықтары"
+
+msgid "emailTemplate.variable.userRoleEnd.roleRemoved"
+msgstr "Алынып тасталған пайдаланушы рөлінің атауы"
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.appearOnMasthead"
+msgstr "Пайдаланушы осы рөлде редакция құрамында көрсетілсе, хабарлама."
+
+msgid "emailTemplate.variable.userRoleMastheadUpdateNotify.roleNameAndDates"
+msgstr "Редакция құрамында көрсетілуі өзгерген пайдаланушы рөлінің атауы, басталған және аяқталған күндері"
+
+msgid "emails.orcidCollectAuthorId.description"
+msgstr "Бұл хат авторлардан ORCID идентификаторларын жинау үшін жіберіледі."
+
+msgid "emails.orcidRequestAuthorAuthorization.description"
+msgstr "Бұл хат авторлардан ORCID жазбасына қолжетімділік сұрау үшін жіберіледі."
+
+msgid "emails.orcidRequestUpdateScope.description"
+msgstr "Бұл хат ORCID үшін мүшелік API OAuth рұқсатын сұрау үшін жіберіледі."
+
+msgid "mailable.announcementNotify.name"
+msgstr "Жаңа хабарландыру"
+
+msgid "mailable.changeProfileEmailInvitationNotify.description"
+msgstr "Профильде электрондық пошта мекенжайын өзгертуді сұраған пайдаланушылар оны растау үшін осы хатты алады."
+
+msgid "mailable.changeProfileEmailInvitationNotify.name"
+msgstr "Электрондық пошта мекенжайын өзгертуге шақыру"
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.description"
+msgstr "Бұл хат авторға материалының әдеби редакциялау кезеңінен қайтарылғанын хабарлайды."
+
+msgid "mailable.decision.backFromCopyediting.notifyAuthor.name"
+msgstr "Материал әдеби редакциялаудан қайтарылды"
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.description"
+msgstr "Бұл хат авторға материалы бойынша рецензиялау кезеңінің тоқтатылғанын хабарлайды."
+
+msgid "mailable.decision.cancelReviewRound.notifyAuthor.name"
+msgstr "Рецензиялау кезеңі тоқтатылды"
+
+msgid "mailable.decision.notifyReviewer.name"
+msgstr "Рецензенттерге шешім туралы хабарлау"
+
+msgid "mailable.discussionCopyediting.description"
+msgstr "Бұл хат әдеби редакциялау кезеңінде талқылау ашылғанда немесе оған жауап жазылғанда жіберіледі."
+
+msgid "mailable.discussionCopyediting.name"
+msgstr "Талқылау (әдеби редакциялау)"
+
+msgid "mailable.discussionProduction.description"
+msgstr "Бұл хат жарияланымға дайындау кезеңінде талқылау ашылғанда немесе оған жауап жазылғанда жіберіледі."
+
+msgid "mailable.discussionProduction.name"
+msgstr "Талқылау (жарияланымға дайындау)"
+
+msgid "mailable.discussionReview.description"
+msgstr "Бұл хат рецензиялау кезеңінде талқылау ашылғанда немесе оған жауап жазылғанда жіберіледі."
+
+msgid "mailable.discussionReview.name"
+msgstr "Талқылау (рецензиялау)"
+
+msgid "mailable.discussionSubmission.description"
+msgstr "Бұл хат жіберу кезеңінде талқылау ашылғанда немесе оған жауап жазылғанда жіберіледі."
+
+msgid "mailable.discussionSubmission.name"
+msgstr "Талқылау (жіберу)"
+
+msgid "mailable.editReviewNotify.description"
+msgstr "Бұл хат рецензентке оның рецензиялау тапсырмасының мәліметтері өзгергенін автоматты түрде хабарлайды."
+
+msgid "mailable.editReviewNotify.name"
+msgstr "Рецензия тапсырмасының өзгергені туралы хабарлама"
+
+msgid "mailable.editorAssigned.description"
+msgstr "Бұл хат редакторға материалға автоматты түрде тағайындалғанда жіберіледі."
+
+msgid "mailable.editorAssigned.name"
+msgstr "Редактор тағайындалды (автоматты)"
+
+msgid "mailable.editorialReminder.description"
+msgstr "Орындалмаған тапсырмалары бар редакторларға жіберілетін автоматты хат"
+
+msgid "mailable.editorialReminder.name"
+msgstr "Редакторға еске салу"
+
+msgid "mailable.issuePublishNotify.description"
+msgstr "Бұл хат жаңа шығарылым жарияланғанда тіркелген пайдаланушыларға автоматты түрде жіберіледі."
+
+msgid "mailable.issuePublishNotify.name"
+msgstr "Шығарылымның жарияланғаны туралы хабарлама"
+
+msgid "mailable.openAccessNotify.name"
+msgstr "Ашық қолжетімділік туралы хабарлама"
+
+msgid "mailable.passwordResetRequested.name"
+msgstr "Құпиясөзді қалпына келтіруді растау"
+
+msgid "mailable.paymentRequest.description"
+msgstr "Бұл автоматты хат материал қабылданғанда авторға жариялау төлемін сұрап жіберіледі."
+
+msgid "mailable.paymentRequest.name"
+msgstr "Төлем сұрауы"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr "Бұл хат материалдың жаңа нұсқасы жасалғанда тағайындалған редакторларға автоматты түрде хабарлайды."
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Жаңа нұсқа жасалды"
+
+msgid "mailable.reviewAcknowledgement.description"
+msgstr "Бұл хатты редактор рецензентке рецензиясының алынғанын растап, оның еңбегіне алғыс айту үшін жібереді."
+
+msgid "mailable.reviewAcknowledgement.name"
+msgstr "Рецензия үшін алғыс"
+
+msgid "mailable.reviewCompleteNotifyEditors.description"
+msgstr "Бұл хат рецензент ұсыным бергенде тағайындалған редакторларға автоматты түрде жіберіледі"
+
+msgid "mailable.reviewCompleteNotifyEditors.name"
+msgstr "Рецензенттің ұсынымы туралы редакторларға хабарлама"
+
+msgid "mailable.reviewRemind.description"
+msgstr "Бұл хатты редактор рецензентке рецензия мерзімін еске салу үшін жібереді."
+
+msgid "mailable.reviewRequest.name"
+msgstr "Рецензиялауға шақыру"
+
+msgid "mailable.reviewRequestSubsequent.name"
+msgstr "Келесі кезеңде рецензиялауға шақыру"
+
+msgid "mailable.reviewResponseOverdueAuto.name"
+msgstr "Шақыруға жауап мерзімі өтті (автоматты)"
+
+msgid "mailable.reviewerRegister.name"
+msgstr "Рецензентті тіркеу"
+
+msgid "mailable.reviewerResendRequest.description"
+msgstr "Бұл хатты редактор рецензиялаудан бас тартқан рецензентке шақыруды қайта жібергісі келгенде жібереді."
+
+msgid "mailable.reviewerResendRequest.name"
+msgstr "Рецензентке шақыруды қайта жіберу"
+
+msgid "mailable.revisedVersionNotify.name"
+msgstr "Түзетілген нұсқа туралы хабарлама"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr "Бұл хат редакторлар мен журнал меңгерушілеріне жүйенің жалпы жағдайын көрсету үшін ай сайын автоматты түрде жіберіледі."
+
+msgid "mailable.statisticsReportNotify.name"
+msgstr "Статистикалық есеп туралы хабарлама"
+
+msgid "mailable.submissionAckNotAuthor.name"
+msgstr "Материалдың жіберілгенін растау (басқа авторларға)"
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr "Бұл хат жаңа материал жіберілгенде және оған редактор тағайындалмағанда журнал меңгерушілеріне жіберіледі."
+
+msgid "mailable.submissionNeedsEditor.name"
+msgstr "Материалға редактор қажет"
+
+msgid "mailable.submissionSavedForLater.description"
+msgstr "Авторлар материалын кейін аяқтау үшін сақтағанда оларға жіберілетін автоматты хат"
+
+msgid "mailable.submissionSavedForLater.name"
+msgstr "Материал кейінге сақталды"
+
+msgid "mailable.subscriptionExpired.name"
+msgstr "Жазылым мерзімі аяқталды"
+
+msgid "mailable.subscriptionExpiredLast.name"
+msgstr "Жазылым мерзімі аяқталды (соңғы еске салу)"
+
+msgid "mailable.subscriptionExpiresSoon.name"
+msgstr "Жазылым мерзімі жақында аяқталады"
+
+msgid "mailable.subscriptionNotify.name"
+msgstr "Жазылым туралы хабарлама"
+
+msgid "mailable.subscriptionPurchaseIndividual.name"
+msgstr "Жеке жазылымды сатып алу"
+
+msgid "mailable.subscriptionPurchaseInstitutional.name"
+msgstr "Ұйымдық жазылымды сатып алу"
+
+msgid "mailable.subscriptionRenewIndividual.name"
+msgstr "Жеке жазылымды ұзарту"
+
+msgid "mailable.subscriptionRenewInstitutional.name"
+msgstr "Ұйымдық жазылымды ұзарту"
+
+msgid "mailable.system"
+msgstr "Жүйе"
+
+msgid "mailable.userRegister.name"
+msgstr "Пайдаланушы құрылды"
+
+msgid "mailable.userRoleAssignmentInvitationNotify.description"
+msgstr "Бұл хат белгілі бір рөлдерді алуға шақырылған пайдаланушыларға жіберіледі"
+
+msgid "mailable.userRoleAssignmentInvitationNotify.name"
+msgstr "Пайдаланушыны рөлге шақыру туралы хабарлама"
+
+msgid "mailable.userRoleEndNotify.description"
+msgstr "Пайдаланушы рөлден алынғанда оған жіберілетін хабарлама."
+
+msgid "mailable.userRoleEndNotify.name"
+msgstr "Пайдаланушы рөлінің аяқталғаны туралы хабарлама"
+
+msgid "mailable.userRoleMastheadUpdateNotify.description"
+msgstr "Пайдаланушының рөлі бойынша редакция құрамында көрсетілуі өзгергенде оған жіберілетін хабарлама."
+
+msgid "mailable.userRoleMastheadUpdateNotify.name"
+msgstr "Пайдаланушы рөлінің редакция құрамында көрсетілуі өзгергені туралы хабарлама"
+
+msgid "manager.emailTemplate.name.description"
+msgstr "Үлгіні оңай табу үшін қысқа атау енгізіңіз."
+
+msgid "manager.mailables.removeTemplate"
+msgstr "Үлгіні өшіру"
+
+msgid "manager.mailables.removeTemplate.confirm"
+msgstr "<strong>{$template}</strong> үлгісі өшірілсін бе?"
+
+msgid "manager.mailables.resetTemplate"
+msgstr "Үлгіні бастапқы күйіне қайтару"
+
+msgid "manager.mailables.resetTemplate.confirm"
+msgstr "<strong>{$template}</strong> үлгісінің тақырыбы мен мәтіні бастапқы күйіне қайтарылсын ба?"
+
+msgid "manager.mailables.search"
+msgstr "Атауы немесе сипаттамасы бойынша іздеу"
+
+msgid "orcid.orcidCollectAuthorId.name"
+msgstr "orcidCollectAuthorId"
+
+msgid "orcid.orcidRequestAuthorAuthorization.name"
+msgstr "orcidRequestAuthorAuthorization"
+
+msgid "orcid.orcidRequestUpdateScope.name"
+msgstr "orcidRequestUpdateScope"
+
+# Приглашение пользователя на роль (OJS 3.5: «Пользователи и роли» > «Пригласить
+# на роль») и принятие приглашения; ещё несколько строк настроек.
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr "Жаңа рөлді қабылдау үшін есептік жазба жасаңыз: пайдаланушы аты мен құпиясөзді енгізіңіз."
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - Есептік жазба жасау"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Есептік жазба жасау"
+
+msgid "acceptInvitation.authorization.message"
+msgstr "Шығып, шақыру келген есептік жазбамен кіріңіз."
+
+msgid "acceptInvitation.authorization.shouldBeAnonymous"
+msgstr "Шақыру қабылданбады: сіз басқа есептік жазбамен кірдіңіз."
+
+msgid "acceptInvitation.cancel.message"
+msgstr "Болдырмайсыз ба? Рөлді қабылдау тоқтатылады, қайта бастауға тек шақыру хатындағы сілтеме арқылы болады. Есептік жазбаңыз бар болса, кабинетке ораласыз."
+
+msgid "acceptInvitation.cancelInvite.button"
+msgstr "Тоқтату"
+
+msgid "acceptInvitation.cancelInvite.title"
+msgstr "Рөлді қабылдауды тоқтатасыз ба?"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Қабылдау және жалғастыру"
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "Жаңа рөлдерді бастау үшін мәліметтерді тексеріңіз"
+
+msgid "acceptInvitation.detailsReview.stepLabel"
+msgstr "{$step} - Тексеру және есептік жазба жасау"
+
+msgid "acceptInvitation.detailsReview.stepName"
+msgstr "Тексеру және есептік жазба жасау"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Барлық материалдар"
+
+msgid "acceptInvitation.modal.message"
+msgstr "Жаңа рөліңізбен құттықтаймыз! Енді сізге жаңа мүмкіндіктер ашылуы мүмкін. Жүйені түсінуге көмек қажет болса, «Анықтама» батырмасын басыңыз."
+
+msgid "acceptInvitation.modal.title"
+msgstr "Сізге журналда жаңа рөл берілді"
+
+msgid "acceptInvitation.passwordField.description"
+msgstr "10-нан 32 таңбаға дейін; бас және кіші әріптерді, сандарды және таңбаларды қолдануға болады. Жиі кездесетін құпиясөздерді, пайдаланушы атыңызды немесе поштаңызды пайдаланбаңыз."
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Дербес деректерді өңдеуге келісім"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Құпиялылық туралы мәлімдемеге"
+
+msgid "acceptInvitation.privacyStatement.label"
+msgstr "Иә, мен {$url} сәйкес деректерімді жинауға және сақтауға келісемін"
+
+msgid "acceptInvitation.privacyStatement.validation"
+msgstr "Құпиялылық туралы мәлімдемені оқып, онымен келісетініңізді растаңыз"
+
+msgid "acceptInvitation.review.accountDetails"
+msgstr "Есептік жазба"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Пайдаланушы мәліметтері"
+
+msgid "acceptInvitation.skipVerifyOrcid"
+msgstr "ORCID растауын өткізіп жіберу"
+
+msgid "acceptInvitation.userDetails.form.description"
+msgstr "Есептік жазбаңызды жүргізуге көмектесетін мәліметтерді көрсетіңіз"
+
+msgid "acceptInvitation.userDetails.form.name"
+msgstr "Шақыруды қабылдағандағы пайдаланушы мәліметтері"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.userDetails.stepDescription"
+msgstr "Өз мәліметтеріңізді көрсетіңіз: пошта, жұмыс орны және басқалары. Оларды тек сіз өзгерте аласыз. Профильде редакторға көрсетілу-көрсетілмеуін де таңдай аласыз."
+
+msgid "acceptInvitation.userDetails.stepLabel"
+msgstr "{$step} - Мәліметтер"
+
+msgid "acceptInvitation.userDetails.stepName"
+msgstr "Мәліметтер"
+
+msgid "acceptInvitation.userDetailsForm.affiliation.description"
+msgstr "Сіз жұмыс істейтін немесе оқитын ұйым"
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.description"
+msgstr "Ұйымыңыз орналасқан ел"
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.label"
+msgstr "Ұйымның елі"
+
+msgid "acceptInvitation.userDetailsForm.familyName.description"
+msgstr "Тегі - адамның әулеттік аты."
+
+msgid "acceptInvitation.userDetailsForm.givenName.description"
+msgstr "Адамның жеке аты."
+
+msgid "acceptInvitation.usernameField.description"
+msgstr "Латын әріптері (бас және кіші) мен сандар"
+
+msgid "acceptInvitation.verifyOrcid"
+msgstr "ORCID iD-ді растау"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr "ORCID iD-ді қазір растауға немесе өткізіп жіберуге болады. Өткізіп жіберсеңіз, оны кейін профильде растай аласыз"
+
+msgid "acceptInvitation.verifyOrcid.stepLabel"
+msgstr "{$step} - ORCID iD-ді растау"
+
+msgid "acceptInvitation.verifyOrcid.stepName"
+msgstr "ORCID iD-ді растау"
+
+msgid "invitation.api.error.initialization.noUserIdAndEmailTogether"
+msgstr "Электрондық пошта мен пайдаланушыны бірге көрсетуге болмайды."
+
+msgid "invitation.api.error.invitationCantBeCanceled"
+msgstr "Бұл шақыруды болдырмау мүмкін емес"
+
+msgid "invitation.api.error.invitationTypeNotHasMailable"
+msgstr "Шақырудың бұл түріне хат белгіленбеген"
+
+msgid "invitation.api.error.operationFailed"
+msgstr "Шақырумен әрекет орындалмады"
+
+msgid "invitation.cancelInvite.actionName"
+msgstr "Шақыруды болдырмау"
+
+msgid "invitation.cancelInvite.message"
+msgstr "Шақыруды болдырмаған соң {$givenName} {$familyName} поштасына жіберілген сілтеме жұмыс істемейді. Шақыру туралы мәліметтер: "
+
+msgid "invitation.cancelInvite.title"
+msgstr "Шақыруды болдырмау"
+
+msgid "invitation.decline.confirm"
+msgstr "Шақырудан бас тарту"
+
+msgid "invitation.decline.confirm.description"
+msgstr "Бұл шақырудан бас тартасыз ба? Төмендегі батырмамен растаңыз."
+
+msgid "invitation.decline.confirm.title"
+msgstr "Шақырудан бас тарту"
+
+msgid "invitation.email.description"
+msgstr "Мысалы: ivanov@example.com"
+
+msgid "invitation.familyName.description"
+msgstr "Пайдаланушының тегін білсеңіз, көрсетіңіз. Пайдаланушы оны өзгерте алады."
+
+msgid "invitation.givenName.description"
+msgstr "Пайдаланушының атын білсеңіз, көрсетіңіз. Пайдаланушы оны өзгерте алады."
+
+msgid "invitation.header"
+msgstr "Шақырулар"
+
+msgid "invitation.inviteToRole.btn"
+msgstr "Рөлге шақыру"
+
+msgid "invitation.management.options"
+msgstr "Шақырумен әрекеттер"
+
+msgid "invitation.masthead.hidden"
+msgstr "Редакция құрамында көрсетпеу"
+
+msgid "invitation.masthead.show"
+msgstr "Редакция құрамында көрсету"
+
+msgid "invitation.orcid.acceptInvitation.message"
+msgstr "Расталмаған. ORCID iD-ді кейін профильде растауға болады."
+
+msgid "invitation.orcid.description"
+msgstr "Шақыруды қабылдағанда пайдаланушы қаласа orcid.org сайтына өтіп, ORCID iD-ін растай алады."
+
+msgid "invitation.removeRoles"
+msgstr "Пайдаланушы рөлден алынды"
+
+msgid "invitation.reviewerAccess.validation.error.reviewAssignmentId.notExisting"
+msgstr "{$reviewAssignmentId} идентификаторлы рецензиялау тапсырмасы жоқ"
+
+msgid "invitation.role.addRole.button"
+msgstr "Тағы рөл қосу"
+
+msgid "invitation.role.dateStart"
+msgstr "Басталу күні"
+
+msgid "invitation.role.masthead"
+msgstr "Редакция құрамы"
+
+msgid "invitation.role.removeRole.button"
+msgstr "Рөлді алып тастау"
+
+msgid "invitation.role.selectRole"
+msgstr "Рөлді таңдаңыз"
+
+msgid "invitation.searchForm.emptyError"
+msgstr "Кемінде бір іздеу шартын көрсетіңіз."
+
+msgid "invitation.step"
+msgstr "ҚАДАМ"
+
+msgid "invitation.tableHeader.name"
+msgstr "Аты"
+
+msgid "invitation.unavailable.description"
+msgstr "Бұл шақыру енді қолжетімсіз: ол қабылданған, одан бас тартылған немесе мерзімі өткен. Журналдың бас редакторына жазыңыз."
+
+msgid "invitation.unavailable.title"
+msgstr "Шақыру қолжетімсіз"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupAssignedToUser"
+msgstr "Шақырылған пайдаланушыда бұл рөл бұрыннан бар"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupNotExisting"
+msgstr "{$userGroupId} идентификаторлы рөл жоқ"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupNotInContext"
+msgstr "Бұл рөл басқа журналға жатады"
+
+msgid "invitation.userRoleAssignment.validation.error.multilingual.primaryLocaleRequired"
+msgstr "{$primaryLocale} тіліндегі мән қажет"
+
+msgid "invitation.userRoleAssignment.validation.error.noUserGroupChanges"
+msgstr "Шақыруды жіберу мүмкін емес: бірде-бір рөл таңдалмаған"
+
+msgid "invitation.userRoleAssignment.validation.error.user.emailMustNotExist"
+msgstr "Шақыруда {$email} мекенжайы көрсетілген, бірақ оны басқа пайдаланушы қолданып жүр."
+
+msgid "invitation.userRoleAssignment.validation.error.user.mustExist"
+msgstr "Шақыруда пайдаланушы ({$userId}) көрсетілген, бірақ мұндай пайдаланушы жоқ."
+
+msgid "invitation.userRoleAssignment.validation.error.userRoles.unexpectedProperties"
+msgstr "{$attribute} элементінде артық өрістер бар: {$properties}."
+
+msgid "invitation.userRoleAssignment.validation.error.username.alreadyExisting"
+msgstr "{$username} атты пайдаланушы бұрыннан бар. Басқа ат таңдаңыз."
+
+msgid "invitation.validation.error.propertyProhibited"
+msgstr ":attribute өрісін толтыруға болмайды"
+
+msgid "invitation.wizard.completeSteps"
+msgstr "Шақырудың қадамдарын орындаңыз"
+
+msgid "invitation.wizard.errors"
+msgstr "Жалғастырмас бұрын түзету қажет қателер бар. Төмендегі мәліметтерді тексеріңіз."
+
+msgid "invitation.wizard.pageTitle"
+msgstr "Пайдаланушыны рөлге шақыру"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr "Сіз пайдаланушыны журналдағы рөлге шақырып жатырсыз"
+
+msgid "invitation.wizard.viewPageTitleDescription"
+msgstr "{$name} пайдаланушысының мәліметтері"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Қайту"
+
+msgid "userInvitation.cancel.message"
+msgstr "Бұл шақыруды болдырмайсыз ба?"
+
+msgid "userInvitation.edit.message"
+msgstr "Шақыруды өзгертсеңіз немесе рөл қоссаңыз, қазіргі шақыру болдырылмай, жаңасы жіберіледі. Жалғастырасыз ба?"
+
+msgid "userInvitation.edit.title"
+msgstr "Шақыруды өзгерту"
+
+msgid "userInvitation.enterDetails.nextButtonLabel"
+msgstr "Сақтау және жалғастыру"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Пайдаланушыны журналдағы рөлге шақыра аласыз"
+
+msgid "userInvitation.enterDetails.stepLabel"
+msgstr "{$step} - Мәліметтер және рөлдер"
+
+msgid "userInvitation.enterDetails.stepName"
+msgstr "Мәліметтер"
+
+msgid "userInvitation.modal.button"
+msgstr "Барлық пайдаланушылар"
+
+msgid "userInvitation.modal.message"
+msgstr "{$email} жаңа рөлге шақырылды. Жауап күтіп тұрғанда шақыру «Пайдаланушылар және рөлдер» бетіндегі «Шақырулар» бөлімінде тұрады."
+
+msgid "userInvitation.modal.title"
+msgstr "Шақыру жіберілді"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Аяқталу күні"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Редакция құрамы"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Рөл"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Басталу күні"
+
+msgid "userInvitation.search.userFound"
+msgstr "Пайдаланушы журналда бұрыннан бар"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "Бұл журналда пайдаланушының рөлі жоқ"
+
+msgid "userInvitation.searchField"
+msgstr "Пайдаланушыны электрондық пошта, пайдаланушы аты немесе ORCID iD бойынша табыңыз - біреуін көрсетіңіз."
+
+msgid "userInvitation.searchField.description"
+msgstr "Мысалы: ivanov@example.com, ivanov_a немесе 0000-0002-1825-0097"
+
+msgid "userInvitation.searchUser.nextButtonLabel"
+msgstr "Пайдаланушыны табу"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr "Пайдаланушыны электрондық пошта, пайдаланушы аты немесе ORCID iD бойынша табыңыз - біреуі жеткілікті. Мұндай пайдаланушы жоқ болса, оны рөлге шақырып, журналға қосуға болады. Ол жүйеде бар болса, мәліметтерін көріп, жаңа рөлдерге шақыруға болады."
+
+msgid "userInvitation.searchUser.stepLabel"
+msgstr "{$step} - Пайдаланушыны іздеу"
+
+msgid "userInvitation.searchUser.stepName"
+msgstr "Пайдаланушыны іздеу"
+
+msgid "userInvitation.sendMail.nextButtonLabel"
+msgstr "Рөлге шақыру"
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr "Пайдаланушыға шақыру, келесі қадамдар, журналдың дербес деректер саясаты және ORCID растау туралы хат жіберіңіз"
+
+msgid "userInvitation.sendMail.stepLabel"
+msgstr "{$step} - Пайдаланушыға хат"
+
+msgid "userInvitation.sendMail.stepName"
+msgstr "Тексеру және шақыру"
+
+msgid "userInvitation.status.invited"
+msgstr "{$date} шақырылды"
+
+msgid "userInvitation.user.disableMessage"
+msgstr "Есептік жазба өшірулі, рөл беруге болмайды. Алдымен оны қосыңыз, содан кейін рөлге шақырыңыз."
+
+msgid "userInvitation.user.disableTitle"
+msgstr "Пайдаланушының есептік жазбасы өшірулі."
+
+msgid "validation.after_or_equal"
+msgstr "Басталу күні бүгіннен ерте болмауы керек"

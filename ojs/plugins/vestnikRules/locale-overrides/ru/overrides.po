@@ -1,0 +1,339 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Исправления перевода ядра OJS. В ядре «Фамилия», а под заголовком стоят
+# поля «Имя» и «Фамилия».
+msgid "user.name"
+msgstr "ФИО"
+
+# Настройки сайта > ORCID: в русском переводе OJS этих строк нет.
+msgid "orcid.manager.siteWide.orcidCustomRedirectBaseUrl"
+msgstr "Свой базовый адрес для возврата с ORCID"
+
+msgid "orcid.manager.siteWide.orcidCustomRedirectBaseUrl.description"
+msgstr "Базовый адрес, из которого строятся адреса возврата с orcid.org. Нужен, только если снаружи сайт открывается по другому адресу, чем base_url (например, за прокси). Действует на весь сайт, даже если общие настройки ORCID выше не включены. Обычно поле пустое."
+
+# Приглашение пользователя на роль (OJS 3.5: «Пользователи и роли» > «Пригласить
+# на роль») и принятие приглашения; ещё несколько строк настроек.
+
+msgid "acceptInvitation.accountDetails.nextButtonLabel"
+msgstr "Сохранить и продолжить"
+
+msgid "acceptInvitation.authorization.message"
+msgstr "Выйдите и войдите под той учётной записью, на которую пришло приглашение."
+
+msgid "acceptInvitation.authorization.shouldBeAnonymous"
+msgstr "Приглашение не принято: вы вошли под другой учётной записью."
+
+msgid "acceptInvitation.cancel.message"
+msgstr "Отменить? Принятие роли будет прервано, и начать заново можно будет только по ссылке из письма с приглашением. Если у вас уже есть учётная запись, вы вернётесь в кабинет."
+
+msgid "acceptInvitation.cancelInvite.button"
+msgstr "Прервать"
+
+msgid "acceptInvitation.cancelInvite.title"
+msgstr "Прервать принятие роли?"
+
+msgid "acceptInvitation.detailsReview.stepLabel"
+msgstr "{$step} - Проверка и создание учётной записи"
+
+msgid "acceptInvitation.detailsReview.stepName"
+msgstr "Проверка и создание учётной записи"
+
+msgid "acceptInvitation.modal.button"
+msgstr "Все материалы"
+
+msgid "acceptInvitation.passwordField.description"
+msgstr "От 10 до 32 символов; можно сочетать заглавные и строчные буквы, цифры и знаки. Не используйте частые пароли и своё имя пользователя или почту."
+
+msgid "acceptInvitation.privacyConsent"
+msgstr "Согласие на обработку данных"
+
+msgid "acceptInvitation.privacyStatement.btn"
+msgstr "Уведомлением о конфиденциальности"
+
+msgid "acceptInvitation.privacyStatement.label"
+msgstr "Да, я даю согласие на сбор и хранение моих данных в соответствии с {$url}"
+
+msgid "acceptInvitation.privacyStatement.validation"
+msgstr "Подтвердите, что вы прочитали Уведомление о конфиденциальности и согласны с ним"
+
+msgid "acceptInvitation.review.accountDetails"
+msgstr "Учётная запись"
+
+msgid "acceptInvitation.review.userDetails"
+msgstr "Сведения пользователя"
+
+msgid "acceptInvitation.skipVerifyOrcid"
+msgstr "Пропустить подтверждение ORCID"
+
+msgid "acceptInvitation.userDetails.form.description"
+msgstr "Укажите сведения, которые помогут нам вести вашу учётную запись"
+
+msgid "acceptInvitation.userDetails.form.name"
+msgstr "Сведения пользователя при принятии приглашения"
+
+msgid "acceptInvitation.userDetails.nextButtonLabel"
+msgstr "Сохранить и продолжить"
+
+msgid "acceptInvitation.userDetails.stepDescription"
+msgstr "Укажите свои сведения: почту, место работы и другие. Изменять их можете только вы. Можно также выбрать, будут ли они видны редактору в вашем профиле."
+
+msgid "acceptInvitation.userDetails.stepLabel"
+msgstr "{$step} - Сведения"
+
+msgid "acceptInvitation.userDetails.stepName"
+msgstr "Сведения"
+
+msgid "acceptInvitation.userDetailsForm.affiliation.description"
+msgstr "Организация, в которой вы работаете или учитесь"
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.description"
+msgstr "Страна, в которой находится ваша организация"
+
+msgid "acceptInvitation.userDetailsForm.countryOfAffiliation.label"
+msgstr "Страна организации"
+
+msgid "acceptInvitation.userDetailsForm.familyName.description"
+msgstr "Фамилия - родовое имя человека."
+
+msgid "acceptInvitation.userDetailsForm.givenName.description"
+msgstr "Личное имя человека."
+
+msgid "acceptInvitation.usernameField.description"
+msgstr "Латинские буквы (заглавные и строчные) и цифры"
+
+msgid "acceptInvitation.verifyOrcid"
+msgstr "Подтвердить ORCID iD"
+
+msgid "acceptInvitation.verifyOrcid.nextButtonLabel"
+msgstr "Сохранить и продолжить"
+
+msgid "acceptInvitation.verifyOrcid.stepLabel"
+msgstr "{$step} - Подтверждение ORCID iD"
+
+msgid "acceptInvitation.verifyOrcid.stepName"
+msgstr "Подтверждение ORCID iD"
+
+msgid "invitation.api.error.initialization.noUserIdAndEmailTogether"
+msgstr "Нельзя указать одновременно адрес почты и пользователя."
+
+msgid "invitation.api.error.invitationCantBeCanceled"
+msgstr "Это приглашение нельзя отменить"
+
+msgid "invitation.api.error.invitationTypeNotHasMailable"
+msgstr "Для этого вида приглашения не задано письмо"
+
+msgid "invitation.api.error.operationFailed"
+msgstr "Не удалось выполнить действие с приглашением"
+
+msgid "invitation.cancelInvite.actionName"
+msgstr "Отменить приглашение"
+
+msgid "invitation.cancelInvite.message"
+msgstr "После отмены приглашения ссылка, отправленная {$givenName} {$familyName} по почте, перестанет работать. Сведения о приглашении: "
+
+msgid "invitation.cancelInvite.title"
+msgstr "Отмена приглашения"
+
+msgid "invitation.decline.confirm"
+msgstr "Отклонить приглашение"
+
+msgid "invitation.decline.confirm.description"
+msgstr "Отклонить это приглашение? Подтвердите кнопкой ниже."
+
+msgid "invitation.decline.confirm.title"
+msgstr "Отклонение приглашения"
+
+msgid "invitation.email.description"
+msgstr "Например: ivanov@example.com"
+
+msgid "invitation.familyName.description"
+msgstr "Если вы знаете фамилию пользователя, укажите её. Пользователь сможет её изменить."
+
+msgid "invitation.givenName.description"
+msgstr "Если вы знаете имя пользователя, укажите его. Пользователь сможет его изменить."
+
+msgid "invitation.header"
+msgstr "Приглашения"
+
+msgid "invitation.inviteToRole.btn"
+msgstr "Пригласить на роль"
+
+msgid "invitation.management.options"
+msgstr "Действия с приглашением"
+
+msgid "invitation.masthead.hidden"
+msgstr "Не показывать в составе редакции"
+
+msgid "invitation.masthead.show"
+msgstr "Показывать в составе редакции"
+
+msgid "invitation.orcid.description"
+msgstr "Приняв приглашение, пользователь сможет перейти на orcid.org и подтвердить свой ORCID iD, если захочет."
+
+msgid "invitation.removeRoles"
+msgstr "Пользователь снят с роли"
+
+msgid "invitation.reviewerAccess.validation.error.reviewAssignmentId.notExisting"
+msgstr "Назначения на рецензию с идентификатором {$reviewAssignmentId} нет"
+
+msgid "invitation.role.addRole.button"
+msgstr "Добавить ещё роль"
+
+msgid "invitation.role.dateStart"
+msgstr "Дата начала"
+
+msgid "invitation.role.removeRole.button"
+msgstr "Убрать роль"
+
+msgid "invitation.role.selectRole"
+msgstr "Выберите роль"
+
+msgid "invitation.searchForm.emptyError"
+msgstr "Укажите хотя бы одно условие поиска."
+
+msgid "invitation.step"
+msgstr "ШАГ"
+
+msgid "invitation.tableHeader.name"
+msgstr "Имя"
+
+msgid "invitation.unavailable.description"
+msgstr "Это приглашение больше недоступно: его уже приняли, отклонили или истёк срок. Обратитесь к главному редактору журнала."
+
+msgid "invitation.unavailable.title"
+msgstr "Приглашение недоступно"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupAssignedToUser"
+msgstr "Эта роль у приглашённого пользователя уже есть"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupNotExisting"
+msgstr "Роли с идентификатором {$userGroupId} нет"
+
+msgid "invitation.userRoleAssignment.validation.error.addUserRoles.userGroupNotInContext"
+msgstr "Эта роль относится к другому журналу"
+
+msgid "invitation.userRoleAssignment.validation.error.multilingual.primaryLocaleRequired"
+msgstr "Нужно значение на языке {$primaryLocale}"
+
+msgid "invitation.userRoleAssignment.validation.error.noUserGroupChanges"
+msgstr "Приглашение нельзя отправить: не выбрано ни одной роли"
+
+msgid "invitation.userRoleAssignment.validation.error.user.emailMustNotExist"
+msgstr "В приглашении указан адрес {$email}, но он уже занят другим пользователем."
+
+msgid "invitation.userRoleAssignment.validation.error.user.mustExist"
+msgstr "В приглашении указан пользователь ({$userId}), но такого пользователя нет."
+
+msgid "invitation.userRoleAssignment.validation.error.userRoles.unexpectedProperties"
+msgstr "В элементе {$attribute} лишние поля: {$properties}."
+
+msgid "invitation.userRoleAssignment.validation.error.username.alreadyExisting"
+msgstr "Пользователь с именем {$username} уже есть. Выберите другое."
+
+msgid "invitation.validation.error.propertyProhibited"
+msgstr "Поле :attribute заполнять нельзя"
+
+msgid "invitation.wizard.completeSteps"
+msgstr "Пройдите шаги приглашения"
+
+msgid "invitation.wizard.errors"
+msgstr "Есть ошибки, которые нужно исправить, прежде чем продолжить. Проверьте сведения ниже."
+
+msgid "invitation.wizard.pageTitle"
+msgstr "Приглашение пользователя на роль"
+
+msgid "invitation.wizard.viewPageTitleDescription"
+msgstr "Сведения пользователя {$name}"
+
+msgid "mailable.changeProfileEmailInvitationNotify.description"
+msgstr "Пользователь, который сменил адрес почты в профиле, получает это письмо, чтобы подтвердить новый адрес."
+
+msgid "manager.setup.enableEnrollmentMasthead"
+msgstr "Состав редакции по ролям"
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr "При желании состав редакции можно составлять автоматически по ролям пользователей, с датами начала и окончания. См. также Настройки > Журнал > Состав редакции."
+
+msgid "manager.setup.enableEnrollmentMasthead.enable"
+msgstr "Показывать состав редакции по ролям пользователей"
+
+msgid "manager.setup.enableEnrollmentMastheadReviewers.enable"
+msgstr "Показывать в составе редакции список рецензентов"
+
+msgid "userInvitation.cancel.goBack"
+msgstr "Вернуться"
+
+msgid "userInvitation.cancel.message"
+msgstr "Отменить это приглашение?"
+
+msgid "userInvitation.edit.message"
+msgstr "Если изменить приглашение или добавить роль, текущее приглашение будет отменено и отправлено новое. Продолжить?"
+
+msgid "userInvitation.edit.title"
+msgstr "Изменение приглашения"
+
+msgid "userInvitation.enterDetails.nextButtonLabel"
+msgstr "Сохранить и продолжить"
+
+msgid "userInvitation.enterDetails.stepLabel"
+msgstr "{$step} - Сведения и роли"
+
+msgid "userInvitation.enterDetails.stepName"
+msgstr "Сведения"
+
+msgid "userInvitation.modal.button"
+msgstr "Все пользователи"
+
+msgid "userInvitation.modal.title"
+msgstr "Приглашение отправлено"
+
+msgid "userInvitation.roleTable.endDate"
+msgstr "Дата окончания"
+
+msgid "userInvitation.roleTable.role"
+msgstr "Роль"
+
+msgid "userInvitation.roleTable.startDate"
+msgstr "Дата начала"
+
+msgid "userInvitation.searchField"
+msgstr "Найдите пользователя по адресу почты, имени пользователя или ORCID iD - укажите что-то одно."
+
+msgid "userInvitation.searchField.description"
+msgstr "Например: ivanov@example.com, ivanov_a или 0000-0002-1825-0097"
+
+msgid "userInvitation.searchUser.nextButtonLabel"
+msgstr "Найти пользователя"
+
+msgid "userInvitation.searchUser.stepLabel"
+msgstr "{$step} - Поиск пользователя"
+
+msgid "userInvitation.searchUser.stepName"
+msgstr "Поиск пользователя"
+
+msgid "userInvitation.sendMail.nextButtonLabel"
+msgstr "Пригласить на роль"
+
+msgid "userInvitation.sendMail.stepLabel"
+msgstr "{$step} - Письмо пользователю"
+
+msgid "userInvitation.sendMail.stepName"
+msgstr "Проверка и приглашение"
+
+msgid "userInvitation.status.invited"
+msgstr "Приглашён {$date}"
+
+msgid "userInvitation.user.disableMessage"
+msgstr "Учётная запись выключена, назначить роль нельзя. Сначала включите её, затем пригласите на роль."
+
+msgid "userInvitation.user.disableTitle"
+msgstr "Учётная запись пользователя выключена."
+
+msgid "validation.after_or_equal"
+msgstr "Дата начала - не раньше сегодняшнего дня"

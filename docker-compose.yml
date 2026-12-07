@@ -1,0 +1,150 @@
+# Вестник ВКУ имени С. Аманжолова - локальное окружение OJS
+# Запуск:   docker compose up -d
+# Остановка: docker compose stop      (данные сохраняются)
+# ВНИМАНИЕ: команду `docker compose down -v` НЕ использовать - она удаляет тома с данными.
+
+# Журналы контейнеров (docker logs, в том числе журнал запросов Apache): без
+# ограничения Docker хранит их бесконечно. До 3 файлов по 10 МБ на контейнер.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: mariadb:11.4
+    container_name: vestnik_ojs_db
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    command: >
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_general_ci
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    restart: unless-stopped
+    logging: *logging
+
+  ojs:
+    # Версия закреплена точно, чтобы на другом устройстве поднялась та же самая.
+    # Обновление: поменять тег и выполнить процедуру апгрейда OJS (не просто up -d).
+    image: pkpofficial/ojs:3_5_0-6
+    container_name: vestnik_ojs_app
+    ports:
+      - "8081:80"
+    volumes:
+      - ojs-files:/var/www/files
+      - ojs-public:/var/www/html/public
+      # Конфиг живёт в проекте, а не только внутри контейнера.
+      - ./config.inc.php:/var/www/html/config.inc.php
+      - ./docker/php-uploads.ini:/usr/local/etc/php/conf.d/zz-uploads.ini:ro
+      - ./docker/apache-security.conf:/etc/apache2/conf-enabled/zz-security.conf:ro
+      # Своя тема: правится в VS Code, контейнер видит изменения сразу.
+      - ./ojs/themes/vestnik:/var/www/html/plugins/themes/vestnik
+      # Правила журнала, которых нет в OJS: число авторов, соседние выпуски.
+      - ./ojs/plugins/vestnikRules:/var/www/html/plugins/generic/vestnikRules
+      - ./ojs/overrides/static-pages-content.tpl:/var/www/html/plugins/generic/staticPages/templates/content.tpl:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  # Перехватчик почты: OJS шлёт письма сюда, наружу ничего не уходит.
+  # Веб-интерфейс со всеми письмами: http://localhost:8025
+  mail:
+    image: axllent/mailpit:v1.21
+    container_name: vestnik_ojs_mail
+    ports:
+      - "8025:8025"
+    environment:
+      MP_MAX_MESSAGES: 500
+      MP_SMTP_AUTH_ACCEPT_ANY: 1
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+    restart: unless-stopped
+    logging: *logging
+
+  # Планировщик OJS: напоминания рецензентам, отметка просроченных рецензий,
+  # очистка временных файлов.
+  cron:
+    image: pkpofficial/ojs:3_5_0-6
+    container_name: vestnik_ojs_cron
+    entrypoint: ["sh", "-c"]
+    command:
+      - >-
+        while true; do
+          php /var/www/html/lib/pkp/tools/scheduler.php run >> /var/www/files/scheduler.log 2>&1;
+          sh /rotate-logs.sh;
+          sleep 60;
+        done
+    volumes:
+      - ojs-files:/var/www/files
+      - ojs-public:/var/www/html/public
+      - ./config.inc.php:/var/www/html/config.inc.php
+      # Плагин правил: его задача о сроках исправлений идёт через этот cron.
+      - ./ojs/plugins/vestnikRules:/var/www/html/plugins/generic/vestnikRules
+      # Ротация scheduler.log, jobs.log, orcid.log (docker/rotate-logs.sh).
+      - ./docker/rotate-logs.sh:/rotate-logs.sh:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  # Очередь заданий OJS: письма подтверждения почты после регистрации (модуль
+  # vestnikRules ставит их в очередь) и другие фоновые задания.
+  jobs:
+    image: pkpofficial/ojs:3_5_0-6
+    container_name: vestnik_ojs_jobs
+    entrypoint: ["sh", "-c"]
+    command:
+      - >-
+        php /var/www/html/lib/pkp/tools/jobs.php work --sleep=3 --tries=3 --timeout=120 --max-time=3600
+        >> /var/www/files/jobs.log 2>&1
+    volumes:
+      - ojs-files:/var/www/files
+      - ojs-public:/var/www/html/public
+      - ./config.inc.php:/var/www/html/config.inc.php
+      - ./ojs/plugins/vestnikRules:/var/www/html/plugins/generic/vestnikRules
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  # Резервное копирование: база и файлы статей, раз в сутки, хранение 14 дней.
+  # Копии складываются в ./backups рядом с проектом.
+  backup:
+    image: mariadb:11.4
+    container_name: vestnik_ojs_backup
+    environment:
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+      RETENTION_DAYS: 14
+      TZ: Asia/Almaty
+    entrypoint: ["sh", "/backup.sh"]
+    volumes:
+      - ./docker/backup.sh:/backup.sh:ro
+      - ./backups:/backups
+      - ojs-files:/data/files:ro
+      - ojs-public:/data/public:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+volumes:
+  db-data:
+  ojs-files:
+  ojs-public:

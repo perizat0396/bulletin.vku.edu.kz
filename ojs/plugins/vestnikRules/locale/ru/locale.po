@@ -1,0 +1,498 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.vestnikRules.name"
+msgstr "Правила журнала «Вестник ВКУ»"
+
+
+msgid "plugins.generic.vestnikRules.tooManyAuthors"
+msgstr "По правилам журнала у статьи может быть не больше {$max} авторов, сейчас указано {$count}."
+
+msgid "plugins.generic.vestnikRules.sameIssue"
+msgstr "В этом выпуске уже есть статья автора: {$authors}. По правилам журнала в одном выпуске публикуется не более одной статьи одного автора, включая соавторство."
+
+msgid "plugins.generic.vestnikRules.adjacentIssue"
+msgstr "Автор есть в соседнем выпуске: {$authors}. По правилам журнала авторы не публикуются в номерах подряд."
+
+msgid "plugins.generic.vestnikRules.description"
+msgstr "Запреты по ТЗ: не больше пяти авторов, рецензирование только после антиплагиата (оригинальность от 70%), решение по рецензиям только после двух рецензий, «Принять» только с томом и номером. Подсказки об авторах в соседних выпусках."
+
+msgid "plugins.generic.vestnikRules.block.originality"
+msgstr "Отправить на рецензирование можно только после проверки на антиплагиат с оригинальностью не ниже {$threshold}%. Сейчас: {$status}."
+
+msgid "plugins.generic.vestnikRules.block.issue"
+msgstr "В производство статья передаётся только с томом и номером выпуска. Их выбирает специалист на странице «Специалист» (кнопка «Принять») или редакция во вкладке «Публикация» → «Выпуск»."
+
+msgid "plugins.generic.vestnikRules.block.reviews"
+msgstr "Решение по итогам рецензирования принимается после {$min} завершённых рецензий, сейчас завершено: {$count}."
+
+msgid "plugins.generic.vestnikRules.originality.title"
+msgstr "Антиплагиат"
+
+msgid "plugins.generic.vestnikRules.originality.description"
+msgstr "Материалы на этапе подачи. Проверка считается пройденной при оригинальности не ниже {$threshold}%. Каждое действие сообщается автору: запись появляется в обсуждениях материала и приходит письмом."
+
+msgid "plugins.generic.vestnikRules.originality.open"
+msgstr "Открыть «Антиплагиат»"
+
+msgid "plugins.generic.vestnikRules.originality.empty"
+msgstr "Новых материалов на этапе подачи нет."
+
+msgid "plugins.generic.vestnikRules.originality.submission"
+msgstr "Материал"
+
+msgid "plugins.generic.vestnikRules.originality.status"
+msgstr "Статус проверки"
+
+msgid "plugins.generic.vestnikRules.originality.action"
+msgstr "Действие"
+
+msgid "plugins.generic.vestnikRules.originality.percent"
+msgstr "Оригинальность, %"
+
+msgid "plugins.generic.vestnikRules.originality.comment"
+msgstr "Комментарий автору (необязательно)"
+
+msgid "plugins.generic.vestnikRules.originality.record"
+msgstr "Записать результат"
+
+msgid "plugins.generic.vestnikRules.originality.start"
+msgstr "Начать проверку"
+
+msgid "plugins.generic.vestnikRules.originality.saved"
+msgstr "Статус материала №{$id} сохранён, автору отправлено сообщение."
+
+msgid "plugins.generic.vestnikRules.originality.error.submission"
+msgstr "Материал не найден, уже ушёл с этапа подачи или не назначен вам."
+
+msgid "plugins.generic.vestnikRules.originality.error.percent"
+msgstr "Укажите оригинальность числом от 0 до 100."
+
+msgid "plugins.generic.vestnikRules.originality.status.none"
+msgstr "не проверялась"
+
+msgid "plugins.generic.vestnikRules.originality.status.checking"
+msgstr "идёт проверка"
+
+msgid "plugins.generic.vestnikRules.originality.status.passed"
+msgstr "пройдена"
+
+msgid "plugins.generic.vestnikRules.originality.status.failed"
+msgstr "не пройдена"
+
+msgid "plugins.generic.vestnikRules.originality.checking.subject"
+msgstr "Проверка статьи на антиплагиат: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.passed.subject"
+msgstr "Проверка на антиплагиат пройдена: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.failed.subject"
+msgstr "Проверка на антиплагиат не пройдена: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.checking.body"
+msgstr "Статья «{$title}» в журнале «{$journal}» проходит проверку на антиплагиат. О результате сообщим отдельно."
+
+msgid "plugins.generic.vestnikRules.originality.passed.body"
+msgstr "Статья «{$title}» прошла проверку на антиплагиат: оригинальность {$percent}% при требуемых {$threshold}%. Статья переходит к редакционной проверке и рецензированию."
+
+msgid "plugins.generic.vestnikRules.originality.failed.body"
+msgstr "Статья «{$title}» не прошла проверку на антиплагиат: оригинальность {$percent}% при требуемых не менее {$threshold}%. Доработайте текст и пришлите исправленную версию ответом в этом обсуждении: кнопка «Добавить сообщение», файл прикрепляется к ответу. Срок - {$days} рабочих дней, до {$deadline} включительно; иначе статья будет отклонена."
+
+msgid "plugins.generic.vestnikRules.originality.link"
+msgstr "Страница материала:"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.subject"
+msgstr "Последний день на исправления: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.body"
+msgstr "Сегодня, {$deadline}, последний день срока на доработку статьи «{$title}» после проверки на антиплагиат. Пришлите исправленную версию ответом в обсуждении. Если она не поступит до конца дня, по правилам журнала ({$days} рабочих дней на исправления) статья будет отклонена."
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.subject"
+msgstr "Последний день на исправления: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.body"
+msgstr "Сегодня, {$deadline}, последний день срока на доработку статьи «{$title}» по замечаниям рецензентов. Загрузите исправленную версию на странице материала. Если она не поступит до конца дня, по правилам журнала ({$days} рабочих дней на исправления) статья будет отклонена."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.subject"
+msgstr "Статья отклонена, срок исправлений истёк: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.body"
+msgstr "Исправленная версия статьи «{$title}» после проверки на антиплагиат не поступила в течение {$days} рабочих дней (срок истёк {$deadline}). По правилам журнала статья отклонена. Доработанную статью можно подать заново как новую."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.subject"
+msgstr "Статья отклонена, срок исправлений истёк: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.body"
+msgstr "Исправленная версия статьи «{$title}» по замечаниям рецензентов не поступила в течение {$days} рабочих дней (срок истёк {$deadline}). По правилам журнала статья отклонена. Доработанную статью можно подать заново как новую."
+
+msgid "plugins.generic.vestnikRules.originality.deadline"
+msgstr "Исправления до {$deadline}"
+
+msgid "plugins.generic.vestnikRules.specialist.title"
+msgstr "Специалист"
+
+msgid "plugins.generic.vestnikRules.specialist.description"
+msgstr "Статьи, которые ответственный секретарь принял после рецензирования, по сериям и разделам. «Принять» - выбрать том и номер, статья уходит в производство. «Отказать» - вернуть статью секретарю с причиной."
+
+msgid "plugins.generic.vestnikRules.specialist.series"
+msgstr "Серия"
+
+msgid "plugins.generic.vestnikRules.specialist.section"
+msgstr "Раздел"
+
+msgid "plugins.generic.vestnikRules.specialist.empty"
+msgstr "Статей для специалиста нет."
+
+msgid "plugins.generic.vestnikRules.specialist.abstract"
+msgstr "Аннотация"
+
+msgid "plugins.generic.vestnikRules.specialist.download"
+msgstr "Скачать"
+
+msgid "plugins.generic.vestnikRules.specialist.accept"
+msgstr "Принять"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptSubmit"
+msgstr "Принять в выпуск"
+
+msgid "plugins.generic.vestnikRules.specialist.reject"
+msgstr "Отказать"
+
+msgid "plugins.generic.vestnikRules.specialist.rejectSubmit"
+msgstr "Вернуть секретарю"
+
+msgid "plugins.generic.vestnikRules.specialist.issue"
+msgstr "Выпуск"
+
+msgid "plugins.generic.vestnikRules.specialist.newIssue"
+msgstr "Новый выпуск (заполните том, номер и год)"
+
+msgid "plugins.generic.vestnikRules.specialist.volume"
+msgstr "Том"
+
+msgid "plugins.generic.vestnikRules.specialist.number"
+msgstr "Номер"
+
+msgid "plugins.generic.vestnikRules.specialist.year"
+msgstr "Год"
+
+msgid "plugins.generic.vestnikRules.specialist.issueHint"
+msgstr "Без тома и номера статью принять нельзя. Если такой выпуск уже есть, будет выбран он."
+
+msgid "plugins.generic.vestnikRules.specialist.published"
+msgstr "опубликован"
+
+msgid "plugins.generic.vestnikRules.specialist.reason"
+msgstr "Причина отказа (увидит секретарь)"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptedIn"
+msgstr "Принята: {$issue}"
+
+msgid "plugins.generic.vestnikRules.specialist.done.accepted"
+msgstr "Статья №{$id} принята и передана в производство."
+
+msgid "plugins.generic.vestnikRules.specialist.done.returned"
+msgstr "Статья №{$id} возвращена секретарю, он получил сообщение с причиной."
+
+msgid "plugins.generic.vestnikRules.specialist.error.submission"
+msgstr "Статья не найдена, уже обработана или относится к серии, где у вас нет роли редактора."
+
+msgid "plugins.generic.vestnikRules.specialist.error.issue"
+msgstr "Выберите выпуск или укажите том (число), номер и год."
+
+msgid "plugins.generic.vestnikRules.specialist.error.reason"
+msgstr "Укажите причину отказа."
+
+msgid "plugins.generic.vestnikRules.specialist.error.decision"
+msgstr "OJS не принял решение по этой статье. Откройте её страницу и проверьте этап."
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.subject"
+msgstr "Специалист вернул статью: {$title}"
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.body"
+msgstr "Специалист {$name} не принял статью «{$title}» к публикации и вернул её на этап рецензирования. Причина:"
+
+msgid "plugins.generic.vestnikRules.profile.city"
+msgstr "Город"
+
+msgid "plugins.generic.vestnikRules.profile.cityInvalid"
+msgstr "Укажите город (не более 120 символов)."
+
+msgid "plugins.generic.vestnikRules.profile.degree"
+msgstr "Учёная степень"
+
+msgid "plugins.generic.vestnikRules.profile.degreeChoose"
+msgstr "Выберите степень"
+
+msgid "plugins.generic.vestnikRules.profile.degreeInvalid"
+msgstr "Выберите учёную степень из списка."
+
+msgid "plugins.generic.vestnikRules.profile.degree.none"
+msgstr "Нет учёной степени"
+
+msgid "plugins.generic.vestnikRules.profile.degree.master"
+msgstr "Магистр"
+
+msgid "plugins.generic.vestnikRules.profile.degree.candidate"
+msgstr "Кандидат наук"
+
+msgid "plugins.generic.vestnikRules.profile.degree.phd"
+msgstr "Доктор PhD"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctor"
+msgstr "Доктор наук"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctorProfile"
+msgstr "Доктор по профилю"
+
+msgid "plugins.generic.vestnikRules.profile.degree.other"
+msgstr "Другая учёная степень"
+
+msgid "plugins.generic.vestnikRules.issuePdf.contents"
+msgstr "Содержание"
+
+msgid "plugins.generic.vestnikRules.issuePdf.failed"
+msgstr "PDF выпуска {$issue} не собран: не читается PDF статьи «{$article}». Замените файл статьи, и PDF выпуска пересоберётся сам."
+
+msgid "plugins.generic.vestnikRules.validation.title"
+msgstr "Подтверждение почты"
+
+msgid "plugins.generic.vestnikRules.validation.lead"
+msgstr "Не пришло письмо со ссылкой для подтверждения почты? Укажите адрес, с которым регистрировались, и мы отправим письмо ещё раз. Ссылка из прежнего письма перестанет действовать."
+
+msgid "plugins.generic.vestnikRules.validation.submit"
+msgstr "Отправить письмо ещё раз"
+
+msgid "plugins.generic.vestnikRules.validation.sent"
+msgstr "Если учётная запись с этим адресом ждёт подтверждения, мы отправили письмо ещё раз. Оно придёт в течение нескольких минут; проверьте и папку «Спам». Повторно отправить письмо можно через 10 минут."
+
+msgid "plugins.generic.vestnikRules.validation.link"
+msgstr "Не пришло письмо для подтверждения почты?"
+
+
+msgid "plugins.generic.vestnikRules.orcid.login"
+msgstr "Войти через ORCID"
+
+msgid "plugins.generic.vestnikRules.orcid.or"
+msgstr "или"
+
+msgid "plugins.generic.vestnikRules.orcid.connect"
+msgstr "Привязать ORCID"
+
+msgid "plugins.generic.vestnikRules.orcid.connected"
+msgstr "ORCID подтверждён и будет привязан к учётной записи:"
+
+msgid "plugins.generic.vestnikRules.orcid.cancel"
+msgstr "Отменить"
+
+msgid "plugins.generic.vestnikRules.orcid.registerHint"
+msgstr "ORCID подтверждается на orcid.org. Привязанный ORCID показывается у ваших статей, и через него можно входить на сайт."
+
+msgid "plugins.generic.vestnikRules.orcid.alreadyLinked"
+msgstr "Этот ORCID уже привязан к другой учётной записи. Войдите через ORCID."
+
+msgid "plugins.generic.vestnikRules.orcid.message.failed"
+msgstr "Не удалось связаться с ORCID. Попробуйте ещё раз или войдите по паролю."
+
+msgid "plugins.generic.vestnikRules.orcid.message.denied"
+msgstr "Вход через ORCID отменён на orcid.org."
+
+msgid "plugins.generic.vestnikRules.orcid.message.disabled"
+msgstr "Учётная запись с этим ORCID отключена. Обратитесь в редакцию."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notValidated"
+msgstr "Почта учётной записи с этим ORCID ещё не подтверждена: откройте ссылку из письма."
+
+msgid "plugins.generic.vestnikRules.orcid.message.alreadyLinked"
+msgstr "Этот ORCID уже привязан к учётной записи. Войдите через ORCID."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notLinked"
+msgstr "Этот ORCID ещё не привязан ни к одной учётной записи. Заполните форму: ORCID будет привязан, и потом можно будет входить через него."
+
+msgid "plugins.generic.vestnikRules.orcid.message.linked"
+msgstr "ORCID подтверждён. Заполните форму: он будет привязан к новой учётной записи."
+
+msgid "plugins.generic.vestnikRules.password.common"
+msgstr "Это один из самых частых паролей: его легко подобрать."
+
+msgid "plugins.generic.vestnikRules.password.repeated"
+msgstr "Пароль состоит из одного повторяющегося символа."
+
+msgid "plugins.generic.vestnikRules.password.identity"
+msgstr "Пароль совпадает с именем пользователя или адресом почты."
+
+msgid "plugins.generic.vestnikRules.password.tooLong"
+msgstr "Пароль должен быть не длиннее 32 символов."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.title"
+msgstr "Заявка в рецензенты"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.lead"
+msgstr "Рецензентами журнала назначаются специалисты с учёной степенью или со значительным научным и публикационным опытом по направлению серии. Заявку рассматривает редакция серии: роль рецензента появится после одобрения, о решении придёт письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.profile"
+msgstr "Данные профиля"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.editProfile"
+msgstr "Изменить данные в профиле"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.application"
+msgstr "Заявка"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topics"
+msgstr "Темы, по которым готовы рецензировать"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsHint"
+msgstr "Через запятую, например: машинное обучение, теплообмен."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experience"
+msgstr "Опыт и публикации"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHint"
+msgstr "Обязательно, если нет учёной степени: несколько строк об опыте в направлении и основные публикации или ссылка на их список."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHintRequired"
+msgstr "Учёной степени в профиле нет, поэтому опишите опыт в направлении и основные публикации или дайте ссылку на их список."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.submit"
+msgstr "Подать заявку"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.after"
+msgstr "О решении придёт письмо на вашу почту."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.sent"
+msgstr "Заявка отправлена в редакцию серии. О решении придёт письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.reviewer"
+msgstr "Вы уже рецензент этой серии."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.pending"
+msgstr "Ваша заявка уже на рассмотрении в редакции серии. О решении придёт письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.retry"
+msgstr "Ваша заявка недавно отклонена. Новую можно подать через {$days} дней после решения."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsRequired"
+msgstr "Укажите темы, по которым готовы рецензировать."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceRequired"
+msgstr "Опишите опыт и публикации (не меньше 20 символов): учёной степени в профиле нет."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optin"
+msgstr "Подать заявку в рецензенты этой серии"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinHint"
+msgstr "Роль рецензента появится после одобрения редакцией, о решении придёт письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinPortal"
+msgstr "Подать заявку в рецензенты"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.series"
+msgstr "Серия, в которой готовы рецензировать"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesChoose"
+msgstr "Выберите серию"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesRequired"
+msgstr "Выберите серию, в которой готовы рецензировать."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.subject"
+msgstr "Новая заявка в рецензенты: {$name}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.body"
+msgstr "<p>Поступила заявка в рецензенты от {$name}. Журнал: {$series}.</p><p>Рассмотреть заявку: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.subject"
+msgstr "Заявки в рецензенты ждут решения: {$count}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.body"
+msgstr "<p>Заявки в рецензенты ждут решения дольше 7 дней. Журнал: {$series}. Ожидающих заявок: {$count}.</p><p>Открыть заявки: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.subject"
+msgstr "Заявка в рецензенты одобрена"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.body"
+msgstr "<p>{$name}, ваша заявка в рецензенты одобрена. Журнал: {$series}.</p><p>Теперь редакция может приглашать вас рецензировать статьи, приглашения будут приходить на эту почту. Порядок рецензирования: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.subject"
+msgstr "Заявка в рецензенты не одобрена"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.body"
+msgstr "<p>{$name}, ваша заявка в рецензенты не одобрена. Журнал: {$series}.</p>{$reason}<p>Новую заявку можно подать через 3 месяца: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.title"
+msgstr "Заявки рецензентов"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.description"
+msgstr "Заявки в рецензенты этой серии. Рецензентами назначаются специалисты с учёной степенью или со значительным научным и публикационным опытом по направлению. Роль выдаётся при одобрении, заявитель получает письмо о решении."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.pending"
+msgstr "Ждут решения"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.empty"
+msgstr "Новых заявок нет."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.decided"
+msgstr "Последние решения"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noDegree"
+msgstr "Без учёной степени"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noOrcid"
+msgstr "не привязан"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.date"
+msgstr "Подана"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approve"
+msgstr "Одобрить"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reject"
+msgstr "Отклонить"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reason"
+msgstr "Причина - её получит заявитель (по желанию)"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejectSubmit"
+msgstr "Отклонить заявку"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approved"
+msgstr "Заявка одобрена: роль рецензента выдана, заявитель получит письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejected"
+msgstr "Заявка отклонена, заявитель получит письмо."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.error"
+msgstr "Заявка не найдена или уже рассмотрена."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.approved"
+msgstr "Одобрена"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.rejected"
+msgstr "Отклонена"
+
+# Ограничение неудачных попыток входа (LoginThrottle).
+
+msgid "plugins.generic.vestnikRules.login.locked"
+msgstr "Слишком много неудачных попыток входа. Вход временно закрыт, попробуйте через {$reason} мин. Если не помните пароль, восстановите его по ссылке «Забыли пароль?»."
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.subject"
+msgstr "Несколько неудачных попыток войти в вашу учётную запись"
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.body"
+msgstr "<p>Здравствуйте, {$name}!</p><p>На сайте «{$site}» было {$attempts} неудачных попыток войти в вашу учётную запись с неверным паролем. Вход в неё закрыт на {$minutes} минут.</p><p>Если это были вы, подождите или восстановите пароль: <a href=\"{$url}\">{$url}</a></p><p>Если это были не вы, после входа смените пароль в профиле. Это письмо отправлено автоматически, отвечать на него не нужно.</p>"
+
+# Язык писем (EmailLanguage).
+
+msgid "plugins.generic.vestnikRules.emailLocale.label"
+msgstr "Язык писем"
+
+msgid "plugins.generic.vestnikRules.emailLocale.hint"
+msgstr "На этом языке придут письма журнала: о подаче, рецензиях и решениях. Изменить можно в профиле, раздел «Контакты»."
+
+msgid "plugins.generic.vestnikRules.emailLocale.invalid"
+msgstr "Выберите язык писем из списка."

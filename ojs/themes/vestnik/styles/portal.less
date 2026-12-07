@@ -1,0 +1,328 @@
+/**
+ * Первая страница портала (templates/frontend/pages/indexSite.tpl).
+ */
+
+// Орнамент «қошқар мүйіз» (бараний рог): четыре завитка вокруг центра и
+// соединительная линия между звеньями.
+@vestnik-ornament: ~'url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2740%27 height=%2714%27 viewBox=%270 0 40 14%27%3E%3Cg fill=%27none%27 stroke=%27%233056D3%27 stroke-width=%271.3%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M0 7H5M35 7H40%27/%3E%3Cpath d=%27M20 7C20 2.5 13 1.5 11.5 4.6C10.3 7.2 13.6 8.6 15 7%27/%3E%3Cpath d=%27M20 7C20 2.5 27 1.5 28.5 4.6C29.7 7.2 26.4 8.6 25 7%27/%3E%3Cpath d=%27M20 7C20 11.5 13 12.5 11.5 9.4C10.3 6.8 13.6 5.4 15 7%27/%3E%3Cpath d=%27M20 7C20 11.5 27 12.5 28.5 9.4C29.7 6.8 26.4 5.4 25 7%27/%3E%3Cpath d=%27M5 7C7 7 8.5 5.5 11.5 4.6M5 7C7 7 8.5 8.5 11.5 9.4M35 7C33 7 31.5 5.5 28.5 4.6M35 7C33 7 31.5 8.5 28.5 9.4%27/%3E%3C/g%3E%3C/svg%3E")';
+
+.vestnik_ornament {
+	height: 14px;
+	margin: 2.75rem 0;
+	background-image: @vestnik-ornament;
+	background-repeat: repeat-x;
+	background-position: center;
+	opacity: 0.45;
+}
+
+.vestnik_portal2 {
+	// --- первый экран: заголовок и описание, справа факты (поиск - в
+	// верхней полосе)
+	&__hero {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: 2rem 4rem;
+		// Факты по центру высоты заголовка с описанием.
+		align-items: center;
+		padding-top: 1.5rem;
+	}
+
+	.pkp_structure_main &__title,
+	&__title {
+		margin: 0 0 0.9rem;
+		padding: 0;
+		border: 0;
+		color: #1c315a;
+		font-size: clamp(2rem, 3.2vw, 2.85rem);
+		font-weight: 700;
+		line-height: 1.12;
+		letter-spacing: -0.015em;
+	}
+
+	&__about {
+		max-width: 62ch;
+		color: #4b5870;
+		font-size: 1.05rem;
+		line-height: 1.6;
+
+		p {
+			margin: 0;
+		}
+	}
+
+	// Факты: число крупно, подпись под ним; все в одну строку.
+	&__facts {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.5rem 3rem;
+		margin: 0;
+
+		> div {
+			display: flex;
+			flex-direction: column-reverse;
+		}
+
+		dt {
+			color: #6b7489;
+			font-size: 0.85rem;
+			font-weight: 400;
+		}
+
+		dd {
+			margin: 0;
+			color: #1c315a;
+			font-size: 2.1rem;
+			font-weight: 700;
+			line-height: 1.1;
+			font-variant-numeric: tabular-nums;
+		}
+	}
+
+	&__series {
+		margin-bottom: 3.5rem;
+	}
+}
+
+// --- пять серий одним рядом: обложка, название, сведения, ссылки
+.vestnik_shelf2 {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 2.5rem 2rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pkp_page_index .journals > ul.vestnik_shelf2 > li,
+.vestnik_shelf2__item {
+	display: flex;
+	flex-direction: column;
+	// Колонка серии по центру: на широкой странице колонки шире обложки, и
+	// прижатые влево обложки стояли неровно относительно ленты орнамента.
+	align-items: center;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	text-align: center;
+}
+
+.vestnik_shelf2__cover {
+	display: block;
+	align-self: center;
+	margin-bottom: 1.15rem;
+	line-height: 0;
+	perspective: 600px;
+
+	.vestnik_cover.vestnik_cover--mini {
+		width: 146px;
+		min-height: 204px;
+		padding: 0.85rem 0.6rem 0;
+		box-shadow: 0 6px 14px rgba(8, 20, 60, 0.18);
+		transform-origin: left center;
+		transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+		.vestnik_cover__logo {
+			width: 36px;
+			margin-bottom: 0.35rem;
+		}
+
+		.vestnik_cover__big {
+			font-size: 0.68rem;
+		}
+
+		.vestnik_cover__series {
+			width: calc(100% + 1.2rem);
+			margin: auto -0.6rem 0;
+			padding: 0.4rem 0.35rem;
+			font-size: 0.5rem;
+			line-height: 1.3;
+		}
+	}
+}
+
+// При наведении на серию обложка приоткрывается, как книга на полке.
+.vestnik_shelf2__item:hover .vestnik_cover.vestnik_cover--mini,
+.vestnik_shelf2__item:focus-within .vestnik_cover.vestnik_cover--mini {
+	box-shadow: 10px 10px 22px rgba(8, 20, 60, 0.22);
+	transform: rotateY(-14deg);
+}
+
+.pkp_structure_main .vestnik_shelf2__title,
+.vestnik_shelf2__title {
+	margin: 0 0 0.6rem;
+	padding: 0;
+	border: 0;
+	font-size: 1.02rem;
+	font-weight: 700;
+	line-height: 1.35;
+
+	a {
+		color: #1c315a;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			color: @vestnik-blue;
+			text-decoration: underline;
+		}
+	}
+}
+
+.vestnik_shelf2__meta {
+	margin: 0 0 0.8rem;
+	font-size: 0.85rem;
+	line-height: 1.5;
+
+	> div {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0 0.4rem;
+	}
+
+	dt {
+		color: #6b7489;
+		font-weight: 400;
+
+		&::after {
+			content: ":";
+		}
+	}
+
+	dd {
+		margin: 0;
+		color: #1c315a;
+		font-variant-numeric: tabular-nums;
+	}
+
+	a {
+		color: @vestnik-blue-dark;
+	}
+}
+
+.pkp_page_index .journals .vestnik_shelf2__links,
+.vestnik_shelf2__links {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.3rem;
+	margin: auto 0 0;
+
+	a {
+		color: @vestnik-blue-dark;
+		font-size: 0.9rem;
+		font-weight: 600;
+		text-decoration: none;
+
+		&::after {
+			content: " \2192";
+		}
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+}
+
+@media (max-width: 1199px) {
+	.vestnik_shelf2 {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 991px) {
+	.vestnik_portal2__hero {
+		grid-template-columns: minmax(0, 1fr);
+		align-items: start;
+	}
+
+	.vestnik_portal2__facts {
+		justify-content: flex-start;
+	}
+}
+
+@media (max-width: 767px) {
+	.vestnik_shelf2 {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 2rem 1.25rem;
+	}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vestnik_shelf2__cover .vestnik_cover.vestnik_cover--mini {
+		transition: none;
+	}
+
+	.vestnik_shelf2__item:hover .vestnik_cover.vestnik_cover--mini,
+	.vestnik_shelf2__item:focus-within .vestnik_cover.vestnik_cover--mini {
+		transform: none;
+	}
+}
+
+// --- подвал портала: три колонки - о портале, серии, издатель
+@media (min-width: 768px) {
+	.vestnik_footer_columns:has(> .vestnik_footer_col--series) {
+		grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr) minmax(0, 1fr);
+	}
+
+	.vestnik_footer_col--series ul {
+		column-count: 2;
+		column-gap: 2rem;
+	}
+}
+
+// Серии в подвале - с точкой, без разделительных линий.
+.vestnik_footer_col--series li {
+	position: relative;
+	padding: 0.3rem 0 0.3rem 1rem;
+	border-bottom: 0;
+	break-inside: avoid;
+
+	&::before {
+		content: "";
+		position: absolute;
+		top: 0.85em;
+		left: 0;
+		width: 5px;
+		height: 5px;
+		border-radius: 50%;
+		background: rgba(255, 255, 255, 0.55);
+	}
+}
+
+.vestnik_footer_col--publisher {
+	strong {
+		display: block;
+		margin-bottom: 0.4rem;
+		color: #fff;
+	}
+
+	p {
+		margin: 0 0 0.3rem;
+		opacity: 0.85;
+	}
+
+	a {
+		color: #fff;
+	}
+}
+
+// 1024-1199 px: три серии в ряд, вторая строка (две) - по центру.
+@media (min-width: 768px) and (max-width: 1199px) {
+	.vestnik_shelf2 {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 2.5rem 2rem;
+
+		> li {
+			width: ~"calc((100% - 4rem) / 3)";
+		}
+	}
+
+	.vestnik_footer_col--series ul {
+		column-count: 1;
+	}
+}

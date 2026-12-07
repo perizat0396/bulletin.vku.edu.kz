@@ -1,0 +1,67 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}"
+    },
+    "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+    },
+    "tasks": [
+        {
+            "label": "Вестник: запустить",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Вестник: остановить",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Stop"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Вестник: статус",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Status"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Вестник: логи OJS",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Logs", "-Follow"],
+            "isBackground": true,
+            "problemMatcher": []
+        },
+        {
+            "label": "Вестник: логи планировщика",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Logs", "-Service", "cron"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Вестник: резервная копия",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Backup"],
+            "problemMatcher": []
+        },
+        {
+            "label": "Вестник: пересоздать контейнеры",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "run.ps1", "-Rebuild"],
+            "problemMatcher": []
+        }
+    ]
+}

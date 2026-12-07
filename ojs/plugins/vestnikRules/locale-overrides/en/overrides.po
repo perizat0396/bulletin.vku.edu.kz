@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Accepting a role invitation: OJS says "at least 6 characters", the site
+# requires 10 to 32 and checks common passwords (PasswordRules::checkInvitation).
+msgid "acceptInvitation.passwordField.description"
+msgstr "Between 10 and 32 characters; you can combine uppercase and lowercase letters, numbers and symbols. Do not use common passwords or your username or email."

@@ -1,0 +1,252 @@
+{
+  "_comment": "Тексты писем журнала. {$...} подставляет OJS, {journal_name}, {guidelines_url}, {review_url}, {contact_email} - скрипт сидинга.",
+  "templates": {
+    "SUBMISSION_ACK": {
+      "note": "Автору сразу после подачи материала.",
+      "subject": {
+        "ru": "Материал получен: {$submissionTitle}",
+        "kk": "Материал қабылданды: {$submissionTitle}",
+        "en": "Submission received: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редакция журнала «{journal_name}» получила Ваш материал «{$submissionTitle}». Сначала редакция проверит соответствие тематике, комплектность файлов и оформление, затем материал будет передан на рецензирование.</p><p>Следить за ходом рассмотрения можно на странице материала: {$authorSubmissionUrl}. Имя пользователя для входа: {$recipientUsername}.</p><p>Требования к оформлению: {guidelines_url}</p><p>{$contextSignature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналының редакциясы Сіздің «{$submissionTitle}» материалыңызды алды. Алдымен редакция тақырыпқа сәйкестігін, файлдардың толықтығын және рәсімделуін тексереді, содан кейін материал рецензиялауға жіберіледі.</p><p>Қарастыру барысын материал бетінен бақылауға болады: {$authorSubmissionUrl}. Кіру үшін пайдаланушы аты: {$recipientUsername}.</p><p>Рәсімдеу талаптары: {guidelines_url}</p><p>{$contextSignature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>The editorial office of {journal_name} has received your submission \"{$submissionTitle}\". We will first check that it fits the scope of the journal and that the files and formatting are complete, and then send it out for review.</p><p>You can follow its progress on the submission page: {$authorSubmissionUrl}. Your username is {$recipientUsername}.</p><p>Author guidelines: {guidelines_url}</p><p>{$contextSignature}</p>"
+      }
+    },
+    "REVIEW_REQUEST": {
+      "note": "Приглашение рецензенту.",
+      "subject": {
+        "ru": "Приглашение рецензировать материал для журнала «{journal_name}»",
+        "kk": "«{journal_name}» журналы үшін материалды рецензиялауға шақыру",
+        "en": "Invitation to review a submission for {journal_name}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редакция журнала «{journal_name}» приглашает Вас отрецензировать материал. Рецензирование двойное анонимное: имя автора Вам не раскрывается, Ваше имя не раскрывается автору.</p><p><strong>{$submissionTitle}</strong></p><p>{$submissionAbstract}</p><p>Просим подтвердить согласие или отказаться до {$responseDueDate}. Если Вы согласитесь, рецензию ждём до {$reviewDueDate}.</p><p>Порядок рецензирования: {review_url}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналының редакциясы Сізді материалды рецензиялауға шақырады. Рецензиялау қос анонимді: автордың аты Сізге ашылмайды, Сіздің атыңыз авторға ашылмайды.</p><p><strong>{$submissionTitle}</strong></p><p>{$submissionAbstract}</p><p>Келісіміңізді растауды немесе бас тартуды {$responseDueDate} дейін сұраймыз. Келіскен жағдайда рецензияны {$reviewDueDate} дейін күтеміз.</p><p>Рецензиялау тәртібі: {review_url}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>The editorial office of {journal_name} invites you to review a submission. Review is double anonymous: the author is not named to you, and you are not named to the author.</p><p><strong>{$submissionTitle}</strong></p><p>{$submissionAbstract}</p><p>Please accept or decline the invitation by {$responseDueDate}. If you accept, the review is due by {$reviewDueDate}.</p><p>Peer review procedure: {review_url}</p><p>{$signature}</p>"
+      }
+    },
+    "REVIEW_REMIND": {
+      "note": "Напоминание рецензенту о сроке.",
+      "subject": {
+        "ru": "Напоминание: рецензия для журнала «{journal_name}»",
+        "kk": "Еске салу: «{journal_name}» журналына арналған рецензия",
+        "en": "Reminder: review for {journal_name}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Напоминаем о рецензии на материал «{$submissionTitle}» для журнала «{journal_name}». Срок - {$reviewDueDate}.</p><p>Если нужен дополнительный срок или появились обстоятельства, мешающие рецензированию, напишите в редакцию: {contact_email}.</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналына арналған «{$submissionTitle}» материалының рецензиясын еске саламыз. Мерзімі - {$reviewDueDate}.</p><p>Қосымша мерзім қажет болса немесе рецензиялауға кедергі болатын жағдай туындаса, редакцияға жазыңыз: {contact_email}.</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>This is a reminder about your review of \"{$submissionTitle}\" for {journal_name}. The review is due by {$reviewDueDate}.</p><p>If you need more time, or circumstances prevent you from completing the review, please write to the editorial office: {contact_email}.</p><p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_REVISIONS": {
+      "note": "Запрос доработки автору.",
+      "subject": {
+        "ru": "Требуется доработка: {$submissionTitle}",
+        "kk": "Пысықтау қажет: {$submissionTitle}",
+        "en": "Revisions requested: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Материал «{$submissionTitle}» рассмотрен рецензентами. Редакция журнала «{journal_name}» предлагает доработать его с учётом замечаний.</p><p>Ответьте на каждое замечание и загрузите исправленную версию на странице материала.</p><p>{$signature}</p><p>Замечания рецензентов:</p>{$allReviewerComments}",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{$submissionTitle}» материалын рецензенттер қарады. «{journal_name}» журналының редакциясы ескертулерді ескере отырып пысықтауды ұсынады.</p><p>Әр ескертуге жауап беріп, түзетілген нұсқаны материал бетіне жүктеңіз.</p><p>{$signature}</p><p>Рецензенттердің ескертулері:</p>{$allReviewerComments}",
+        "en": "<p>Dear {$recipientName},</p><p>Your submission \"{$submissionTitle}\" has been reviewed. The editorial office of {journal_name} invites you to revise it in response to the comments.</p><p>Please respond to each comment and upload the revised version on the submission page.</p><p>{$signature}</p><p>Reviewer comments:</p>{$allReviewerComments}"
+      }
+    },
+    "EDITOR_DECISION_ACCEPT": {
+      "note": "Материал принят.",
+      "subject": {
+        "ru": "Материал принят к публикации: {$submissionTitle}",
+        "kk": "Материал жариялауға қабылданды: {$submissionTitle}",
+        "en": "Submission accepted: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Материал «{$submissionTitle}» принят к публикации в журнале «{journal_name}».</p><p>Дальше материал проходит литературное редактирование и вёрстку. О включении в конкретный выпуск редакция сообщит отдельно; статье будет присвоен DOI.</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{$submissionTitle}» материалы «{journal_name}» журналында жариялауға қабылданды.</p><p>Әрі қарай материал әдеби редакциялау мен беттеуден өтеді. Нақты шығарылымға енгізу туралы редакция бөлек хабарлайды; мақалаға DOI беріледі.</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Your submission \"{$submissionTitle}\" has been accepted for publication in {journal_name}.</p><p>It will now go through copyediting and typesetting. The editorial office will let you know which issue it appears in; the article will be assigned a DOI.</p><p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_DECLINE": {
+      "note": "Материал отклонён.",
+      "subject": {
+        "ru": "Решение по материалу: {$submissionTitle}",
+        "kk": "Материал бойынша шешім: {$submissionTitle}",
+        "en": "Decision on your submission: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редакция журнала «{journal_name}» рассмотрела материал «{$submissionTitle}» и приняла решение отклонить его.</p><p>Замечания рецензентов приведены ниже. Решение не мешает Вам направить работу в другое издание.</p><p>{$signature}</p>{$allReviewerComments}",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналының редакциясы «{$submissionTitle}» материалын қарап, оны қабылдамау туралы шешім қабылдады.</p><p>Рецензенттердің ескертулері төменде келтірілген. Бұл шешім жұмысты басқа басылымға жіберуге кедергі емес.</p><p>{$signature}</p>{$allReviewerComments}",
+        "en": "<p>Dear {$recipientName},</p><p>The editorial office of {journal_name} has considered your submission \"{$submissionTitle}\" and decided not to accept it.</p><p>The reviewer comments are given below. This decision does not prevent you from submitting the work elsewhere.</p><p>{$signature}</p>{$allReviewerComments}"
+      }
+    },
+    "ISSUE_PUBLISH_NOTIFY": {
+      "note": "Читателям о новом выпуске.",
+      "subject": {
+        "ru": "Вышел новый выпуск: {$issueIdentification}",
+        "kk": "Жаңа шығарылым жарық көрді: {$issueIdentification}",
+        "en": "New issue published: {$issueIdentification}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Журнал «{journal_name}» опубликовал выпуск {$issueIdentification}. Все материалы доступны без подписки и платы.</p>{$issueToc}<p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналы {$issueIdentification} шығарылымын жариялады. Барлық материалдар жазылымсыз және ақысыз қолжетімді.</p>{$issueToc}<p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>{journal_name} has published issue {$issueIdentification}. All materials are available without subscription or fees.</p>{$issueToc}<p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_SEND_TO_EXTERNAL": {
+      "note": "Автору: материал передан на рецензирование.",
+      "subject": {
+        "ru": "Материал передан на рецензирование: {$submissionTitle}",
+        "kk": "Материал рецензиялауға жіберілді: {$submissionTitle}",
+        "en": "Submission sent for review: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Материал «{$submissionTitle}» прошёл первичную проверку в журнале «{journal_name}» и передан на рецензирование. Рецензирование двойное анонимное.</p><p>О результатах редакция сообщит отдельным письмом. Передача на рецензирование не означает принятия к публикации.</p><p>Порядок рецензирования: {review_url}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{$submissionTitle}» материалы «{journal_name}» журналында бастапқы тексеруден өтіп, рецензиялауға жіберілді. Рецензиялау қос анонимді.</p><p>Нәтижесі туралы редакция бөлек хатпен хабарлайды. Рецензиялауға жіберу жариялауға қабылданғанын білдірмейді.</p><p>Рецензиялау тәртібі: {review_url}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Your submission \"{$submissionTitle}\" has passed the initial check at {journal_name} and has been sent for review. Review is double anonymous.</p><p>The editorial office will write to you separately with the outcome. Being sent for review does not mean acceptance for publication.</p><p>Peer review procedure: {review_url}</p><p>{$signature}</p>"
+      }
+    },
+    "REVIEW_ACK": {
+      "note": "Рецензенту: рецензия получена.",
+      "subject": {
+        "ru": "Рецензия получена: {$submissionTitle}",
+        "kk": "Рецензия алынды: {$submissionTitle}",
+        "en": "Review received: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редакция журнала «{journal_name}» получила Вашу рецензию на материал «{$submissionTitle}». Благодарим за работу и за соблюдение срока.</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналының редакциясы «{$submissionTitle}» материалына жазған рецензияңызды алды. Еңбегіңіз үшін алғыс білдіреміз.</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>The editorial office of {journal_name} has received your review of \"{$submissionTitle}\". Thank you for your work.</p><p>{$signature}</p>"
+      }
+    },
+    "REVIEW_COMPLETE": {
+      "note": "Редактору: рецензент завершил рецензию.",
+      "subject": {
+        "ru": "Рецензия получена: №{$submissionId} «{$submissionTitle}»",
+        "kk": "Рецензия алынды: №{$submissionId} «{$submissionTitle}»",
+        "en": "Review completed: #{$submissionId} \"{$submissionTitle}\""
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Рецензент {$reviewerName} завершил рецензию на материал №{$submissionId} {$authorsShort} «{$submissionTitle}» в журнале «{journal_name}».</p><p>Рекомендация: {$reviewRecommendation}<br>Тип рецензирования: {$reviewMethod}</p><p>Рецензия и файлы доступны в карточке материала.</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>Рецензент {$reviewerName} «{journal_name}» журналындағы №{$submissionId} {$authorsShort} «{$submissionTitle}» материалына рецензияны аяқтады.</p><p>Ұсыным: {$reviewRecommendation}<br>Рецензиялау түрі: {$reviewMethod}</p><p>Рецензия мен файлдар материал карточкасында қолжетімді.</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Reviewer {$reviewerName} has completed the review of submission #{$submissionId} {$authorsShort} \"{$submissionTitle}\" for {journal_name}.</p><p>Recommendation: {$reviewRecommendation}<br>Review type: {$reviewMethod}</p><p>The review and files are available on the submission page.</p>"
+      }
+    },
+    "EDITOR_ASSIGN_SUBMISSION": {
+      "note": "Редактору: материал назначен вручную (шаблон для формы назначения).",
+      "subject": {
+        "ru": "Новый материал в журнале «{journal_name}»: {$submissionTitle}",
+        "kk": "«{journal_name}» журналындағы жаңа материал: {$submissionTitle}",
+        "en": "New submission in {journal_name}: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Вам назначен материал «{$submissionTitle}» ({$authors}).</p><p>{$submissionAbstract}</p><p>Проверьте соответствие тематике, комплектность файлов и оформление и примите решение: отправить на рецензирование или вернуть автору. Материал: {$submissionUrl}</p><p>{$contextSignature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>Сізге «{$submissionTitle}» материалы ({$authors}) тағайындалды.</p><p>{$submissionAbstract}</p><p>Тақырыпқа сәйкестігін, файлдардың толықтығын және рәсімделуін тексеріп, шешім қабылдаңыз: рецензиялауға жіберу немесе авторға қайтару. Материал: {$submissionUrl}</p><p>{$contextSignature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>You have been assigned the submission \"{$submissionTitle}\" ({$authors}).</p><p>{$submissionAbstract}</p><p>Please check scope, completeness of files and formatting, and decide whether to send it for review or return it to the author. Submission: {$submissionUrl}</p><p>{$contextSignature}</p>"
+      }
+    },
+    "EDITOR_DECISION_INITIAL_DECLINE": {
+      "note": "Автору: отклонено до рецензирования.",
+      "subject": {
+        "ru": "Решение по материалу: {$submissionTitle}",
+        "kk": "Материал бойынша шешім: {$submissionTitle}",
+        "en": "Decision on your submission: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редакция журнала «{journal_name}» рассмотрела материал «{$submissionTitle}» на этапе первичной проверки и не может передать его на рецензирование: материал не соответствует тематике или требованиям журнала.</p><p>Требования к материалам: {guidelines_url}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналының редакциясы «{$submissionTitle}» материалын бастапқы тексеру кезеңінде қарады және оны рецензиялауға жібере алмайды: материал журналдың тақырыбына немесе талаптарына сәйкес келмейді.</p><p>Материалдарға қойылатын талаптар: {guidelines_url}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>The editorial office of {journal_name} has considered \"{$submissionTitle}\" at the initial check and cannot send it for review: the submission does not match the scope or requirements of the journal.</p><p>Author guidelines: {guidelines_url}</p><p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_NOTIFY_REVIEWERS": {
+      "note": "Рецензентам: редакция приняла решение по материалу.",
+      "subject": {
+        "ru": "Решение по материалу, который Вы рецензировали: «{journal_name}»",
+        "kk": "Сіз рецензиялаған материал бойынша шешім: «{journal_name}»",
+        "en": "Decision on the submission you reviewed: {journal_name}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Благодарим за рецензию на материал «{$submissionTitle}» для журнала «{journal_name}». Редакция приняла решение:</p><p>{$decisionDescription}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналына арналған «{$submissionTitle}» материалына жазған рецензияңыз үшін алғыс білдіреміз. Редакция шешім қабылдады:</p><p>{$decisionDescription}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Thank you for reviewing \"{$submissionTitle}\" for {journal_name}. The editorial office has made a decision:</p><p>{$decisionDescription}</p><p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_SEND_TO_PRODUCTION": {
+      "note": "Автору: материал передан на вёрстку.",
+      "subject": {
+        "ru": "Материал передан на вёрстку: {$submissionTitle}",
+        "kk": "Материал беттеуге жіберілді: {$submissionTitle}",
+        "en": "Submission sent to production: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Редактирование материала «{$submissionTitle}» в журнале «{journal_name}» завершено, материал передан на вёрстку. Редакция подготовит PDF-версию и включит статью в выпуск; если понадобится Ваша проверка гранки, мы напишем.</p><p>Страница материала: {$authorSubmissionUrl}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{journal_name}» журналындағы «{$submissionTitle}» материалын редакциялау аяқталды, материал беттеуге жіберілді. Редакция PDF нұсқасын дайындап, мақаланы шығарылымға енгізеді; беттеуді тексеру қажет болса, жазамыз.</p><p>Материал беті: {$authorSubmissionUrl}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Editing of \"{$submissionTitle}\" for {journal_name} is complete and the submission has been sent to production. The editorial office will prepare the PDF and include the article in an issue; we will write if we need you to check the proof.</p><p>Submission page: {$authorSubmissionUrl}</p><p>{$signature}</p>"
+      }
+    },
+    "EDITOR_DECISION_SKIP_REVIEW": {
+      "note": "Автору: принято без внешнего рецензирования.",
+      "subject": {
+        "ru": "Материал принят к публикации: {$submissionTitle}",
+        "kk": "Материал жариялауға қабылданды: {$submissionTitle}",
+        "en": "Submission accepted: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Материал «{$submissionTitle}» принят к публикации в журнале «{journal_name}» решением редакции без внешнего рецензирования.</p><p>Дальше материал проходит литературное редактирование и вёрстку. О включении в выпуск редакция сообщит отдельно. Страница материала: {$authorSubmissionUrl}</p><p>{$signature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>«{$submissionTitle}» материалы редакцияның шешімімен сыртқы рецензиялаусыз «{journal_name}» журналында жариялауға қабылданды.</p><p>Әрі қарай материал әдеби редакциялау мен беттеуден өтеді. Шығарылымға енгізу туралы редакция бөлек хабарлайды. Материал беті: {$authorSubmissionUrl}</p><p>{$signature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>\"{$submissionTitle}\" has been accepted for publication in {journal_name} by editorial decision without external review.</p><p>It will now go through copyediting and typesetting. The editorial office will let you know which issue it appears in. Submission page: {$authorSubmissionUrl}</p><p>{$signature}</p>"
+      }
+    },
+    "REVIEW_CONFIRM": {
+      "note": "Редактору: рецензент согласился.",
+      "subject": {
+        "ru": "Рецензент согласился: №{$submissionId} «{$submissionTitle}»",
+        "kk": "Рецензент келісті: №{$submissionId} «{$submissionTitle}»",
+        "en": "Reviewer accepted: #{$submissionId} \"{$submissionTitle}\""
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Рецензент {$reviewerName} согласился отрецензировать материал №{$submissionId} {$authorsShort} «{$submissionTitle}» в журнале «{journal_name}».</p><p>Тип рецензирования: {$reviewMethod}<br>Срок рецензии: {$reviewDueDate}</p><p>Материал: {$submissionUrl}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>Рецензент {$reviewerName} «{journal_name}» журналындағы №{$submissionId} {$authorsShort} «{$submissionTitle}» материалын рецензиялауға келісті.</p><p>Рецензиялау түрі: {$reviewMethod}<br>Рецензия мерзімі: {$reviewDueDate}</p><p>Материал: {$submissionUrl}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>Reviewer {$reviewerName} has agreed to review submission #{$submissionId} {$authorsShort} \"{$submissionTitle}\" for {journal_name}.</p><p>Review type: {$reviewMethod}<br>Review due: {$reviewDueDate}</p><p>Submission: {$submissionUrl}</p>"
+      }
+    },
+    "REVIEW_DECLINE": {
+      "note": "Редакции от рецензента: отказ от рецензирования.",
+      "subject": {
+        "ru": "Отказ от рецензирования: {$submissionTitle}",
+        "kk": "Рецензиялаудан бас тарту: {$submissionTitle}",
+        "en": "Unable to review: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Уважаемая редакция журнала «{journal_name}»!</p><p>К сожалению, я не могу отрецензировать материал «{$submissionTitle}». Благодарю за приглашение.</p><p>{$senderName}</p>",
+        "kk": "<p>«{journal_name}» журналының құрметті редакциясы!</p><p>Өкінішке қарай, «{$submissionTitle}» материалын рецензиялай алмаймын. Шақыруыңыз үшін рақмет.</p><p>{$senderName}</p>",
+        "en": "<p>Dear editorial office of {journal_name},</p><p>Unfortunately I am unable to review \"{$submissionTitle}\". Thank you for the invitation.</p><p>{$senderName}</p>"
+      }
+    },
+    "REVISED_VERSION_NOTIFY": {
+      "note": "Редактору: автор загрузил исправленную версию.",
+      "subject": {
+        "ru": "Исправленная версия: {$authorsShort} «{$submissionTitle}»",
+        "kk": "Түзетілген нұсқа: {$authorsShort} «{$submissionTitle}»",
+        "en": "Revised version: {$authorsShort} \"{$submissionTitle}\""
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Автор загрузил исправленную версию материала {$authorsShort} «{$submissionTitle}» в журнале «{journal_name}». Просмотрите её и примите решение: принять, запросить ещё одну доработку или открыть новый раунд рецензирования.</p><p>Материал: {$submissionUrl}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>Автор «{journal_name}» журналындағы {$authorsShort} «{$submissionTitle}» материалының түзетілген нұсқасын жүктеді. Оны қарап, шешім қабылдаңыз: қабылдау, тағы пысықтауды сұрау немесе рецензиялаудың жаңа раундын ашу.</p><p>Материал: {$submissionUrl}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>The author has uploaded a revised version of {$authorsShort} \"{$submissionTitle}\" for {journal_name}. Please review it and decide whether to accept, request further revisions or start a new review round.</p><p>Submission: {$submissionUrl}</p>"
+      }
+    },
+    "EDITOR_ASSIGN": {
+      "note": "Редактору: материал назначен автоматически при подаче.",
+      "subject": {
+        "ru": "Новый материал в журнале «{journal_name}»: {$submissionTitle}",
+        "kk": "«{journal_name}» журналындағы жаңа материал: {$submissionTitle}",
+        "en": "New submission in {journal_name}: {$submissionTitle}"
+      },
+      "body": {
+        "ru": "<p>Здравствуйте, {$recipientName}!</p><p>Вам назначен материал «{$submissionTitle}» ({$authors}).</p><p>{$submissionAbstract}</p><p>Проверьте соответствие тематике, комплектность файлов и оформление и примите решение: отправить на рецензирование или вернуть автору. Материал: {$submissionUrl}</p><p>{$contextSignature}</p>",
+        "kk": "<p>Сәлеметсіз бе, {$recipientName}!</p><p>Сізге «{$submissionTitle}» материалы ({$authors}) тағайындалды.</p><p>{$submissionAbstract}</p><p>Тақырыпқа сәйкестігін, файлдардың толықтығын және рәсімделуін тексеріп, шешім қабылдаңыз: рецензиялауға жіберу немесе авторға қайтару. Материал: {$submissionUrl}</p><p>{$contextSignature}</p>",
+        "en": "<p>Dear {$recipientName},</p><p>You have been assigned the submission \"{$submissionTitle}\" ({$authors}).</p><p>{$submissionAbstract}</p><p>Please check scope, completeness of files and formatting, and decide whether to send it for review or return it to the author. Submission: {$submissionUrl}</p><p>{$contextSignature}</p>"
+      }
+    }
+  }
+}

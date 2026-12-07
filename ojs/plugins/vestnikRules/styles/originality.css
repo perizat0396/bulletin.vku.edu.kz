@@ -1,0 +1,57 @@
+/* Страница «Антиплагиат» (templates/originality.tpl). */
+.vestnik_originality { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 1rem; }
+.vestnik_originality__table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.vestnik_originality__table th { text-align: left; padding: 0.5rem; border-bottom: 2px solid #ddd; }
+.vestnik_originality__table td { vertical-align: top; padding: 0.75rem 0.5rem; border-bottom: 1px solid #eee; }
+.vestnik_originality__table td:first-child { width: 3rem; }
+.vestnik_originality__table td:last-child { width: 26rem; }
+.vestnik_originality__meta { color: #555; font-size: 0.8125rem; margin-top: 0.25rem; }
+.vestnik_originality__status { display: inline-block; padding: 0.125rem 0.5rem; border-radius: 3px; font-weight: 600; background: #eee; color: #222; }
+.vestnik_originality__status--checking { background: #fff4d6; color: #6b4b00; }
+.vestnik_originality__status--passed { background: #e1f3e6; color: #135c2b; }
+.vestnik_originality__status--failed { background: #fde3e3; color: #8a1414; }
+.vestnik_originality__form { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-end; }
+.vestnik_originality__field { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.8125rem; }
+.vestnik_originality__field input { width: 7rem; }
+.vestnik_originality__field--wide { flex: 1 1 100%; }
+.vestnik_originality__field--wide textarea { width: 100%; box-sizing: border-box; }
+.vestnik_originality__buttons { display: flex; gap: 0.5rem; }
+.vestnik_originality__buttons button { cursor: pointer; padding: 0.375rem 0.875rem; min-height: 2rem; font: inherit; font-size: 0.8125rem; font-weight: 600; border-radius: 4px; border: 1px solid #006798; background: #fff; color: #006798; }
+.vestnik_originality__buttons button.pkpButton--isPrimary { background: #006798; color: #fff; }
+.vestnik_originality__buttons button:hover { background: #e6f0f5; color: #00466a; }
+.vestnik_originality__buttons button.pkpButton--isPrimary:hover { background: #00466a; color: #fff; }
+.vestnik_originality__buttons button:focus-visible { outline: 2px solid #00466a; outline-offset: 2px; }
+.vestnik_originality__field input, .vestnik_originality__field textarea { padding: 0.375rem 0.5rem; border: 1px solid #bbb; border-radius: 4px; font: inherit; }
+
+/* Страница «Специалист» (templates/specialist.tpl). */
+.vestnik_specialist { display: flex; flex-direction: column; gap: 1rem; }
+.vestnik_specialist__series { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 1rem 1.25rem; }
+.vestnik_specialist__series h2 { margin: 0 0 0.5rem; font-size: 1.125rem; }
+.vestnik_specialist__series h3 { margin: 1rem 0 0.5rem; font-size: 0.9375rem; color: #333; }
+.vestnik_specialist__count { color: #555; font-weight: 400; }
+.vestnik_specialist__list { list-style: none; margin: 0; padding: 0; }
+.vestnik_specialist__item { border-top: 1px solid #eee; padding: 0.75rem 0; font-size: 0.875rem; }
+.vestnik_specialist__head { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+.vestnik_specialist__title { font-weight: 600; }
+.vestnik_specialist__abstract { margin-top: 0.375rem; }
+.vestnik_specialist__abstract summary { cursor: pointer; color: #006798; font-size: 0.8125rem; }
+.vestnik_specialist__abstract p { margin: 0.375rem 0 0; max-width: 60rem; line-height: 1.5; }
+.vestnik_specialist__actions { margin-top: 0.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: flex-start; }
+.vestnik_specialist__panel[open] { flex-basis: 100%; order: 1; }
+.vestnik_specialist__panel .vestnik_originality__buttons { flex-basis: 100%; }
+.vestnik_specialist__panel[open] { padding: 0.75rem; background: #f7f9fb; border: 1px solid #e3e8ee; border-radius: 4px; }
+.vestnik_specialist__panel > summary { list-style: none; display: inline-block; }
+.vestnik_specialist__panel > summary::-webkit-details-marker { display: none; }
+.vestnik_specialist__panel[open] > summary { margin-bottom: 0.75rem; }
+.vestnik_specialist__button { display: inline-block; cursor: pointer; padding: 0.375rem 0.875rem; font-size: 0.8125rem; font-weight: 600; border-radius: 4px; border: 1px solid #006798; background: #fff; color: #006798; text-decoration: none; }
+.vestnik_specialist__button--primary { background: #006798; color: #fff; }
+.vestnik_specialist__button:hover { background: #e6f0f5; color: #00466a; }
+.vestnik_specialist__button--primary:hover { background: #00466a; color: #fff; }
+.vestnik_specialist__button:focus-visible, .vestnik_specialist__panel > summary:focus-visible { outline: 2px solid #00466a; outline-offset: 2px; }
+.vestnik_specialist select { min-width: 16rem; padding: 0.375rem 0.5rem; border: 1px solid #bbb; border-radius: 4px; font: inherit; }
+
+/* Заявки рецензентов: данные заявителя строками «подпись - значение». */
+.vestnik_applications__facts { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); gap: 0.35rem 1rem; margin: 0.6rem 0 0.9rem; }
+.vestnik_applications__facts dt { color: #555; }
+.vestnik_applications__facts dd { margin: 0; overflow-wrap: anywhere; }
+.vestnik_specialist__actions > form { display: inline-block; margin: 0; }

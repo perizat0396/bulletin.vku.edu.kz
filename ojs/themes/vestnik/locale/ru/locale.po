@@ -1,0 +1,1045 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.vestnik.name"
+msgstr "Тема «Вестник ВКУ»"
+
+msgid "plugins.themes.vestnik.description"
+msgstr "Оформление журнала «Вестник ВКУ имени С. Аманжолова». Наследует стандартную тему OJS."
+
+msgid "plugins.themes.vestnik.menu"
+msgstr "Меню"
+
+# Витрина платформы
+msgid "plugins.themes.vestnik.site.open"
+msgstr "Перейти в журнал"
+
+# Общие подписи
+msgid "plugins.themes.vestnik.issnPrint"
+msgstr "ISSN (печатная версия)"
+
+msgid "plugins.themes.vestnik.issnOnline"
+msgstr "ISSN (электронная версия)"
+
+msgid "plugins.themes.vestnik.status.active"
+msgstr "Активный"
+
+msgid "plugins.themes.vestnik.status.archived"
+msgstr "Архивный"
+
+# Главная страница серии
+msgid "plugins.themes.vestnik.journal.kicker"
+msgstr "Научный журнал"
+
+msgid "plugins.themes.vestnik.action.submit"
+msgstr "Отправить статью"
+
+msgid "plugins.themes.vestnik.action.currentIssue"
+msgstr "Текущий выпуск"
+
+msgid "plugins.themes.vestnik.action.archive"
+msgstr "Архив выпусков"
+
+msgid "plugins.themes.vestnik.action.about"
+msgstr "О журнале"
+
+msgid "plugins.themes.vestnik.action.allJournals"
+msgstr "Все журналы"
+
+msgid "plugins.themes.vestnik.action.authorInfo"
+msgstr "Правила для авторов"
+
+# Паспорт журнала
+msgid "plugins.themes.vestnik.passport"
+msgstr "Паспорт журнала"
+
+msgid "plugins.themes.vestnik.passport.status"
+msgstr "Статус"
+
+msgid "plugins.themes.vestnik.passport.publisher"
+msgstr "Издатель"
+
+msgid "plugins.themes.vestnik.passport.languages"
+msgstr "Языки публикации"
+
+msgid "plugins.themes.vestnik.passport.languages.value"
+msgstr "Казахский, русский, английский"
+
+msgid "plugins.themes.vestnik.passport.frequency"
+msgstr "Периодичность"
+
+msgid "plugins.themes.vestnik.passport.frequency.value"
+msgstr "4 раза в год"
+
+msgid "plugins.themes.vestnik.passport.review"
+msgstr "Рецензирование"
+
+msgid "plugins.themes.vestnik.passport.review.value"
+msgstr "Двойное анонимное"
+
+msgid "plugins.themes.vestnik.passport.access"
+msgstr "Доступ"
+
+msgid "plugins.themes.vestnik.passport.access.value"
+msgstr "Открытый доступ"
+
+msgid "plugins.themes.vestnik.passport.articleTypes"
+msgstr "Типы материалов"
+
+msgid "plugins.themes.vestnik.passport.articleTypes.value"
+msgstr "Оригинальные исследовательские статьи, обзоры"
+
+msgid "plugins.themes.vestnik.passport.doi"
+msgstr "DOI"
+
+msgid "plugins.themes.vestnik.passport.doi.value"
+msgstr "Присваивается каждой статье, префикс {$prefix}"
+
+msgid "plugins.themes.vestnik.passport.ethics"
+msgstr "Этика публикаций"
+
+msgid "plugins.themes.vestnik.passport.ethics.value"
+msgstr "Журнал следует рекомендациям COPE"
+
+msgid "plugins.themes.vestnik.passport.submissionSystem"
+msgstr "Подача материалов"
+
+msgid "plugins.themes.vestnik.passport.submissionSystem.value"
+msgstr "Через систему Open Journal Systems"
+
+# Тематика, выпуски, контакты
+msgid "plugins.themes.vestnik.scope"
+msgstr "Тематика и разделы"
+
+msgid "plugins.themes.vestnik.recentIssues"
+msgstr "Последние выпуски"
+
+msgid "plugins.themes.vestnik.recentIssues.empty"
+msgstr "Выпуски пока не опубликованы. Первый номер появится после прохождения редакционного цикла."
+
+msgid "plugins.themes.vestnik.contacts"
+msgstr "Контакты редакции"
+
+msgid "plugins.themes.vestnik.masthead.title"
+msgstr "Редакционная коллегия"
+
+
+# Подвал: индексация и сервисы
+msgid "plugins.themes.vestnik.services"
+msgstr "Индексация и сервисы"
+
+msgid "plugins.themes.vestnik.services.crossref"
+msgstr "Префикс DOI {$prefix}: идентификатор присваивается каждой статье"
+
+msgid "plugins.themes.vestnik.services.oai"
+msgstr "Метаданные журнала доступны по протоколу OAI-PMH"
+
+msgid "plugins.themes.vestnik.services.scholar"
+msgstr "Метаданные статей размечены для поисковых систем научной литературы"
+
+# Метрики
+msgid "plugins.themes.vestnik.numbers"
+msgstr "Журнал в цифрах"
+
+msgid "plugins.themes.vestnik.numbers.articles"
+msgstr "Статьи"
+
+msgid "plugins.themes.vestnik.numbers.issues"
+msgstr "Выпуски"
+
+msgid "plugins.themes.vestnik.numbers.authors"
+msgstr "Авторы"
+
+msgid "plugins.themes.vestnik.metrics.views"
+msgstr "Просмотров"
+
+msgid "plugins.themes.vestnik.metrics.downloads"
+msgstr "Скачиваний"
+
+msgid "plugins.themes.vestnik.numbers.views"
+msgstr "Просмотры"
+
+msgid "plugins.themes.vestnik.numbers.downloads"
+msgstr "Скачивания"
+
+msgid "plugins.themes.vestnik.universitySite"
+msgstr "Сайт университета"
+
+msgid "plugins.themes.vestnik.search.allJournals"
+msgstr "Все серии"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.submissions.lead"
+msgstr "Статьи принимаются только через личный кабинет на портале: там виден весь путь статьи от подачи до публикации и приходят решения редакции. Ниже - порядок подачи, контрольный список и правила оформления."
+
+
+
+
+# Название издателя: настройка OJS одна на все языки.
+msgid "plugins.themes.vestnik.publisher"
+msgstr "НАО «Восточно-Казахстанский университет имени Сарсена Аманжолова»"
+
+# В OJS 3.5.0-6 этого ключа нет ни в одном языке, и в шапке кабинета
+# виден сам ключ. Убрать, когда PKP добавит перевод.
+msgid "common.help"
+msgstr "Справка"
+
+# Главная серии по образцу порталов вузов: действия, боковая колонка, подвал
+
+msgid "plugins.themes.vestnik.action.reviewer"
+msgstr "Стать рецензентом"
+
+msgid "plugins.themes.vestnik.action.dashboard"
+msgstr "Личный кабинет"
+
+msgid "plugins.themes.vestnik.action.search"
+msgstr "Поиск статей"
+
+msgid "plugins.themes.vestnik.aside.title"
+msgstr "Разделы журнала"
+
+
+
+
+msgid "plugins.themes.vestnik.mostRead"
+msgstr "Самые читаемые статьи"
+
+msgid "plugins.themes.vestnik.mostRead.views"
+msgstr "Просмотров"
+
+msgid "plugins.themes.vestnik.contacts.address"
+msgstr "Адрес"
+
+msgid "plugins.themes.vestnik.contacts.email"
+msgstr "Электронная почта"
+
+msgid "plugins.themes.vestnik.contacts.all"
+msgstr "Все контакты"
+
+msgid "plugins.themes.vestnik.footer.platform"
+msgstr "Портал научных журналов Восточно-Казахстанского университета имени Сарсена Аманжолова"
+
+
+msgid "plugins.themes.vestnik.footer.navigation"
+msgstr "Навигация"
+
+msgid "plugins.themes.vestnik.footer.series"
+msgstr "Серии журнала"
+
+msgid "plugins.themes.vestnik.footer.home"
+msgstr "Главная серии"
+
+msgid "plugins.themes.vestnik.footer.publisher"
+msgstr "Издатель"
+
+msgid "plugins.themes.vestnik.openAccess"
+msgstr "Открытый доступ"
+
+msgid "plugins.themes.vestnik.issueArticles"
+msgstr "Статей в выпуске: {$number}"
+
+msgid "plugins.themes.vestnik.issue.view"
+msgstr "Смотреть выпуск"
+
+msgid "plugins.themes.vestnik.issue.contents"
+msgstr "Содержание выпуска"
+
+msgid "plugins.themes.vestnik.issue.download"
+msgstr "Весь выпуск"
+
+msgid "plugins.themes.vestnik.search.found"
+msgstr "Найдено статей: {$number}"
+
+msgid "plugins.themes.vestnik.announcements.empty"
+msgstr "Объявлений пока нет."
+
+
+msgid "plugins.themes.vestnik.search.placeholder"
+msgstr "Поиск статей"
+
+
+msgid "plugins.themes.vestnik.contact.before"
+msgstr "Ответы на частые вопросы"
+
+
+msgid "plugins.themes.vestnik.history.empty"
+msgstr "Прошлых участников редакции пока нет. Когда срок работы члена редакции завершится, он появится здесь с годами работы."
+
+# Страницы читателям и библиотекам, объявление целиком.
+msgid "plugins.themes.vestnik.announcements.all"
+msgstr "Все объявления"
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.info.publicationDetails"
+msgstr "Выходные данные"
+
+
+# Итоговая плашка внизу страницы отправки материалов.
+
+
+# Карточки связанных страниц на «О журнале» и кнопка «Наверх».
+msgid "plugins.themes.vestnik.toTop"
+msgstr "Наверх"
+
+# Копирование цитаты и DOI, пустой результат поиска.
+msgid "plugins.themes.vestnik.copy"
+msgstr "Копировать"
+
+msgid "plugins.themes.vestnik.copied"
+msgstr "Скопировано"
+
+msgid "plugins.themes.vestnik.copyDoi"
+msgstr "Копировать DOI"
+
+msgid "plugins.themes.vestnik.search.inAllSeries"
+msgstr "Искать во всех сериях"
+
+
+
+msgid "plugins.themes.vestnik.account.newTitle"
+msgstr "Впервые в журнале?"
+
+msgid "plugins.themes.vestnik.account.newText"
+msgstr "Учётная запись нужна, чтобы отправить статью и следить за её рецензированием, рецензировать статьи (по заявке или приглашению редакции) и получать письма о новых выпусках."
+
+msgid "plugins.themes.vestnik.login.lead"
+msgstr "Учётная запись одна на все пять серий журнала. Читать и скачивать статьи можно без входа."
+
+msgid "plugins.themes.vestnik.account.backToLogin"
+msgstr "Вернуться ко входу"
+
+msgid "plugins.themes.vestnik.account.mailTitle"
+msgstr "Письмо не пришло?"
+
+msgid "plugins.themes.vestnik.account.mailSpam"
+msgstr "Подождите несколько минут и проверьте папку «Спам»."
+
+msgid "plugins.themes.vestnik.account.mailAddress"
+msgstr "Укажите адрес, с которым регистрировались: письмо уходит только на него."
+
+msgid "plugins.themes.vestnik.account.mailContact"
+msgstr "Если не помогло, <a href=\"{$contactUrl}\">напишите в редакцию</a>."
+
+msgid "plugins.themes.vestnik.account.noAccount"
+msgstr "Нет учётной записи?"
+
+msgid "plugins.themes.vestnik.account.showPassword"
+msgstr "Показать пароль"
+
+msgid "plugins.themes.vestnik.account.hidePassword"
+msgstr "Скрыть пароль"
+
+
+
+
+msgid "plugins.themes.vestnik.article.issueArticles"
+msgstr "Другие статьи выпуска"
+
+msgid "plugins.themes.vestnik.article.issueContents"
+msgstr "Всё содержание выпуска"
+
+msgid "plugins.themes.vestnik.archive.issuesCount"
+msgstr "Выпусков: {$number}"
+
+msgid "plugins.themes.vestnik.share"
+msgstr "Поделиться"
+
+msgid "plugins.themes.vestnik.share.email"
+msgstr "Отправить по почте"
+
+msgid "plugins.themes.vestnik.share.copyLink"
+msgstr "Копировать ссылку"
+
+msgid "plugins.themes.vestnik.charts.views"
+msgstr "Просмотры статей по месяцам"
+
+msgid "plugins.themes.vestnik.charts.submissions"
+msgstr "Поступившие рукописи по месяцам"
+
+msgid "plugins.themes.vestnik.charts.downloads"
+msgstr "Скачивания по месяцам"
+
+msgid "plugins.themes.vestnik.charts.languages"
+msgstr "Языки опубликованных статей"
+
+msgid "plugins.themes.vestnik.charts.table"
+msgstr "Показать таблицей"
+
+msgid "plugins.themes.vestnik.charts.month"
+msgstr "Месяц"
+
+msgid "plugins.themes.vestnik.article.language"
+msgstr "Язык статьи"
+
+msgid "plugins.themes.vestnik.article.authorArticles"
+msgstr "Самые читаемые статьи авторов"
+
+msgid "plugins.themes.vestnik.archive.tabIssues"
+msgstr "Выпуски"
+
+msgid "plugins.themes.vestnik.archive.tabArticles"
+msgstr "Статьи"
+
+msgid "plugins.themes.vestnik.archive.articlesEmpty"
+msgstr "Опубликованных статей пока нет."
+
+msgid "plugins.themes.vestnik.issnPortal"
+msgstr "Запись в реестре ISSN"
+
+
+msgid "plugins.themes.vestnik.site.facts.series"
+msgstr "Серии"
+
+msgid "plugins.themes.vestnik.site.facts.sections"
+msgstr "Разделы"
+
+msgid "plugins.themes.vestnik.site.facts.articles"
+msgstr "Статьи"
+
+
+msgid "plugins.themes.vestnik.site.lastIssue"
+msgstr "Последний выпуск"
+
+msgid "plugins.themes.vestnik.search.queryPlaceholder"
+msgstr "Название, автор или ключевое слово"
+
+msgid "plugins.themes.vestnik.search.series"
+msgstr "Серия"
+
+msgid "plugins.themes.vestnik.search.author"
+msgstr "Автор"
+
+msgid "plugins.themes.vestnik.search.years"
+msgstr "Год публикации"
+
+msgid "plugins.themes.vestnik.search.yearFrom"
+msgstr "с"
+
+msgid "plugins.themes.vestnik.search.yearTo"
+msgstr "по"
+
+msgid "plugins.themes.vestnik.search.anyYear"
+msgstr "любой"
+
+msgid "plugins.themes.vestnik.search.cite"
+msgstr "Цитировать"
+
+msgid "plugins.themes.vestnik.search.sort"
+msgstr "Сортировка"
+
+msgid "plugins.themes.vestnik.search.sortRelevance"
+msgstr "по релевантности"
+
+msgid "plugins.themes.vestnik.search.sortNewest"
+msgstr "сначала новые"
+
+msgid "plugins.themes.vestnik.search.sortPopular"
+msgstr "самые читаемые"
+
+msgid "plugins.themes.vestnik.search.sortTitle"
+msgstr "по названию"
+
+msgid "plugins.themes.vestnik.search.pages"
+msgstr "с."
+
+msgid "plugins.themes.vestnik.journal.lead"
+msgstr "Рецензируемый журнал открытого доступа Восточно-Казахстанского университета имени Сарсена Аманжолова. Публикует результаты фундаментальных и прикладных исследований на казахском, русском и английском языках."
+
+msgid "plugins.themes.vestnik.journal.since"
+msgstr "С 1999 года"
+
+msgid "plugins.themes.vestnik.journal.frequency"
+msgstr "4 выпуска в год"
+
+msgid "plugins.themes.vestnik.publish.title"
+msgstr "Как опубликоваться"
+
+msgid "plugins.themes.vestnik.publish.deadline"
+msgstr "Приём статей в № {$number} за {$year} год - до {$deadline}, выход номера - до {$out}."
+
+msgid "plugins.themes.vestnik.publish.step1"
+msgstr "Подготовка"
+
+msgid "plugins.themes.vestnik.publish.step1.text"
+msgstr "Статья по требованиям журнала, не больше пяти авторов"
+
+msgid "plugins.themes.vestnik.publish.step2"
+msgstr "Подача"
+
+msgid "plugins.themes.vestnik.publish.step2.text"
+msgstr "Через личный кабинет на портале"
+
+msgid "plugins.themes.vestnik.publish.step3"
+msgstr "Проверка"
+
+msgid "plugins.themes.vestnik.publish.step3.text"
+msgstr "Оригинальность не ниже 70%, две независимые рецензии, доработка - за 5 рабочих дней"
+
+msgid "plugins.themes.vestnik.publish.step4"
+msgstr "Публикация"
+
+msgid "plugins.themes.vestnik.publish.step4.text"
+msgstr "В ближайшем выпуске, с DOI и в открытом доступе"
+
+msgid "plugins.themes.vestnik.passport.group.edition"
+msgstr "Издание"
+
+msgid "plugins.themes.vestnik.passport.group.review"
+msgstr "Рецензирование и публикация"
+
+msgid "plugins.themes.vestnik.passport.group.access"
+msgstr "Доступ и идентификаторы"
+
+msgid "plugins.themes.vestnik.passport.schedule"
+msgstr "Выход номеров"
+
+msgid "plugins.themes.vestnik.passport.schedule.row"
+msgstr "№ {$number} - до {$out}, приём статей до {$deadline}"
+
+msgid "plugins.themes.vestnik.passport.history"
+msgstr "История"
+
+msgid "plugins.themes.vestnik.passport.history.value"
+msgstr "Преобразован из журнала «Региональный вестник Востока», издававшегося с 1999 года; регулярно выходит с 2015 года"
+
+msgid "plugins.themes.vestnik.passport.territory"
+msgstr "Распространение"
+
+msgid "plugins.themes.vestnik.passport.territory.value"
+msgstr "Республика Казахстан и зарубежные страны"
+
+msgid "plugins.themes.vestnik.passport.metadata"
+msgstr "Открытые метаданные"
+
+msgid "plugins.themes.vestnik.numbers.submitted"
+msgstr "Рукописи"
+
+msgid "plugins.themes.vestnik.numbers.accepted"
+msgstr "Принято"
+
+msgid "plugins.themes.vestnik.numbers.daysToDecision"
+msgstr "Дней до решения"
+
+msgid "plugins.themes.vestnik.numbers.daysToPublication"
+msgstr "Дней до публикации"
+
+msgid "plugins.themes.vestnik.charts.year"
+msgstr "Год"
+
+msgid "plugins.themes.vestnik.charts.review"
+msgstr "Итоги рассмотрения рукописей"
+
+msgid "plugins.themes.vestnik.review.accepted"
+msgstr "Принято"
+
+msgid "plugins.themes.vestnik.review.declined"
+msgstr "Отклонено"
+
+msgid "plugins.themes.vestnik.review.inWork"
+msgstr "На рассмотрении"
+
+msgid "plugins.themes.vestnik.contacts.map"
+msgstr "Открыть на карте"
+
+msgid "plugins.themes.vestnik.tile.volume"
+msgstr "Том {$volume}"
+
+msgid "plugins.themes.vestnik.tile.articles"
+msgstr "Статей: {$number}"
+
+msgid "plugins.themes.vestnik.tile.pdf"
+msgstr "PDF выпуска"
+
+msgid "plugins.themes.vestnik.recentIssues.firstOpen"
+msgstr "Первый выпуск серии готовится. Статьи принимаются до {$deadline}."
+
+msgid "plugins.themes.vestnik.issue.articles"
+msgstr "Статей"
+
+msgid "plugins.themes.vestnik.issue.prev"
+msgstr "Предыдущий выпуск"
+
+msgid "plugins.themes.vestnik.issue.next"
+msgstr "Следующий выпуск"
+
+msgid "plugins.themes.vestnik.issue.neighbours"
+msgstr "Соседние выпуски"
+
+msgid "plugins.themes.vestnik.pdf.openHere"
+msgstr "Открыть здесь"
+
+msgid "plugins.themes.vestnik.about.howToSubmit"
+msgstr "Как подать статью"
+
+
+
+msgid "plugins.themes.vestnik.passport.founder"
+msgstr "Учредитель и издатель"
+
+msgid "plugins.themes.vestnik.passport.print"
+msgstr "Печатная версия"
+
+msgid "plugins.themes.vestnik.passport.print.value"
+msgstr "Издательство «Берел», Усть-Каменогорск"
+
+msgid "plugins.themes.vestnik.passport.perAuthor"
+msgstr "Статей одного автора"
+
+msgid "plugins.themes.vestnik.passport.perAuthor.value"
+msgstr "Не более одной в выпуске, включая соавторство; не в двух номерах подряд"
+
+msgid "plugins.themes.vestnik.passport.coauthors"
+msgstr "Соавторов"
+
+msgid "plugins.themes.vestnik.passport.coauthors.value"
+msgstr "Не более пяти"
+
+msgid "plugins.themes.vestnik.about.links"
+msgstr "Политики и правила"
+
+msgid "plugins.themes.vestnik.about.links.mastheadNote"
+msgstr "Состав редакции серии"
+
+msgid "plugins.themes.vestnik.about.links.editorialPolicy"
+msgstr "Редакционная политика"
+
+msgid "plugins.themes.vestnik.about.links.editorialPolicyNote"
+msgstr "Как рукопись проходит путь от подачи до решения"
+
+msgid "plugins.themes.vestnik.about.links.peerReview"
+msgstr "Порядок рецензирования статей"
+
+msgid "plugins.themes.vestnik.about.links.peerReviewNote"
+msgstr "Двойное анонимное рецензирование, этапы и сроки"
+
+msgid "plugins.themes.vestnik.about.links.ethics"
+msgstr "Публикационная этика"
+
+msgid "plugins.themes.vestnik.about.links.ethicsNote"
+msgstr "Обязанности авторов, рецензентов и редакции по принципам COPE"
+
+
+
+msgid "plugins.themes.vestnik.about.links.openAccess"
+msgstr "Открытый доступ"
+
+msgid "plugins.themes.vestnik.about.links.openAccessNote"
+msgstr "Статьи и архив бесплатно и без регистрации"
+
+msgid "plugins.themes.vestnik.about.links.guidelines"
+msgstr "Правила для авторов"
+
+msgid "plugins.themes.vestnik.about.links.guidelinesNote"
+msgstr "Требования к рукописи и оформлению"
+
+msgid "plugins.themes.vestnik.passport.allDetails"
+msgstr "Все выходные данные"
+
+msgid "plugins.themes.vestnik.imprint.group.title"
+msgstr "Название"
+
+msgid "plugins.themes.vestnik.imprint.name.kk"
+msgstr "На казахском языке"
+
+msgid "plugins.themes.vestnik.imprint.name.ru"
+msgstr "На русском языке"
+
+msgid "plugins.themes.vestnik.imprint.name.en"
+msgstr "На английском языке"
+
+msgid "plugins.themes.vestnik.imprint.place"
+msgstr "Место издания"
+
+msgid "plugins.themes.vestnik.imprint.place.value"
+msgstr "Усть-Каменогорск, Казахстан"
+
+msgid "plugins.themes.vestnik.imprint.group.schedule"
+msgstr "Выход"
+
+msgid "plugins.themes.vestnik.imprint.group.ids"
+msgstr "Идентификаторы"
+
+msgid "plugins.themes.vestnik.imprint.group.addresses"
+msgstr "Адреса"
+
+msgid "plugins.themes.vestnik.imprint.contact"
+msgstr "Связь с редакцией"
+
+msgid "plugins.themes.vestnik.imprint.contact.value"
+msgstr "Страница контактов"
+
+msgid "plugins.themes.vestnik.oa.lead"
+msgstr "{$name} - журнал открытого доступа. Все статьи и выпуски доступны на сайте бесплатно и без регистрации сразу после публикации."
+
+msgid "plugins.themes.vestnik.oa.group.readers"
+msgstr "Читателям"
+
+msgid "plugins.themes.vestnik.oa.access.value"
+msgstr "Бесплатно, без подписки и регистрации"
+
+msgid "plugins.themes.vestnik.oa.use"
+msgstr "Что можно"
+
+msgid "plugins.themes.vestnik.oa.use.value"
+msgstr "Читать, скачивать, распечатывать и распространять ссылкой на страницу статьи"
+
+msgid "plugins.themes.vestnik.oa.formats"
+msgstr "Форматы"
+
+msgid "plugins.themes.vestnik.oa.formats.value"
+msgstr "Страница статьи, PDF статьи и PDF всего выпуска"
+
+msgid "plugins.themes.vestnik.oa.archive"
+msgstr "Архив"
+
+msgid "plugins.themes.vestnik.oa.archive.value"
+msgstr "Все выпуски серии"
+
+msgid "plugins.themes.vestnik.oa.group.authors"
+msgstr "Авторам"
+
+msgid "plugins.themes.vestnik.oa.when"
+msgstr "Когда статья открыта"
+
+msgid "plugins.themes.vestnik.oa.when.value"
+msgstr "Сразу после публикации выпуска"
+
+msgid "plugins.themes.vestnik.oa.doi.value"
+msgstr "Присваивается каждой статье, префикс {$prefix}: постоянная ссылка для цитирования"
+
+msgid "plugins.themes.vestnik.oa.group.metadata"
+msgstr "Открытые метаданные"
+
+msgid "plugins.themes.vestnik.oa.search"
+msgstr "Поисковые системы"
+
+msgid "plugins.themes.vestnik.oa.oai.value"
+msgstr "Сбор метаданных журнала"
+
+msgid "plugins.themes.vestnik.oa.feeds"
+msgstr "Ленты новых статей"
+
+msgid "plugins.themes.vestnik.privacy.group.collected"
+msgstr "Какие данные"
+
+msgid "plugins.themes.vestnik.privacy.registration"
+msgstr "При регистрации"
+
+msgid "plugins.themes.vestnik.privacy.registration.value"
+msgstr "Имя, фамилия, организация, город, учёная степень, страна, e-mail, имя пользователя и пароль"
+
+msgid "plugins.themes.vestnik.privacy.submission"
+msgstr "При подаче статьи"
+
+msgid "plugins.themes.vestnik.privacy.submission.value"
+msgstr "Сведения об авторах и соавторах: имена, организации, e-mail, ORCID, если указан"
+
+msgid "plugins.themes.vestnik.privacy.reviewers"
+msgstr "Рецензентам"
+
+msgid "plugins.themes.vestnik.privacy.reviewers.value"
+msgstr "Интересы как рецензента, если вы согласились получать запросы на рецензирование"
+
+msgid "plugins.themes.vestnik.privacy.group.access"
+msgstr "Кто видит данные"
+
+msgid "plugins.themes.vestnik.privacy.editors"
+msgstr "Редакция"
+
+msgid "plugins.themes.vestnik.privacy.editors.value"
+msgstr "Все сведения о рукописи и её участниках"
+
+msgid "plugins.themes.vestnik.privacy.reviewersSee"
+msgstr "Рецензенты"
+
+msgid "plugins.themes.vestnik.privacy.reviewersSee.value"
+msgstr "Рукопись без имён авторов: рецензирование двойное анонимное"
+
+msgid "plugins.themes.vestnik.privacy.readers"
+msgstr "Читатели"
+
+msgid "plugins.themes.vestnik.privacy.readers.value"
+msgstr "После публикации - имена авторов, организации и ORCID; адреса e-mail на сайте не показываются"
+
+msgid "plugins.themes.vestnik.privacy.services"
+msgstr "Внешние службы"
+
+msgid "plugins.themes.vestnik.privacy.services.crossref"
+msgstr "Crossref получает сведения об авторах опубликованной статьи для регистрации DOI."
+
+msgid "plugins.themes.vestnik.privacy.services.metadata"
+msgstr "Метаданные опубликованных статей открыты для Google Scholar и по OAI-PMH."
+
+msgid "plugins.themes.vestnik.privacy.group.site"
+msgstr "Сайт"
+
+msgid "plugins.themes.vestnik.privacy.cookies"
+msgstr "Cookie"
+
+msgid "plugins.themes.vestnik.privacy.cookies.value"
+msgstr "Только две: сеанс входа (7 дней) и выбранный язык"
+
+msgid "plugins.themes.vestnik.privacy.thirdParty"
+msgstr "Сторонние сервисы"
+
+msgid "plugins.themes.vestnik.privacy.thirdParty.value"
+msgstr "Сайт не подключает внешние счётчики, рекламу, шрифты и скрипты"
+
+msgid "plugins.themes.vestnik.privacy.stats"
+msgstr "Статистика"
+
+msgid "plugins.themes.vestnik.privacy.stats.value"
+msgstr "Просмотры и скачивания статей считаются на сервере журнала"
+
+msgid "plugins.themes.vestnik.privacy.password"
+msgstr "Пароль"
+
+msgid "plugins.themes.vestnik.privacy.password.value"
+msgstr "Хранится в зашифрованном виде, редакция его не видит"
+
+msgid "plugins.themes.vestnik.privacy.group.yours"
+msgstr "Ваши данные"
+
+msgid "plugins.themes.vestnik.privacy.edit"
+msgstr "Изменить"
+
+msgid "plugins.themes.vestnik.privacy.edit.value"
+msgstr "В профиле после входа"
+
+msgid "plugins.themes.vestnik.privacy.mailing"
+msgstr "Уведомления"
+
+msgid "plugins.themes.vestnik.privacy.mailing.value"
+msgstr "О новых публикациях - только по вашему согласию; отключаются в профиле"
+
+msgid "plugins.themes.vestnik.privacy.questions"
+msgstr "Вопросы о данных"
+
+msgid "plugins.themes.vestnik.privacy.questions.value"
+msgstr "Через редакцию журнала"
+
+msgid "plugins.themes.vestnik.privacy.related"
+msgstr "Другие страницы раздела"
+
+msgid "plugins.themes.vestnik.privacy.related.details"
+msgstr "Выходные данные"
+
+msgid "plugins.themes.vestnik.contact.lead"
+msgstr "Вопросы о подаче рукописей, рецензировании и публикации в серии направляйте в редакцию журнала."
+
+msgid "plugins.themes.vestnik.contact.person"
+msgstr "Контактное лицо"
+
+msgid "plugins.themes.vestnik.contact.hours"
+msgstr "Часы работы"
+
+msgid "plugins.themes.vestnik.contact.hours.value"
+msgstr "Понедельник - пятница, 9:00-18:00; суббота и воскресенье - выходные"
+
+msgid "plugins.themes.vestnik.contact.portal"
+msgstr "Работа портала"
+
+msgid "plugins.themes.vestnik.contact.portal.same"
+msgstr "Вопросы по работе сайта - на этот же адрес"
+
+msgid "plugins.themes.vestnik.masthead.empty"
+msgstr "{$name}: состав редакционной коллегии утверждается. Здесь появятся главный редактор, его заместитель, ответственный редактор и члены редакционной коллегии - с местом работы, учёной степенью и ORCID."
+
+msgid "plugins.themes.vestnik.ep.lead"
+msgstr "{$name} публикует рецензируемые оригинальные исследования и обзоры по тематике серии. Ниже - требования к рукописи, её путь от подачи до решения и условия публикации."
+
+msgid "plugins.themes.vestnik.ep.group.manuscripts"
+msgstr "Рукописи"
+
+msgid "plugins.themes.vestnik.ep.length"
+msgstr "Объём"
+
+msgid "plugins.themes.vestnik.ep.length.value"
+msgstr "10-15 страниц, включая рисунки и список литературы"
+
+msgid "plugins.themes.vestnik.ep.structure"
+msgstr "Структура"
+
+msgid "plugins.themes.vestnik.ep.structure.value"
+msgstr "IMRAD: введение, материалы и методы, результаты и обсуждение, заключение"
+
+msgid "plugins.themes.vestnik.ep.submission"
+msgstr "Подача"
+
+msgid "plugins.themes.vestnik.ep.submission.value"
+msgstr "Через электронную систему журнала; переписка с авторами - там же"
+
+msgid "plugins.themes.vestnik.ep.group.path"
+msgstr "Путь рукописи"
+
+msgid "plugins.themes.vestnik.ep.screening"
+msgstr "Первичная проверка"
+
+msgid "plugins.themes.vestnik.ep.screening.value"
+msgstr "Соответствие профилю журнала, требованиям к структуре и оформлению"
+
+msgid "plugins.themes.vestnik.ep.originality"
+msgstr "Оригинальность"
+
+msgid "plugins.themes.vestnik.ep.originality.value"
+msgstr "Не менее 70%. Текст проверяется системой выявления заимствований до рецензирования; если меньше - 5 рабочих дней на доработку, иначе рукопись отклоняется"
+
+msgid "plugins.themes.vestnik.ep.review.value"
+msgstr "Двойное анонимное, два эксперта, до 30 дней"
+
+msgid "plugins.themes.vestnik.ep.revisions"
+msgstr "Исправления"
+
+msgid "plugins.themes.vestnik.ep.revisions.value"
+msgstr "5 рабочих дней на каждом этапе; если срок пропущен, рукопись отклоняется"
+
+msgid "plugins.themes.vestnik.ep.decision"
+msgstr "Решение"
+
+msgid "plugins.themes.vestnik.ep.decision.value"
+msgstr "Публикуются статьи с положительными заключениями рецензентов и редакционной коллегии"
+
+msgid "plugins.themes.vestnik.ep.term"
+msgstr "Общий срок"
+
+msgid "plugins.themes.vestnik.ep.term.value"
+msgstr "2-4 месяца"
+
+msgid "plugins.themes.vestnik.ep.group.limits"
+msgstr "Ограничения"
+
+msgid "plugins.themes.vestnik.ep.rejected"
+msgstr "Не принимаются"
+
+msgid "plugins.themes.vestnik.ep.rejected.scope"
+msgstr "Не соответствующие профилю журнала"
+
+msgid "plugins.themes.vestnik.ep.rejected.published"
+msgstr "Ранее опубликованные"
+
+msgid "plugins.themes.vestnik.ep.rejected.errors"
+msgstr "Со значительными языковыми или фактическими ошибками"
+
+msgid "plugins.themes.vestnik.ep.rejected.machine"
+msgstr "Переведённые автоматически без редакторской обработки"
+
+msgid "plugins.themes.vestnik.ep.rejected.facts"
+msgstr "Противоречащие установленным научным данным"
+
+msgid "plugins.themes.vestnik.ep.group.after"
+msgstr "После публикации"
+
+msgid "plugins.themes.vestnik.ep.access.value"
+msgstr "Открытый, сразу после выхода выпуска"
+
+msgid "plugins.themes.vestnik.ep.errors"
+msgstr "Ошибки"
+
+msgid "plugins.themes.vestnik.ep.errors.value"
+msgstr "О существенных ошибках в опубликованной статье сообщите редакции"
+
+msgid "plugins.themes.vestnik.authors.page"
+msgstr "Авторам"
+
+msgid "plugins.themes.vestnik.authors.seeAlso"
+msgstr "Смотрите также"
+
+msgid "plugins.themes.vestnik.announcements.lead"
+msgstr "Здесь редакция сообщает о приёме статей в новые выпуски, сроках и изменениях в правилах."
+
+msgid "plugins.themes.vestnik.announcements.readMore"
+msgstr "Читать полностью"
+
+msgid "plugins.themes.vestnik.announcements.others"
+msgstr "Другие объявления"
+
+msgid "plugins.themes.vestnik.search.nothingFor"
+msgstr "По запросу «{$query}» ничего не найдено."
+
+msgid "plugins.themes.vestnik.search.tip"
+msgstr "Проверьте написание или попробуйте запрос на другом языке: названия, аннотации и ключевые слова статей есть на казахском, русском и английском."
+
+msgid "plugins.themes.vestnik.info.readers.title"
+msgstr "Читателям"
+
+msgid "plugins.themes.vestnik.info.librarians.title"
+msgstr "Библиотекарям"
+
+msgid "plugins.themes.vestnik.info.readers.lead"
+msgstr "{$name} - журнал открытого доступа: статьи можно читать и скачивать бесплатно и без регистрации сразу после публикации."
+
+msgid "plugins.themes.vestnik.info.librarians.lead"
+msgstr "Сведения для библиотечного каталога и сбора метаданных. Все выпуски журнала - в открытом доступе."
+
+msgid "plugins.themes.vestnik.aboutOJSSite"
+msgstr "Этот сайт использует Open Journal Systems {$ojsVersion}, которая является программным обеспечением с открытым исходным кодом для управления журналами и их публикации. Данное программное обеспечение разработано, поддерживается и свободно распространяется Public Knowledge Project по лицензии GNU General Public License. Посетите сайт PKP, чтобы <a href=\"https://pkp.sfu.ca/\">узнать больше о данном ПО</a>. Пожалуйста, свяжитесь с сайтом напрямую, если у Вас есть вопросы о его журналах и отправке материалов в его журналы."
+
+msgid "plugins.themes.vestnik.account.activateTitle"
+msgstr "Подтверждение почты"
+
+msgid "plugins.themes.vestnik.account.activatedTitle"
+msgstr "Почта подтверждена"
+
+msgid "plugins.themes.vestnik.register.haveAccount"
+msgstr "Уже есть учётная запись?"
+
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.register.loginData"
+msgstr "Данные для входа"
+
+msgid "plugins.themes.vestnik.register.lead"
+msgstr "Учётная запись одна на все пять серий журнала: с ней подают статьи, рецензируют (по заявке или приглашению редакции) и получают письма о новых выпусках."
+
+msgid "plugins.themes.vestnik.register.signIn"
+msgstr "Войдите"
+
+msgid "plugins.themes.vestnik.register.required"
+msgstr "Поля со звёздочкой обязательны."
+
+msgid "plugins.themes.vestnik.register.consents"
+msgstr "Согласия"
+
+msgid "plugins.themes.vestnik.register.submit"
+msgstr "Зарегистрироваться"
+
+msgid "plugins.themes.vestnik.register.after"
+msgstr "На указанную почту придёт письмо со ссылкой. Откройте её, чтобы подтвердить почту, после этого можно входить."
+
+msgid "plugins.themes.vestnik.register.orcidHint"
+msgstr "Имя подставится из ORCID, подтверждённый ORCID будет показан у ваших статей, и через него можно будет входить."
+
+msgid "plugins.themes.vestnik.register.affiliationHint"
+msgstr "Университет или организация, где вы работаете или учитесь."
+
+msgid "plugins.themes.vestnik.register.emailHint"
+msgstr "На этот адрес придёт письмо для подтверждения. На сайте он не показывается."
+
+msgid "plugins.themes.vestnik.register.usernameHint"
+msgstr "Латинские строчные буквы и цифры, между ними можно «-» или «_». Например: ivanov_a."

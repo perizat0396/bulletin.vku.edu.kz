@@ -1,0 +1,63 @@
+{
+  "staticPages": [
+    {
+      "path": "publication-details",
+      "title": {
+        "ru": "Выходные данные",
+        "kk": "Шығу деректері",
+        "en": "Publication Details"
+      },
+      "content": {
+        "ru": "",
+        "kk": "",
+        "en": ""
+      }
+    },
+    {
+      "path": "editorial-policy",
+      "title": {
+        "ru": "Редакционная политика",
+        "kk": "Редакциялық саясат",
+        "en": "Editorial Policy"
+      },
+      "content": {
+        "ru": "",
+        "kk": "",
+        "en": ""
+      }
+    },
+    {
+      "path": "open-access",
+      "title": {
+        "ru": "Открытый доступ",
+        "kk": "Ашық қолжетімділік",
+        "en": "Open Access"
+      },
+      "content": {
+        "ru": "",
+        "kk": "",
+        "en": ""
+      }
+    }
+  ],
+  "privacyStatement": {
+    "ru": "<p>{journal_name} защищает персональные данные авторов, рецензентов и зарегистрированных читателей и не показывает рукописи никому, кроме участников их рассмотрения. Данные используются только для работы журнала: учётной записи, переписки по рукописи, рецензирования и подготовки публикации.</p>",
+    "kk": "<p>{journal_name} авторлардың, рецензенттердің және тіркелген оқырмандардың дербес деректерін қорғайды және қолжазбаларды оларды қарауға қатысушылардан басқа ешкімге көрсетпейді. Деректер тек журнал жұмысы үшін пайдаланылады: тіркелгі, қолжазба бойынша хат алмасу, рецензиялау және жарияланымды дайындау.</p>",
+    "en": "<p>{journal_name} protects the personal data of authors, reviewers and registered readers and shows manuscripts to no one but those taking part in their consideration. The data is used only to run the journal: user accounts, correspondence about manuscripts, peer review and preparation for publication.</p>"
+  },
+  "reviewerSteps": {
+    "ru": "<p>Вся работа с рецензией идёт в личном кабинете на портале.</p><ol><li><strong>Приглашение.</strong> Редакция направляет приглашение письмом. Примите или отклоните его в личном кабинете. Если вы не можете дать объективную оценку, например из-за конфликта интересов, откажитесь от рецензирования.</li><li><strong>Статья.</strong> Скачайте статью в разделе рецензий личного кабинета. Файл передаётся без сведений об авторах. Рукопись конфиденциальна: не передавайте её другим лицам.</li><li><strong>Оценка.</strong> Оцените статью по критериям из раздела «Правила оценки материала» выше.</li><li><strong>Рекомендация.</strong> Выберите рекомендацию - к публикации или на доработку - и напишите комментарии для автора. Не указывайте в комментариях своё имя и другие сведения о себе.</li><li><strong>Сроки.</strong> На ответ на приглашение отводится 2 недели, на рецензию - 4 недели, если в письме редакции не указан другой срок.</li></ol>",
+    "kk": "<p>Рецензиямен барлық жұмыс порталдағы жеке кабинетте жүргізіледі.</p><ol><li><strong>Шақыру.</strong> Редакция шақыруды хатпен жібереді. Оны жеке кабинетте қабылдаңыз немесе бас тартыңыз. Егер объективті баға бере алмасаңыз, мысалы, мүдделер қақтығысы болса, рецензиялаудан бас тартыңыз.</li><li><strong>Мақала.</strong> Мақаланы жеке кабинеттің рецензиялар бөлімінен жүктеп алыңыз. Файл авторлар туралы мәліметсіз беріледі. Қолжазба құпия: оны басқа адамдарға бермеңіз.</li><li><strong>Бағалау.</strong> Мақаланы жоғарыдағы «Материалды бағалау ережелері» бөліміндегі өлшемдер бойынша бағалаңыз.</li><li><strong>Ұсыныс.</strong> Ұсынысты таңдаңыз - жариялауға немесе түзетуге - және авторға пікір жазыңыз. Пікірлерде өз атыңызды және өзіңіз туралы басқа мәліметтерді көрсетпеңіз.</li><li><strong>Мерзімдер.</strong> Редакция хатында басқа мерзім көрсетілмесе, шақыруға жауап беруге 2 апта, рецензияға 4 апта беріледі.</li></ol>",
+    "en": "<p>All work on a review is done in your account on the portal.</p><ol><li><strong>Invitation.</strong> The editorial office sends an invitation by email. Accept or decline it in your account. If you cannot give an objective assessment, for example because of a conflict of interest, decline the review.</li><li><strong>Article.</strong> Download the article in the reviews section of your account. The file is provided without information about the authors. The manuscript is confidential: do not share it with others.</li><li><strong>Assessment.</strong> Assess the article against the criteria in “Rules for Manuscript Evaluation” above.</li><li><strong>Recommendation.</strong> Choose a recommendation, for publication or for revision, and write comments for the author. Do not include your name or other details about yourself in the comments.</li><li><strong>Deadlines.</strong> You have 2 weeks to respond to the invitation and 4 weeks to submit the review, unless the editorial email states another deadline.</li></ol>"
+  },
+  "authorSteps": {
+    "ru": "<ol><li><strong>Регистрация.</strong> <a href=\"{register_url}\">Зарегистрируйтесь</a> на портале или войдите в личный кабинет, если учётная запись уже есть.</li><li><strong>Подготовка.</strong> Оформите статью по <a href=\"{guidelines_url}\">правилам для авторов</a>: файл DOCX или RTF и PDF-версия, название, аннотация и ключевые слова на казахском, русском и английском языках, не больше пяти авторов.</li><li><strong>Отправка.</strong> В личном кабинете начните новую отправку, выберите раздел, загрузите файлы, укажите авторов и сведения о статье и подтвердите отправку. Перед этим сверьтесь с <a href=\"{checklist_url}\">контрольным списком</a>.</li><li><strong>Проверка оригинальности.</strong> Редакция проверяет статью в системе антиплагиата: оригинальность должна быть не ниже 70%.</li><li><strong>Рецензирование.</strong> Статью читают два независимых рецензента, рецензирование двойное анонимное. Решение принимается после двух рецензий, при расхождении мнений назначается третий рецензент. Подробнее - в <a href=\"{review_url}\">«Порядке рецензирования»</a>.</li><li><strong>Доработка.</strong> Если нужны исправления, у автора 5 рабочих дней. Если исправленная версия не поступила в срок, статья отклоняется автоматически.</li><li><strong>Публикация.</strong> Принятая статья включается в выпуск серии и получает DOI.</li></ol><p>Сроки приёма статей в каждый номер указаны на <a href=\"{home_url}\">главной странице серии</a>.</p>",
+    "kk": "<ol><li><strong>Тіркелу.</strong> Порталда <a href=\"{register_url}\">тіркеліңіз</a> немесе есептік жазбаңыз бар болса, жеке кабинетке кіріңіз.</li><li><strong>Дайындық.</strong> Мақаланы <a href=\"{guidelines_url}\">авторларға арналған ережелерге</a> сай рәсімдеңіз: DOCX немесе RTF файлы және PDF нұсқасы, қазақ, орыс және ағылшын тілдеріндегі атауы, аңдатпасы және түйін сөздері, авторлар бестен аспайды.</li><li><strong>Жіберу.</strong> Жеке кабинетте жаңа жіберуді бастаңыз, бөлімді таңдаңыз, файлдарды жүктеңіз, авторлар мен мақала туралы мәліметтерді көрсетіп, жіберуді растаңыз. Бұған дейін <a href=\"{checklist_url}\">бақылау тізімімен</a> салыстырыңыз.</li><li><strong>Түпнұсқалықты тексеру.</strong> Редакция мақаланы антиплагиат жүйесінде тексереді: түпнұсқалығы кемінде 70% болуы тиіс.</li><li><strong>Рецензиялау.</strong> Мақаланы екі тәуелсіз рецензент оқиды, рецензиялау екі жақты жасырын. Шешім екі рецензиядан кейін қабылданады, пікірлер сәйкес келмесе, үшінші рецензент тағайындалады. Толығырақ - <a href=\"{review_url}\">«Рецензиялау тәртібі»</a> бетінде.</li><li><strong>Түзету.</strong> Түзетулер қажет болса, авторда 5 жұмыс күні бар. Түзетілген нұсқа уақытында келмесе, мақала автоматты түрде қабылданбайды.</li><li><strong>Жариялау.</strong> Қабылданған мақала серия шығарылымына енгізіліп, DOI алады.</li></ol><p>Әр нөмірге мақала қабылдау мерзімдері <a href=\"{home_url}\">серияның басты бетінде</a> көрсетілген.</p>",
+    "en": "<ol><li><strong>Registration.</strong> <a href=\"{register_url}\">Register</a> on the portal or log in to your account if you already have one.</li><li><strong>Preparation.</strong> Prepare the article according to the <a href=\"{guidelines_url}\">author guidelines</a>: a DOCX or RTF file and a PDF version, the title, abstract and keywords in Kazakh, Russian and English, no more than five authors.</li><li><strong>Submission.</strong> In your account, start a new submission, choose a section, upload the files, enter the authors and article details and confirm the submission. Check the <a href=\"{checklist_url}\">submission checklist</a> first.</li><li><strong>Originality check.</strong> The editorial office checks the article with a plagiarism detection system: originality must be at least 70%.</li><li><strong>Peer review.</strong> The article is read by two independent reviewers in a double-blind review. A decision is made after two reviews; if the reviewers disagree, a third reviewer is appointed. See the <a href=\"{review_url}\">Peer Review Process</a> for details.</li><li><strong>Revision.</strong> If corrections are needed, the author has 5 working days. If the revised version does not arrive on time, the article is declined automatically.</li><li><strong>Publication.</strong> An accepted article is included in an issue of the series and receives a DOI.</li></ol><p>Submission deadlines for each issue are shown on the <a href=\"{home_url}\">series home page</a>.</p>"
+  },
+  "becomeReviewer": {
+    "ru": "<p>Рецензентами журнала назначаются специалисты с учёной степенью или со значительным научным и публикационным опытом по направлению серии. Чтобы стать рецензентом, <a href=\"{register_url}\">зарегистрируйтесь</a> и подайте <a href=\"{apply_url}\">заявку в рецензенты</a>: укажите темы, по которым готовы рецензировать, а если учёной степени нет - опыт и публикации. Заявку можно подать и при регистрации.</p><p>Заявку рассматривает редакция серии. Роль рецензента появится после одобрения, о решении придёт письмо. После отказа новую заявку можно подать через 3 месяца.</p>",
+    "kk": "<p>Журналдың рецензенттері болып ғылыми дәрежесі бар немесе серия бағыты бойынша елеулі ғылыми және жарияланымдық тәжірибесі бар мамандар тағайындалады. Рецензент болу үшін <a href=\"{register_url}\">тіркеліп</a>, <a href=\"{apply_url}\">рецензенттікке өтінім</a> беріңіз: рецензиялауға дайын тақырыптарды, ал ғылыми дәреже болмаса - тәжірибе мен жарияланымдарды көрсетіңіз. Өтінімді тіркелу кезінде де беруге болады.</p><p>Өтінімді серия редакциясы қарайды. Рецензент рөлі мақұлданғаннан кейін пайда болады, шешім туралы хат келеді. Қабылданбаса, жаңа өтінімді 3 айдан кейін беруге болады.</p>",
+    "en": "<p>Reviewers of the journal are specialists with an academic degree or substantial research and publication experience in the field of the series. To become a reviewer, <a href=\"{register_url}\">register</a> and submit a <a href=\"{apply_url}\">reviewer application</a>: list the topics you are ready to review and, without an academic degree, your experience and publications. You can also apply during registration.</p><p>The editorial office of the series reviews the application. The reviewer role is granted after approval, and you will receive an email about the decision. After a decline, you can apply again in 3 months.</p>"
+  }
+}

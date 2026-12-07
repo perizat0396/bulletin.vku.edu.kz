@@ -1,0 +1,498 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.vestnikRules.name"
+msgstr "Журнал ережелері"
+
+
+msgid "plugins.generic.vestnikRules.tooManyAuthors"
+msgstr "Журнал ережелері бойынша мақалада {$max} автордан артық болмауы керек, қазір {$count} автор көрсетілген."
+
+msgid "plugins.generic.vestnikRules.sameIssue"
+msgstr "Бұл шығарылымда автордың мақаласы бар: {$authors}. Журнал ережелері бойынша бір шығарылымда бір автордың бір ғана мақаласы жарияланады, қосалқы авторлықты қоса алғанда."
+
+msgid "plugins.generic.vestnikRules.adjacentIssue"
+msgstr "Автор көрші шығарылымда бар: {$authors}. Журнал ережелері бойынша авторлар қатарынан келетін нөмірлерде жарияланбайды."
+
+msgid "plugins.generic.vestnikRules.description"
+msgstr "ТТ бойынша тыйымдар: бестен көп емес автор, рецензиялау тек антиплагиаттан кейін (түпнұсқалық 70%-дан), рецензиялар бойынша шешім тек екі рецензиядан кейін, «Қабылдау» тек том мен нөмірмен. Көрші шығарылымдардағы авторлар туралы кеңестер."
+
+msgid "plugins.generic.vestnikRules.block.originality"
+msgstr "Рецензиялауға тек түпнұсқалығы {$threshold}%-дан кем емес антиплагиат тексерісінен кейін жіберуге болады. Қазір: {$status}."
+
+msgid "plugins.generic.vestnikRules.block.issue"
+msgstr "Мақала өндіріске тек шығарылымның томы мен нөмірімен беріледі. Оларды маман «Маман» бетінде («Қабылдау» батырмасы) немесе редакция «Жариялау» → «Шығарылым» қойындысында таңдайды."
+
+msgid "plugins.generic.vestnikRules.block.reviews"
+msgstr "Рецензиялау қорытындысы бойынша шешім {$min} аяқталған рецензиядан кейін қабылданады, қазір аяқталғаны: {$count}."
+
+msgid "plugins.generic.vestnikRules.originality.title"
+msgstr "Антиплагиат"
+
+msgid "plugins.generic.vestnikRules.originality.description"
+msgstr "Жіберу кезеңіндегі материалдар. Түпнұсқалық {$threshold}%-дан кем болмаса, тексеру өтті деп саналады. Әр әрекет авторға хабарланады: жазба материалдың талқылауларында пайда болады және хатпен келеді."
+
+msgid "plugins.generic.vestnikRules.originality.open"
+msgstr "«Антиплагиат» бетін ашу"
+
+msgid "plugins.generic.vestnikRules.originality.empty"
+msgstr "Жіберу кезеңінде жаңа материалдар жоқ."
+
+msgid "plugins.generic.vestnikRules.originality.submission"
+msgstr "Материал"
+
+msgid "plugins.generic.vestnikRules.originality.status"
+msgstr "Тексеру мәртебесі"
+
+msgid "plugins.generic.vestnikRules.originality.action"
+msgstr "Әрекет"
+
+msgid "plugins.generic.vestnikRules.originality.percent"
+msgstr "Түпнұсқалық, %"
+
+msgid "plugins.generic.vestnikRules.originality.comment"
+msgstr "Авторға түсініктеме (міндетті емес)"
+
+msgid "plugins.generic.vestnikRules.originality.record"
+msgstr "Нәтижені жазу"
+
+msgid "plugins.generic.vestnikRules.originality.start"
+msgstr "Тексеруді бастау"
+
+msgid "plugins.generic.vestnikRules.originality.saved"
+msgstr "№{$id} материалдың мәртебесі сақталды, авторға хабар жіберілді."
+
+msgid "plugins.generic.vestnikRules.originality.error.submission"
+msgstr "Материал табылмады, жіберу кезеңінен өтіп кеткен немесе сізге тағайындалмаған."
+
+msgid "plugins.generic.vestnikRules.originality.error.percent"
+msgstr "Түпнұсқалықты 0-ден 100-ге дейінгі санмен көрсетіңіз."
+
+msgid "plugins.generic.vestnikRules.originality.status.none"
+msgstr "тексерілмеген"
+
+msgid "plugins.generic.vestnikRules.originality.status.checking"
+msgstr "тексеру жүріп жатыр"
+
+msgid "plugins.generic.vestnikRules.originality.status.passed"
+msgstr "өтті"
+
+msgid "plugins.generic.vestnikRules.originality.status.failed"
+msgstr "өтпеді"
+
+msgid "plugins.generic.vestnikRules.originality.checking.subject"
+msgstr "Мақаланы антиплагиатқа тексеру: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.passed.subject"
+msgstr "Антиплагиат тексерісі өтті: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.failed.subject"
+msgstr "Антиплагиат тексерісі өтпеді: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.checking.body"
+msgstr "«{$journal}» журналындағы «{$title}» мақаласы антиплагиат тексерісінен өтуде. Нәтижесін бөлек хабарлаймыз."
+
+msgid "plugins.generic.vestnikRules.originality.passed.body"
+msgstr "«{$title}» мақаласы антиплагиат тексерісінен өтті: түпнұсқалық {$percent}%, талап {$threshold}%. Мақала редакциялық тексеру мен рецензиялауға өтеді."
+
+msgid "plugins.generic.vestnikRules.originality.failed.body"
+msgstr "«{$title}» мақаласы антиплагиат тексерісінен өтпеді: түпнұсқалық {$percent}%, талап кемінде {$threshold}%. Мәтінді пысықтап, түзетілген нұсқасын осы талқылауға жауап ретінде жіберіңіз: «Хабарлама енгізу» батырмасы, файл жауапқа тіркеледі. Мерзімі - {$days} жұмыс күні, {$deadline} қоса алғанда; әйтпесе мақала қабылданбайды."
+
+msgid "plugins.generic.vestnikRules.originality.link"
+msgstr "Материал беті:"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.subject"
+msgstr "Түзетуге соңғы күн: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.body"
+msgstr "Бүгін, {$deadline}, антиплагиат тексерісінен кейін «{$title}» мақаласын пысықтау мерзімінің соңғы күні. Түзетілген нұсқаны талқылауға жауап ретінде жіберіңіз. Ол күн соңына дейін түспесе, журнал ережесі бойынша (түзетуге {$days} жұмыс күні) мақала қабылданбайды."
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.subject"
+msgstr "Түзетуге соңғы күн: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.body"
+msgstr "Бүгін, {$deadline}, рецензенттердің ескертулері бойынша «{$title}» мақаласын пысықтау мерзімінің соңғы күні. Түзетілген нұсқаны материал бетіне жүктеңіз. Ол күн соңына дейін түспесе, журнал ережесі бойынша (түзетуге {$days} жұмыс күні) мақала қабылданбайды."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.subject"
+msgstr "Мақала қабылданбады, түзету мерзімі өтті: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.body"
+msgstr "Антиплагиат тексерісінен кейін «{$title}» мақаласының түзетілген нұсқасы {$days} жұмыс күні ішінде түспеді (мерзім {$deadline} аяқталды). Журнал ережесі бойынша мақала қабылданбады. Пысықталған мақаланы жаңа материал ретінде қайта жіберуге болады."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.subject"
+msgstr "Мақала қабылданбады, түзету мерзімі өтті: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.body"
+msgstr "Рецензенттердің ескертулері бойынша «{$title}» мақаласының түзетілген нұсқасы {$days} жұмыс күні ішінде түспеді (мерзім {$deadline} аяқталды). Журнал ережесі бойынша мақала қабылданбады. Пысықталған мақаланы жаңа материал ретінде қайта жіберуге болады."
+
+msgid "plugins.generic.vestnikRules.originality.deadline"
+msgstr "Түзетулер {$deadline} дейін"
+
+msgid "plugins.generic.vestnikRules.specialist.title"
+msgstr "Маман"
+
+msgid "plugins.generic.vestnikRules.specialist.description"
+msgstr "Жауапты хатшы рецензиялаудан кейін қабылдаған мақалалар, сериялар мен бөлімдер бойынша. «Қабылдау» - том мен нөмірді таңдау, мақала өндіріске өтеді. «Қабылдамау» - мақаланы себебімен хатшыға қайтару."
+
+msgid "plugins.generic.vestnikRules.specialist.series"
+msgstr "Серия"
+
+msgid "plugins.generic.vestnikRules.specialist.section"
+msgstr "Бөлім"
+
+msgid "plugins.generic.vestnikRules.specialist.empty"
+msgstr "Маманға арналған мақалалар жоқ."
+
+msgid "plugins.generic.vestnikRules.specialist.abstract"
+msgstr "Аңдатпа"
+
+msgid "plugins.generic.vestnikRules.specialist.download"
+msgstr "Жүктеу"
+
+msgid "plugins.generic.vestnikRules.specialist.accept"
+msgstr "Қабылдау"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptSubmit"
+msgstr "Шығарылымға қабылдау"
+
+msgid "plugins.generic.vestnikRules.specialist.reject"
+msgstr "Қабылдамау"
+
+msgid "plugins.generic.vestnikRules.specialist.rejectSubmit"
+msgstr "Хатшыға қайтару"
+
+msgid "plugins.generic.vestnikRules.specialist.issue"
+msgstr "Шығарылым"
+
+msgid "plugins.generic.vestnikRules.specialist.newIssue"
+msgstr "Жаңа шығарылым (том, нөмір және жылды толтырыңыз)"
+
+msgid "plugins.generic.vestnikRules.specialist.volume"
+msgstr "Том"
+
+msgid "plugins.generic.vestnikRules.specialist.number"
+msgstr "Нөмір"
+
+msgid "plugins.generic.vestnikRules.specialist.year"
+msgstr "Жыл"
+
+msgid "plugins.generic.vestnikRules.specialist.issueHint"
+msgstr "Том мен нөмірсіз мақаланы қабылдауға болмайды. Мұндай шығарылым бар болса, сол таңдалады."
+
+msgid "plugins.generic.vestnikRules.specialist.published"
+msgstr "жарияланған"
+
+msgid "plugins.generic.vestnikRules.specialist.reason"
+msgstr "Қабылдамау себебі (хатшы көреді)"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptedIn"
+msgstr "Қабылданды: {$issue}"
+
+msgid "plugins.generic.vestnikRules.specialist.done.accepted"
+msgstr "№{$id} мақала қабылданып, өндіріске берілді."
+
+msgid "plugins.generic.vestnikRules.specialist.done.returned"
+msgstr "№{$id} мақала хатшыға қайтарылды, ол себебі көрсетілген хабар алды."
+
+msgid "plugins.generic.vestnikRules.specialist.error.submission"
+msgstr "Мақала табылмады, өңделіп қойған немесе сізде редактор рөлі жоқ серияға жатады."
+
+msgid "plugins.generic.vestnikRules.specialist.error.issue"
+msgstr "Шығарылымды таңдаңыз немесе томды (сан), нөмірді және жылды көрсетіңіз."
+
+msgid "plugins.generic.vestnikRules.specialist.error.reason"
+msgstr "Қабылдамау себебін көрсетіңіз."
+
+msgid "plugins.generic.vestnikRules.specialist.error.decision"
+msgstr "OJS бұл мақала бойынша шешімді қабылдамады. Оның бетін ашып, кезеңін тексеріңіз."
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.subject"
+msgstr "Маман мақаланы қайтарды: {$title}"
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.body"
+msgstr "Маман {$name} «{$title}» мақаласын жариялауға қабылдамай, рецензиялау кезеңіне қайтарды. Себебі:"
+
+msgid "plugins.generic.vestnikRules.profile.city"
+msgstr "Қала"
+
+msgid "plugins.generic.vestnikRules.profile.cityInvalid"
+msgstr "Қаланы көрсетіңіз (120 таңбадан аспасын)."
+
+msgid "plugins.generic.vestnikRules.profile.degree"
+msgstr "Ғылыми дәрежесі"
+
+msgid "plugins.generic.vestnikRules.profile.degreeChoose"
+msgstr "Ғылыми дәрежені таңдаңыз"
+
+msgid "plugins.generic.vestnikRules.profile.degreeInvalid"
+msgstr "Тізімнен ғылыми дәрежені таңдаңыз."
+
+msgid "plugins.generic.vestnikRules.profile.degree.none"
+msgstr "Ғылыми дәрежесі жоқ"
+
+msgid "plugins.generic.vestnikRules.profile.degree.master"
+msgstr "Магистр"
+
+msgid "plugins.generic.vestnikRules.profile.degree.candidate"
+msgstr "Ғылым кандидаты"
+
+msgid "plugins.generic.vestnikRules.profile.degree.phd"
+msgstr "PhD докторы"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctor"
+msgstr "Ғылым докторы"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctorProfile"
+msgstr "Бейіні бойынша доктор"
+
+msgid "plugins.generic.vestnikRules.profile.degree.other"
+msgstr "Басқа ғылыми дәреже"
+
+msgid "plugins.generic.vestnikRules.issuePdf.contents"
+msgstr "Мазмұны"
+
+msgid "plugins.generic.vestnikRules.issuePdf.failed"
+msgstr "{$issue} шығарылымының PDF файлы жиналмады: «{$article}» мақаласының PDF файлы оқылмайды. Мақала файлын ауыстырыңыз, шығарылымның PDF файлы өзі қайта жиналады."
+
+msgid "plugins.generic.vestnikRules.validation.title"
+msgstr "Поштаны растау"
+
+msgid "plugins.generic.vestnikRules.validation.lead"
+msgstr "Поштаны растауға арналған сілтемесі бар хат келмеді ме? Тіркелген мекенжайыңызды көрсетіңіз, біз хатты қайта жібереміз. Алдыңғы хаттағы сілтеме жарамсыз болады."
+
+msgid "plugins.generic.vestnikRules.validation.submit"
+msgstr "Хатты қайта жіберу"
+
+msgid "plugins.generic.vestnikRules.validation.sent"
+msgstr "Егер осы мекенжаймен тіркелген есептік жазба растауды күтіп тұрса, біз хатты қайта жібердік. Ол бірнеше минут ішінде келеді; «Спам» қалтасын да тексеріңіз. Хатты 10 минуттан кейін қайта жіберуге болады."
+
+msgid "plugins.generic.vestnikRules.validation.link"
+msgstr "Поштаны растау хаты келмеді ме?"
+
+
+msgid "plugins.generic.vestnikRules.orcid.login"
+msgstr "ORCID арқылы кіру"
+
+msgid "plugins.generic.vestnikRules.orcid.or"
+msgstr "немесе"
+
+msgid "plugins.generic.vestnikRules.orcid.connect"
+msgstr "ORCID байланыстыру"
+
+msgid "plugins.generic.vestnikRules.orcid.connected"
+msgstr "ORCID расталды және есептік жазбаға байланыстырылады:"
+
+msgid "plugins.generic.vestnikRules.orcid.cancel"
+msgstr "Бас тарту"
+
+msgid "plugins.generic.vestnikRules.orcid.registerHint"
+msgstr "ORCID orcid.org сайтында расталады. Байланыстырылған ORCID мақалаларыңызда көрсетіледі және ол арқылы сайтқа кіруге болады."
+
+msgid "plugins.generic.vestnikRules.orcid.alreadyLinked"
+msgstr "Бұл ORCID басқа есептік жазбаға байланыстырылған. ORCID арқылы кіріңіз."
+
+msgid "plugins.generic.vestnikRules.orcid.message.failed"
+msgstr "ORCID-пен байланысу мүмкін болмады. Қайталап көріңіз немесе құпиясөзбен кіріңіз."
+
+msgid "plugins.generic.vestnikRules.orcid.message.denied"
+msgstr "ORCID арқылы кіру orcid.org сайтында тоқтатылды."
+
+msgid "plugins.generic.vestnikRules.orcid.message.disabled"
+msgstr "Осы ORCID бар есептік жазба өшірілген. Редакцияға хабарласыңыз."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notValidated"
+msgstr "Осы ORCID бар есептік жазбаның поштасы әлі расталмаған: хаттағы сілтемені ашыңыз."
+
+msgid "plugins.generic.vestnikRules.orcid.message.alreadyLinked"
+msgstr "Бұл ORCID есептік жазбаға байланыстырылған. ORCID арқылы кіріңіз."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notLinked"
+msgstr "Бұл ORCID әлі ешбір есептік жазбаға байланыстырылмаған. Пішінді толтырыңыз: ORCID байланыстырылады, кейін ол арқылы кіруге болады."
+
+msgid "plugins.generic.vestnikRules.orcid.message.linked"
+msgstr "ORCID расталды. Пішінді толтырыңыз: ол жаңа есептік жазбаға байланыстырылады."
+
+msgid "plugins.generic.vestnikRules.password.common"
+msgstr "Бұл ең жиі кездесетін құпиясөздердің бірі: оны оңай табуға болады."
+
+msgid "plugins.generic.vestnikRules.password.repeated"
+msgstr "Құпиясөз бір қайталанатын таңбадан тұрады."
+
+msgid "plugins.generic.vestnikRules.password.identity"
+msgstr "Құпиясөз пайдаланушы атымен немесе пошта мекенжайымен сәйкес келеді."
+
+msgid "plugins.generic.vestnikRules.password.tooLong"
+msgstr "Құпиясөз 32 таңбадан аспауы керек."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.title"
+msgstr "Рецензенттікке өтінім"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.lead"
+msgstr "Журналдың рецензенттері болып ғылыми дәрежесі бар немесе серия бағыты бойынша елеулі ғылыми және жарияланымдық тәжірибесі бар мамандар тағайындалады. Өтінімді серия редакциясы қарайды: рецензент рөлі мақұлданғаннан кейін пайда болады, шешім туралы хат келеді."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.profile"
+msgstr "Профиль деректері"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.editProfile"
+msgstr "Профильдегі деректерді өзгерту"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.application"
+msgstr "Өтінім"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topics"
+msgstr "Рецензиялауға дайын тақырыптар"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsHint"
+msgstr "Үтір арқылы, мысалы: машиналық оқыту, жылу алмасу."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experience"
+msgstr "Тәжірибе және жарияланымдар"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHint"
+msgstr "Ғылыми дәреже болмаса, міндетті: бағыттағы тәжірибе туралы бірнеше жол және негізгі жарияланымдар немесе олардың тізіміне сілтеме."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHintRequired"
+msgstr "Профильде ғылыми дәреже жоқ, сондықтан бағыттағы тәжірибеңізді және негізгі жарияланымдарыңызды сипаттаңыз немесе олардың тізіміне сілтеме беріңіз."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.submit"
+msgstr "Өтінім беру"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.after"
+msgstr "Шешім туралы хат поштаңызға келеді."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.sent"
+msgstr "Өтінім серия редакциясына жіберілді. Шешім туралы хат келеді."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.reviewer"
+msgstr "Сіз осы серияның рецензентісіз."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.pending"
+msgstr "Өтініміңіз серия редакциясында қаралуда. Шешім туралы хат келеді."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.retry"
+msgstr "Өтініміңіз жақында қабылданбады. Жаңасын шешімнен кейін {$days} күн өткен соң беруге болады."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsRequired"
+msgstr "Рецензиялауға дайын тақырыптарды көрсетіңіз."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceRequired"
+msgstr "Тәжірибе мен жарияланымдарды сипаттаңыз (кемінде 20 таңба): профильде ғылыми дәреже жоқ."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optin"
+msgstr "Осы серияның рецензенттігіне өтінім беру"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinHint"
+msgstr "Рецензент рөлі редакция мақұлдағаннан кейін пайда болады, шешім туралы хат келеді."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinPortal"
+msgstr "Рецензенттікке өтінім беру"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.series"
+msgstr "Рецензиялауға дайын серия"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesChoose"
+msgstr "Серияны таңдаңыз"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesRequired"
+msgstr "Рецензиялауға дайын серияны таңдаңыз."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.subject"
+msgstr "Рецензенттікке жаңа өтінім: {$name}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.body"
+msgstr "<p>{$name} рецензенттікке өтінім берді. Журнал: {$series}.</p><p>Өтінімді қарау: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.subject"
+msgstr "Рецензенттікке өтінімдер шешімді күтуде: {$count}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.body"
+msgstr "<p>Рецензенттікке өтінімдер 7 күннен астам шешімді күтуде. Журнал: {$series}. Күтудегі өтінімдер: {$count}.</p><p>Өтінімдерді ашу: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.subject"
+msgstr "Рецензенттікке өтінім мақұлданды"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.body"
+msgstr "<p>{$name}, рецензенттікке өтініміңіз мақұлданды. Журнал: {$series}.</p><p>Енді редакция сізді мақалаларды рецензиялауға шақыра алады, шақырулар осы поштаға келеді. Рецензиялау тәртібі: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.subject"
+msgstr "Рецензенттікке өтінім мақұлданбады"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.body"
+msgstr "<p>{$name}, рецензенттікке өтініміңіз мақұлданбады. Журнал: {$series}.</p>{$reason}<p>Жаңа өтінімді 3 айдан кейін беруге болады: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.title"
+msgstr "Рецензенттікке өтінімдер"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.description"
+msgstr "Осы серияның рецензенттігіне өтінімдер. Рецензенттер болып ғылыми дәрежесі бар немесе бағыт бойынша елеулі ғылыми және жарияланымдық тәжірибесі бар мамандар тағайындалады. Рөл мақұлдағанда беріледі, өтініш беруші шешім туралы хат алады."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.pending"
+msgstr "Шешімді күтуде"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.empty"
+msgstr "Жаңа өтінімдер жоқ."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.decided"
+msgstr "Соңғы шешімдер"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noDegree"
+msgstr "Ғылыми дәрежесіз"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noOrcid"
+msgstr "байланыстырылмаған"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.date"
+msgstr "Берілген күні"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approve"
+msgstr "Мақұлдау"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reject"
+msgstr "Қабылдамау"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reason"
+msgstr "Себебі - оны өтініш беруші алады (қалауы бойынша)"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejectSubmit"
+msgstr "Өтінімді қабылдамау"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approved"
+msgstr "Өтінім мақұлданды: рецензент рөлі берілді, өтініш беруші хат алады."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejected"
+msgstr "Өтінім қабылданбады, өтініш беруші хат алады."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.error"
+msgstr "Өтінім табылмады немесе қаралып қойған."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.approved"
+msgstr "Мақұлданды"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.rejected"
+msgstr "Қабылданбады"
+
+# Ограничение неудачных попыток входа (LoginThrottle).
+
+msgid "plugins.generic.vestnikRules.login.locked"
+msgstr "Кіру әрекеттері тым көп рет сәтсіз аяқталды. Кіру уақытша жабық, {$reason} минуттан кейін қайталаңыз. Құпиясөзді ұмытсаңыз, «Құпия сөзіңізді ұмыттыңыз ба?» сілтемесі арқылы қалпына келтіріңіз."
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.subject"
+msgstr "Есептік жазбаңызға кірудің бірнеше сәтсіз әрекеті"
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.body"
+msgstr "<p>Сәлеметсіз бе, {$name}!</p><p>«{$site}» сайтында есептік жазбаңызға қате құпиясөзбен {$attempts} рет кіру әрекеті жасалды. Есептік жазбаға кіру {$minutes} минутқа жабылды.</p><p>Егер бұл сіз болсаңыз, күте тұрыңыз немесе құпиясөзді қалпына келтіріңіз: <a href=\"{$url}\">{$url}</a></p><p>Егер бұл сіз болмасаңыз, кіргеннен кейін профильде құпиясөзді өзгертіңіз. Бұл хат автоматты түрде жіберілді, оған жауап берудің қажеті жоқ.</p>"
+
+# Язык писем (EmailLanguage).
+
+msgid "plugins.generic.vestnikRules.emailLocale.label"
+msgstr "Хаттар тілі"
+
+msgid "plugins.generic.vestnikRules.emailLocale.hint"
+msgstr "Журнал хаттары осы тілде келеді: материал жіберу, рецензиялар және шешімдер туралы. Профильдің «Байланыс» бөлімінде өзгертуге болады."
+
+msgid "plugins.generic.vestnikRules.emailLocale.invalid"
+msgstr "Хаттар тілін тізімнен таңдаңыз."

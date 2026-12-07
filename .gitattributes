@@ -1,0 +1,21 @@
+# Переводы строк.
+* text=auto eol=lf
+
+*.sh      text eol=lf
+*.less    text eol=lf
+*.php     text eol=lf
+*.yml     text eol=lf
+*.json    text eol=lf
+
+# PowerShell на Windows хочет CRLF.
+*.ps1     text eol=crlf
+
+# Двоичное - не трогать.
+*.docx    binary
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gz      binary
+*.zip     binary
+*.mmdb    binary

@@ -1,0 +1,378 @@
+/**
+ * Страница статьи (templates/frontend/objects/article_details.tpl темы): в
+ * общем стиле главной серии, выпуска, архива и поиска - сведения серой строкой
+ * через точки, ссылки вместо «таблеток» и кнопок-кружков, списки без линий
+ * между строками.
+ */
+
+// Сведения статьи под названием - как строка сведений в поиске.
+.vestnik_article_meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 0.5rem;
+	margin: 0.6rem 0 0;
+	color: #5b6680;
+	font-size: 0.95rem;
+	line-height: 1.6;
+
+	> span:not(:last-child)::after {
+		content: "·";
+		margin-left: 0.5rem;
+		color: #a3acbd;
+	}
+}
+
+// Авторы: имя - ссылка на поиск статей автора.
+.obj_article_details .main_entry .authors a.name {
+	color: #1c315a;
+	font-weight: 600;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		color: @vestnik-blue-dark;
+		text-decoration: underline;
+	}
+}
+
+// Ключевые слова - ссылками через запятую, без «таблеток».
+.obj_article_details .main_entry .vestnik_keywords {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15rem 0;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		background: none;
+
+		&:not(:last-child)::after {
+			content: ",";
+			margin-right: 0.4rem;
+			color: #5b6680;
+		}
+	}
+
+	a,
+	a:visited {
+		display: inline;
+		padding: 0;
+		border: 0;
+		border-radius: 0;
+		background: none;
+		color: @vestnik-blue-dark;
+		font-size: inherit;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			background: none;
+			text-decoration: underline;
+		}
+	}
+}
+
+// «Другие статьи выпуска» и «Самые читаемые статьи авторов» - строки без
+// линий между ними, как содержание выпуска.
+.obj_article_details .vestnik_issue_articles {
+	ol {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+		margin: 0 0 1.1rem;
+		padding: 0;
+		border: 0;
+	}
+
+	li > a {
+		color: #1c315a;
+		font-weight: 600;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			color: @vestnik-blue-dark;
+			text-decoration: underline;
+		}
+	}
+}
+
+.vestnik_issue_articles__meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 0.45rem;
+	color: #6b7489;
+	font-size: 0.85rem;
+
+	> span:not(:last-child)::after {
+		content: "·";
+		margin-left: 0.45rem;
+		color: #a3acbd;
+	}
+}
+
+.obj_article_details .vestnik_issue_articles__all {
+	font-weight: 600;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+}
+
+// «Поделиться» - две текстовые ссылки вместо значков в кружках.
+.vestnik_share .vestnik_share__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem 1.25rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.vestnik_share__text {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: @vestnik-blue-dark;
+	font: inherit;
+	font-size: 0.92rem;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+
+	&.is-done {
+		color: #1f7a4d;
+	}
+}
+
+// Выпуск в справочной колонке - ссылкой без подчёркивания, как везде.
+.obj_article_details .entry_details .item.issue .value a.title {
+	color: @vestnik-blue-dark;
+	font-weight: 600;
+	text-decoration: none;
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+}
+
+// Название без черты снизу и без большого отступа до авторов.
+.pkp_structure_main .obj_article_details .page_title {
+	margin-bottom: 0;
+	padding-bottom: 0;
+	border-bottom: 0;
+}
+
+.pkp_structure_main .obj_article_details > .row {
+	margin-top: 1.75rem;
+}
+
+// Прежние правила делали кнопку копирования ссылки кружком 40x40 px.
+.vestnik_share .vestnik_share__list li {
+	width: auto;
+	margin: 0;
+}
+
+.vestnik_share .vestnik_share__list .vestnik_share__copy {
+	display: inline;
+	width: auto;
+	height: auto;
+	min-height: 0;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+// «Копировать» у DOI - текстовой ссылкой, без рамки и значка.
+.obj_article_details .item.doi .vestnik_copy {
+	height: auto;
+	min-height: 0;
+	margin-left: 0.6rem;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: @vestnik-blue-dark;
+	font-size: 0.9rem;
+	font-weight: 600;
+
+	.fa {
+		display: none;
+	}
+
+	&:hover,
+	&:focus {
+		background: none;
+		text-decoration: underline;
+	}
+}
+
+// Ряд статьи - сетка, а clearfix ядра (::before/::after) становился в ней
+// пустой первой строкой: с промежутком сетки это 56 px пустоты над авторами.
+.obj_article_details > .row::before,
+.obj_article_details > .row::after {
+	content: none;
+	display: none;
+}
+
+// Аннотация - около 90-95 знаков в строке: на широком экране строка была около
+// 110 знаков и читалась тяжело, а при 80 справа оставалось слишком много
+// пустого места.
+.obj_article_details .main_entry .item.abstract > :not(.label) {
+	max-width: 46em;
+}
+
+// Сведения под длинным названием не прилипают к нему.
+.pkp_structure_main .obj_article_details .vestnik_article_meta {
+	margin-top: 0.75rem;
+}
+
+// =========================================== Просмотр PDF
+// (templates/plugins/generic/pdfJsViewer/templates/display.tpl темы)
+
+// Название и под ним серия с выпуском; обе строки обрезаются многоточием.
+.header_view .title.vestnik_pdf_title {
+	display: flex;
+	flex-direction: column;
+	gap: 0.1rem;
+	text-decoration: none;
+
+	&:hover .vestnik_pdf_title__main,
+	&:focus .vestnik_pdf_title__main {
+		text-decoration: underline;
+	}
+}
+
+.vestnik_pdf_title__main,
+.vestnik_pdf_title__source {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.vestnik_pdf_title__source {
+	color: rgba(255, 255, 255, 0.72);
+	font-size: 0.78rem;
+	font-weight: 400;
+}
+
+// Размер файла на кнопке «Скачать».
+.header_view .download .vestnik_galley_size {
+	margin-left: 0;
+	color: #5b6680;
+	font-weight: 600;
+	opacity: 1;
+}
+
+// Телефон: сначала «Скачать PDF» и «Открыть здесь», встроенный просмотр - по
+// выбору. На компьютере блока нет.
+.vestnik_pdf_mobile {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	body.vestnik_pdf_page:not(.vestnik_pdf_inline) {
+		.vestnik_pdf_mobile {
+			display: flex;
+			flex-direction: column;
+			align-items: stretch;
+			gap: 0.75rem;
+			max-width: 26rem;
+			margin: 0 auto;
+			// Контейнер начинается под шапкой (у рамки просмотра свой
+			// отступ), поэтому сверху - высота шапки.
+			padding: ~"calc(@{vestnik-pdf-bar} + 2rem)" 1.25rem 2rem;
+			background: #fff;
+		}
+
+		#pdfCanvasContainer {
+			overflow: auto;
+			background: #fff;
+		}
+
+		#pdfCanvasContainer > iframe {
+			display: none;
+		}
+
+		// В шапке на телефоне кнопка «Скачать» повторяла бы большую кнопку.
+		.header_view .download {
+			display: none;
+		}
+	}
+
+	.vestnik_pdf_mobile__title {
+		margin: 0;
+		color: #1c315a;
+		font-size: 1.1rem;
+		font-weight: 600;
+		line-height: 1.4;
+	}
+
+	.vestnik_pdf_mobile__source {
+		margin: 0 0 0.5rem;
+		color: #5b6680;
+		font-size: 0.9rem;
+	}
+
+	.vestnik_pdf_mobile__download {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.45rem;
+		min-height: 48px;
+		padding: 0.6rem 1rem;
+		border-radius: 6px;
+		background: @vestnik-blue;
+		color: #fff;
+		font-weight: 700;
+		text-decoration: none;
+
+		.vestnik_galley_size {
+			margin: 0;
+			color: rgba(255, 255, 255, 0.85);
+			opacity: 1;
+		}
+
+		&:hover,
+		&:focus {
+			background: @vestnik-blue-dark;
+			color: #fff;
+		}
+	}
+
+	.vestnik_pdf_mobile__inline {
+		min-height: 44px;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: @vestnik-blue-dark;
+		font: inherit;
+		font-weight: 600;
+		cursor: pointer;
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+}

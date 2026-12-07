@@ -1,0 +1,16 @@
+{
+  "assignments": [
+    {
+      "username": "existing_manager_username",
+      "journalPath": "tfm",
+      "group": "Journal manager",
+      "sections": []
+    },
+    {
+      "username": "existing_section_editor_username",
+      "journalPath": "tfm",
+      "group": "Section editor",
+      "sections": ["TFM1", "TFM2", "TFM3", "TFM4", "TFM5", "TFM6"]
+    }
+  ]
+}

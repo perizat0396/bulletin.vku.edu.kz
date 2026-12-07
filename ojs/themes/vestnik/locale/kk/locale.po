@@ -1,0 +1,1077 @@
+msgid ""
+msgstr ""
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.vestnik.name"
+msgstr "«ШҚУ Жаршысы» тақырыбы"
+
+msgid "plugins.themes.vestnik.description"
+msgstr "«С. Аманжолов атындағы ШҚУ Жаршысы» журналының безендірілуі. OJS стандартты тақырыбын мұрагер етеді."
+
+msgid "plugins.themes.vestnik.menu"
+msgstr "Мәзір"
+
+# Платформа витринасы
+msgid "plugins.themes.vestnik.site.open"
+msgstr "Журналға өту"
+
+# Жалпы атаулар
+msgid "plugins.themes.vestnik.issnPrint"
+msgstr "ISSN (баспа нұсқасы)"
+
+msgid "plugins.themes.vestnik.issnOnline"
+msgstr "ISSN (электрондық нұсқасы)"
+
+msgid "plugins.themes.vestnik.status.active"
+msgstr "Белсенді"
+
+msgid "plugins.themes.vestnik.status.archived"
+msgstr "Мұрағаттық"
+
+# Журналдың басты беті
+msgid "plugins.themes.vestnik.journal.kicker"
+msgstr "Ғылыми журнал"
+
+msgid "plugins.themes.vestnik.action.submit"
+msgstr "Мақала жіберу"
+
+msgid "plugins.themes.vestnik.action.currentIssue"
+msgstr "Ағымдағы шығарылым"
+
+msgid "plugins.themes.vestnik.action.archive"
+msgstr "Шығарылымдар мұрағаты"
+
+msgid "plugins.themes.vestnik.action.about"
+msgstr "Журнал туралы"
+
+msgid "plugins.themes.vestnik.action.allJournals"
+msgstr "Барлық журналдар"
+
+msgid "plugins.themes.vestnik.action.authorInfo"
+msgstr "Авторларға арналған нұсқаулық"
+
+# Журнал төлқұжаты
+msgid "plugins.themes.vestnik.passport"
+msgstr "Журнал төлқұжаты"
+
+msgid "plugins.themes.vestnik.passport.status"
+msgstr "Мәртебесі"
+
+msgid "plugins.themes.vestnik.passport.publisher"
+msgstr "Баспагер"
+
+msgid "plugins.themes.vestnik.passport.languages"
+msgstr "Жарияланым тілдері"
+
+msgid "plugins.themes.vestnik.passport.languages.value"
+msgstr "Қазақ, орыс, ағылшын"
+
+msgid "plugins.themes.vestnik.passport.frequency"
+msgstr "Шығу жиілігі"
+
+msgid "plugins.themes.vestnik.passport.frequency.value"
+msgstr "Жылына 4 рет"
+
+msgid "plugins.themes.vestnik.passport.review"
+msgstr "Рецензиялау"
+
+msgid "plugins.themes.vestnik.passport.review.value"
+msgstr "Қос анонимді"
+
+msgid "plugins.themes.vestnik.passport.access"
+msgstr "Қолжетімділік"
+
+msgid "plugins.themes.vestnik.passport.access.value"
+msgstr "Ашық қолжетімділік"
+
+msgid "plugins.themes.vestnik.passport.articleTypes"
+msgstr "Материал түрлері"
+
+msgid "plugins.themes.vestnik.passport.articleTypes.value"
+msgstr "Түпнұсқа зерттеу мақалалары, шолулар"
+
+msgid "plugins.themes.vestnik.passport.doi"
+msgstr "DOI"
+
+msgid "plugins.themes.vestnik.passport.doi.value"
+msgstr "Әр мақалаға беріледі, префиксі {$prefix}"
+
+msgid "plugins.themes.vestnik.passport.ethics"
+msgstr "Жарияланым этикасы"
+
+msgid "plugins.themes.vestnik.passport.ethics.value"
+msgstr "Журнал COPE ұсынымдарын ұстанады"
+
+msgid "plugins.themes.vestnik.passport.submissionSystem"
+msgstr "Материалдарды жіберу"
+
+msgid "plugins.themes.vestnik.passport.submissionSystem.value"
+msgstr "Open Journal Systems жүйесі арқылы"
+
+# Тақырыптар, шығарылымдар, байланыстар
+msgid "plugins.themes.vestnik.scope"
+msgstr "Тақырыптық бағыттар мен бөлімдер"
+
+msgid "plugins.themes.vestnik.recentIssues"
+msgstr "Соңғы шығарылымдар"
+
+msgid "plugins.themes.vestnik.recentIssues.empty"
+msgstr "Шығарылымдар әзірге жарияланбаған. Бірінші нөмір редакциялық цикл өткеннен кейін шығады."
+
+msgid "plugins.themes.vestnik.contacts"
+msgstr "Редакция байланыстары"
+
+msgid "plugins.themes.vestnik.masthead.title"
+msgstr "Редакциялық алқа"
+
+
+# Төменгі бөлік: индекстеу және сервистер
+msgid "plugins.themes.vestnik.services"
+msgstr "Индекстеу және сервистер"
+
+msgid "plugins.themes.vestnik.services.crossref"
+msgstr "DOI префиксі {$prefix}: әр мақалаға идентификатор беріледі"
+
+msgid "plugins.themes.vestnik.services.oai"
+msgstr "Журнал метадеректері OAI-PMH хаттамасы арқылы қолжетімді"
+
+msgid "plugins.themes.vestnik.services.scholar"
+msgstr "Мақалалардың метадеректері ғылыми іздеу жүйелеріне арналып белгіленген"
+
+# Метрикалар
+msgid "plugins.themes.vestnik.numbers"
+msgstr "Журнал сандармен"
+
+msgid "plugins.themes.vestnik.numbers.articles"
+msgstr "Мақалалар"
+
+msgid "plugins.themes.vestnik.numbers.issues"
+msgstr "Шығарылымдар"
+
+msgid "plugins.themes.vestnik.numbers.authors"
+msgstr "Авторлар"
+
+msgid "plugins.themes.vestnik.metrics.views"
+msgstr "Қаралым"
+
+msgid "plugins.themes.vestnik.metrics.downloads"
+msgstr "Жүктеп алу"
+
+msgid "plugins.themes.vestnik.numbers.views"
+msgstr "Қаралымдар"
+
+msgid "plugins.themes.vestnik.numbers.downloads"
+msgstr "Жүктеп алулар"
+
+msgid "plugins.themes.vestnik.universitySite"
+msgstr "Университет сайты"
+
+msgid "plugins.themes.vestnik.search.allJournals"
+msgstr "Барлық сериялар"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.submissions.lead"
+msgstr "Мақалалар порталдағы жеке кабинет арқылы ғана қабылданады: мақаланың жіберуден жариялауға дейінгі бүкіл жолы және редакцияның шешімдері сонда көрінеді. Төменде - жіберу тәртібі, бақылау тізімі және рәсімдеу ережелері."
+
+
+
+
+# Название издателя: настройка OJS одна на все языки.
+msgid "plugins.themes.vestnik.publisher"
+msgstr "«Сәрсен Аманжолов атындағы Шығыс Қазақстан университеті» КеАҚ"
+
+# В OJS 3.5.0-6 этого ключа нет ни в одном языке, и в шапке кабинета
+# виден сам ключ. Убрать, когда PKP добавит перевод.
+msgid "common.help"
+msgstr "Анықтама"
+
+# Главная серии по образцу порталов вузов: действия, боковая колонка, подвал
+
+msgid "plugins.themes.vestnik.action.reviewer"
+msgstr "Рецензент болу"
+
+msgid "plugins.themes.vestnik.action.dashboard"
+msgstr "Жеке кабинет"
+
+msgid "plugins.themes.vestnik.action.search"
+msgstr "Мақалаларды іздеу"
+
+msgid "plugins.themes.vestnik.aside.title"
+msgstr "Журнал бөлімдері"
+
+
+
+
+msgid "plugins.themes.vestnik.mostRead"
+msgstr "Ең көп оқылған мақалалар"
+
+msgid "plugins.themes.vestnik.mostRead.views"
+msgstr "Қаралым"
+
+msgid "plugins.themes.vestnik.contacts.address"
+msgstr "Мекенжай"
+
+msgid "plugins.themes.vestnik.contacts.email"
+msgstr "Электрондық пошта"
+
+msgid "plugins.themes.vestnik.contacts.all"
+msgstr "Барлық байланыстар"
+
+msgid "plugins.themes.vestnik.footer.platform"
+msgstr "Сәрсен Аманжолов атындағы Шығыс Қазақстан университетінің ғылыми журналдар порталы"
+
+
+msgid "plugins.themes.vestnik.footer.navigation"
+msgstr "Навигация"
+
+msgid "plugins.themes.vestnik.footer.series"
+msgstr "Журнал сериялары"
+
+msgid "plugins.themes.vestnik.footer.home"
+msgstr "Серияның басты беті"
+
+msgid "plugins.themes.vestnik.footer.publisher"
+msgstr "Баспагер"
+
+msgid "plugins.themes.vestnik.openAccess"
+msgstr "Ашық қолжетімділік"
+
+msgid "plugins.themes.vestnik.issueArticles"
+msgstr "Шығарылымдағы мақалалар: {$number}"
+
+msgid "plugins.themes.vestnik.issue.view"
+msgstr "Шығарылымды қарау"
+
+msgid "plugins.themes.vestnik.issue.contents"
+msgstr "Шығарылым мазмұны"
+
+msgid "plugins.themes.vestnik.issue.download"
+msgstr "Толық шығарылым"
+
+msgid "plugins.themes.vestnik.search.found"
+msgstr "Табылған мақалалар: {$number}"
+
+msgid "plugins.themes.vestnik.announcements.empty"
+msgstr "Әзірге хабарландырулар жоқ."
+
+
+msgid "plugins.themes.vestnik.search.placeholder"
+msgstr "Мақалаларды іздеу"
+
+
+msgid "plugins.themes.vestnik.contact.before"
+msgstr "Жиі қойылатын сұрақтарға жауаптар"
+
+
+msgid "plugins.themes.vestnik.history.empty"
+msgstr "Редакцияның бұрынғы мүшелері әзірге жоқ. Редакция мүшесінің жұмыс мерзімі аяқталғанда, ол осында жұмыс жылдарымен көрсетіледі."
+
+# Подписи кнопок карусели стандартной темы для экранных дикторов: в казахском
+# переводе стандартной темы их нет.
+msgid "plugins.themes.default.nextSlide"
+msgstr "Келесі слайд"
+
+msgid "plugins.themes.default.prevSlide"
+msgstr "Алдыңғы слайд"
+
+# Ключи ядра, которых нет в казахском переводе: подпись поля на странице входа и
+# фильтр поиска по порталу.
+msgid "user.usernameOrEmail"
+msgstr "Пайдаланушы аты немесе электрондық пошта"
+
+msgid "search.journal"
+msgstr "Журнал бойынша"
+
+# Страницы читателям и библиотекам, объявление целиком.
+msgid "plugins.themes.vestnik.announcements.all"
+msgstr "Барлық хабарландырулар"
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.info.publicationDetails"
+msgstr "Шығу деректері"
+
+
+# Итоговая плашка внизу страницы отправки материалов.
+
+
+# Карточки связанных страниц на «О журнале» и кнопка «Наверх».
+msgid "plugins.themes.vestnik.toTop"
+msgstr "Жоғарыға"
+
+# Копирование цитаты и DOI, пустой результат поиска.
+msgid "plugins.themes.vestnik.copy"
+msgstr "Көшіру"
+
+msgid "plugins.themes.vestnik.copied"
+msgstr "Көшірілді"
+
+msgid "plugins.themes.vestnik.copyDoi"
+msgstr "DOI көшіру"
+
+msgid "plugins.themes.vestnik.search.inAllSeries"
+msgstr "Барлық серияларда іздеу"
+
+
+
+msgid "plugins.themes.vestnik.account.newTitle"
+msgstr "Журналда алғаш рет пе?"
+
+msgid "plugins.themes.vestnik.account.newText"
+msgstr "Тіркелгі мақала жіберу және оның рецензиялануын қадағалау, мақалаларды рецензиялау (өтінім бойынша немесе редакцияның шақыруымен) және жаңа шығарылымдар туралы хаттар алу үшін қажет."
+
+msgid "plugins.themes.vestnik.login.lead"
+msgstr "Есептік жазба журналдың барлық бес сериясына біреу. Мақалаларды кірмей-ақ оқуға және жүктеп алуға болады."
+
+msgid "plugins.themes.vestnik.account.backToLogin"
+msgstr "Кіруге оралу"
+
+msgid "plugins.themes.vestnik.account.mailTitle"
+msgstr "Хат келмеді ме?"
+
+msgid "plugins.themes.vestnik.account.mailSpam"
+msgstr "Бірнеше минут күтіп, «Спам» қалтасын тексеріңіз."
+
+msgid "plugins.themes.vestnik.account.mailAddress"
+msgstr "Тіркелген мекенжайды көрсетіңіз: хат тек соған жіберіледі."
+
+msgid "plugins.themes.vestnik.account.mailContact"
+msgstr "Көмектеспесе, <a href=\"{$contactUrl}\">редакцияға жазыңыз</a>."
+
+msgid "plugins.themes.vestnik.account.noAccount"
+msgstr "Тіркелгіңіз жоқ па?"
+
+msgid "plugins.themes.vestnik.account.showPassword"
+msgstr "Құпиясөзді көрсету"
+
+msgid "plugins.themes.vestnik.account.hidePassword"
+msgstr "Құпиясөзді жасыру"
+
+
+
+
+msgid "plugins.themes.vestnik.article.issueArticles"
+msgstr "Шығарылымның басқа мақалалары"
+
+msgid "plugins.themes.vestnik.article.issueContents"
+msgstr "Шығарылымның толық мазмұны"
+
+msgid "plugins.themes.vestnik.archive.issuesCount"
+msgstr "Шығарылымдар: {$number}"
+
+msgid "plugins.themes.vestnik.share"
+msgstr "Бөлісу"
+
+msgid "plugins.themes.vestnik.share.email"
+msgstr "Поштамен жіберу"
+
+msgid "plugins.themes.vestnik.share.copyLink"
+msgstr "Сілтемені көшіру"
+
+msgid "plugins.themes.vestnik.charts.views"
+msgstr "Мақалаларды айлар бойынша қарау"
+
+msgid "plugins.themes.vestnik.charts.submissions"
+msgstr "Айлар бойынша түскен қолжазбалар"
+
+msgid "plugins.themes.vestnik.charts.downloads"
+msgstr "Айлар бойынша жүктеулер"
+
+msgid "plugins.themes.vestnik.charts.languages"
+msgstr "Жарияланған мақалалардың тілдері"
+
+msgid "plugins.themes.vestnik.charts.table"
+msgstr "Кесте түрінде көрсету"
+
+msgid "plugins.themes.vestnik.charts.month"
+msgstr "Ай"
+
+msgid "plugins.themes.vestnik.article.language"
+msgstr "Мақала тілі"
+
+msgid "plugins.themes.vestnik.article.authorArticles"
+msgstr "Авторлардың ең көп оқылған мақалалары"
+
+msgid "plugins.themes.vestnik.archive.tabIssues"
+msgstr "Шығарылымдар"
+
+msgid "plugins.themes.vestnik.archive.tabArticles"
+msgstr "Мақалалар"
+
+msgid "plugins.themes.vestnik.archive.articlesEmpty"
+msgstr "Жарияланған мақалалар әлі жоқ."
+
+msgid "plugins.themes.vestnik.issnPortal"
+msgstr "ISSN тізіліміндегі жазба"
+
+
+msgid "plugins.themes.vestnik.site.facts.series"
+msgstr "Сериялар"
+
+msgid "plugins.themes.vestnik.site.facts.sections"
+msgstr "Бөлімдер"
+
+msgid "plugins.themes.vestnik.site.facts.articles"
+msgstr "Мақалалар"
+
+
+msgid "plugins.themes.vestnik.site.lastIssue"
+msgstr "Соңғы шығарылым"
+
+msgid "plugins.themes.vestnik.search.queryPlaceholder"
+msgstr "Атауы, авторы немесе кілт сөз"
+
+msgid "plugins.themes.vestnik.search.series"
+msgstr "Серия"
+
+msgid "plugins.themes.vestnik.search.author"
+msgstr "Автор"
+
+msgid "plugins.themes.vestnik.search.years"
+msgstr "Жарияланған жылы"
+
+msgid "plugins.themes.vestnik.search.yearFrom"
+msgstr "бастап"
+
+msgid "plugins.themes.vestnik.search.yearTo"
+msgstr "дейін"
+
+msgid "plugins.themes.vestnik.search.anyYear"
+msgstr "кез келген"
+
+msgid "plugins.themes.vestnik.search.cite"
+msgstr "Дәйексөз алу"
+
+msgid "plugins.themes.vestnik.search.sort"
+msgstr "Сұрыптау"
+
+msgid "plugins.themes.vestnik.search.sortRelevance"
+msgstr "сәйкестігі бойынша"
+
+msgid "plugins.themes.vestnik.search.sortNewest"
+msgstr "алдымен жаңалары"
+
+msgid "plugins.themes.vestnik.search.sortPopular"
+msgstr "ең көп оқылғандар"
+
+msgid "plugins.themes.vestnik.search.sortTitle"
+msgstr "атауы бойынша"
+
+msgid "plugins.themes.vestnik.search.pages"
+msgstr "б."
+
+msgid "plugins.themes.vestnik.journal.lead"
+msgstr "Сәрсен Аманжолов атындағы Шығыс Қазақстан университетінің рецензияланатын ашық қолжетімді журналы. Іргелі және қолданбалы зерттеулердің нәтижелерін қазақ, орыс және ағылшын тілдерінде жариялайды."
+
+msgid "plugins.themes.vestnik.journal.since"
+msgstr "1999 жылдан бері"
+
+msgid "plugins.themes.vestnik.journal.frequency"
+msgstr "Жылына 4 шығарылым"
+
+msgid "plugins.themes.vestnik.publish.title"
+msgstr "Қалай жариялауға болады"
+
+msgid "plugins.themes.vestnik.publish.deadline"
+msgstr "{$year} жылғы № {$number} шығарылымға мақалалар {$deadline} дейін қабылданады, шығарылым {$out} дейін шығады."
+
+msgid "plugins.themes.vestnik.publish.step1"
+msgstr "Дайындық"
+
+msgid "plugins.themes.vestnik.publish.step1.text"
+msgstr "Мақала журнал талаптарына сай, авторлар бестен аспайды"
+
+msgid "plugins.themes.vestnik.publish.step2"
+msgstr "Жіберу"
+
+msgid "plugins.themes.vestnik.publish.step2.text"
+msgstr "Порталдағы жеке кабинет арқылы"
+
+msgid "plugins.themes.vestnik.publish.step3"
+msgstr "Тексеру"
+
+msgid "plugins.themes.vestnik.publish.step3.text"
+msgstr "Түпнұсқалығы кемінде 70%, екі тәуелсіз рецензия, түзету - 5 жұмыс күні ішінде"
+
+msgid "plugins.themes.vestnik.publish.step4"
+msgstr "Жариялау"
+
+msgid "plugins.themes.vestnik.publish.step4.text"
+msgstr "Жақын шығарылымда, DOI-мен және ашық қолжетімділікте"
+
+msgid "plugins.themes.vestnik.passport.group.edition"
+msgstr "Басылым"
+
+msgid "plugins.themes.vestnik.passport.group.review"
+msgstr "Рецензиялау және жариялау"
+
+msgid "plugins.themes.vestnik.passport.group.access"
+msgstr "Қолжетімділік және идентификаторлар"
+
+msgid "plugins.themes.vestnik.passport.schedule"
+msgstr "Шығарылымдар"
+
+msgid "plugins.themes.vestnik.passport.schedule.row"
+msgstr "№ {$number} - {$out} дейін, мақалалар {$deadline} дейін қабылданады"
+
+msgid "plugins.themes.vestnik.passport.history"
+msgstr "Тарихы"
+
+msgid "plugins.themes.vestnik.passport.history.value"
+msgstr "1999 жылдан бері шыққан «Региональный вестник Востока» журналынан қайта құрылған; 2015 жылдан бері тұрақты шығады"
+
+msgid "plugins.themes.vestnik.passport.territory"
+msgstr "Таралу аумағы"
+
+msgid "plugins.themes.vestnik.passport.territory.value"
+msgstr "Қазақстан Республикасы және шет елдер"
+
+msgid "plugins.themes.vestnik.passport.metadata"
+msgstr "Ашық метадеректер"
+
+msgid "plugins.themes.vestnik.numbers.submitted"
+msgstr "Қолжазбалар"
+
+msgid "plugins.themes.vestnik.numbers.accepted"
+msgstr "Қабылданды"
+
+msgid "plugins.themes.vestnik.numbers.daysToDecision"
+msgstr "Шешімге дейінгі күн"
+
+msgid "plugins.themes.vestnik.numbers.daysToPublication"
+msgstr "Жарияланымға дейінгі күн"
+
+msgid "plugins.themes.vestnik.charts.year"
+msgstr "Жыл"
+
+msgid "plugins.themes.vestnik.charts.review"
+msgstr "Қолжазбаларды қарау нәтижелері"
+
+msgid "plugins.themes.vestnik.review.accepted"
+msgstr "Қабылданды"
+
+msgid "plugins.themes.vestnik.review.declined"
+msgstr "Қабылданбады"
+
+msgid "plugins.themes.vestnik.review.inWork"
+msgstr "Қаралуда"
+
+msgid "plugins.themes.vestnik.contacts.map"
+msgstr "Картадан ашу"
+
+msgid "plugins.themes.vestnik.tile.volume"
+msgstr "{$volume} том"
+
+msgid "plugins.themes.vestnik.tile.articles"
+msgstr "Мақала: {$number}"
+
+msgid "plugins.themes.vestnik.tile.pdf"
+msgstr "Шығарылым PDF"
+
+msgid "plugins.themes.vestnik.recentIssues.firstOpen"
+msgstr "Серияның алғашқы шығарылымы дайындалуда. Мақалалар {$deadline} дейін қабылданады."
+
+msgid "plugins.themes.vestnik.issue.articles"
+msgstr "Мақала"
+
+msgid "plugins.themes.vestnik.issue.prev"
+msgstr "Алдыңғы шығарылым"
+
+msgid "plugins.themes.vestnik.issue.next"
+msgstr "Келесі шығарылым"
+
+msgid "plugins.themes.vestnik.issue.neighbours"
+msgstr "Көрші шығарылымдар"
+
+msgid "plugins.themes.vestnik.pdf.openHere"
+msgstr "Осы жерде ашу"
+
+msgid "plugins.themes.vestnik.about.howToSubmit"
+msgstr "Мақаланы қалай жіберу керек"
+
+
+
+msgid "plugins.themes.vestnik.passport.founder"
+msgstr "Құрылтайшы және баспагер"
+
+msgid "plugins.themes.vestnik.passport.print"
+msgstr "Баспа нұсқасы"
+
+msgid "plugins.themes.vestnik.passport.print.value"
+msgstr "«Берел» баспасы, Өскемен"
+
+msgid "plugins.themes.vestnik.passport.perAuthor"
+msgstr "Бір автордың мақалалары"
+
+msgid "plugins.themes.vestnik.passport.perAuthor.value"
+msgstr "Бір шығарылымда біреуден артық емес, қосалқы авторлықты қоса алғанда; қатарынан екі нөмірде емес"
+
+msgid "plugins.themes.vestnik.passport.coauthors"
+msgstr "Қосалқы авторлар"
+
+msgid "plugins.themes.vestnik.passport.coauthors.value"
+msgstr "Бестен артық емес"
+
+msgid "plugins.themes.vestnik.about.links"
+msgstr "Саясаттар мен ережелер"
+
+msgid "plugins.themes.vestnik.about.links.mastheadNote"
+msgstr "Серия редакциясының құрамы"
+
+msgid "plugins.themes.vestnik.about.links.editorialPolicy"
+msgstr "Редакциялық саясат"
+
+msgid "plugins.themes.vestnik.about.links.editorialPolicyNote"
+msgstr "Қолжазбаның жіберілгеннен шешімге дейінгі жолы"
+
+msgid "plugins.themes.vestnik.about.links.peerReview"
+msgstr "Мақалаларды рецензиялау тәртібі"
+
+msgid "plugins.themes.vestnik.about.links.peerReviewNote"
+msgstr "Қос жасырын рецензиялау, кезеңдері мен мерзімдері"
+
+msgid "plugins.themes.vestnik.about.links.ethics"
+msgstr "Публикациялық этика"
+
+msgid "plugins.themes.vestnik.about.links.ethicsNote"
+msgstr "COPE қағидаттары бойынша авторлардың, рецензенттердің және редакцияның міндеттері"
+
+
+
+msgid "plugins.themes.vestnik.about.links.openAccess"
+msgstr "Ашық қолжетімділік"
+
+msgid "plugins.themes.vestnik.about.links.openAccessNote"
+msgstr "Мақалалар мен мұрағат тегін және тіркелусіз"
+
+msgid "plugins.themes.vestnik.about.links.guidelines"
+msgstr "Авторларға арналған ережелер"
+
+msgid "plugins.themes.vestnik.about.links.guidelinesNote"
+msgstr "Қолжазба мен ресімдеуге қойылатын талаптар"
+
+msgid "plugins.themes.vestnik.passport.allDetails"
+msgstr "Барлық шығу деректері"
+
+msgid "plugins.themes.vestnik.imprint.group.title"
+msgstr "Атауы"
+
+msgid "plugins.themes.vestnik.imprint.name.kk"
+msgstr "Қазақ тілінде"
+
+msgid "plugins.themes.vestnik.imprint.name.ru"
+msgstr "Орыс тілінде"
+
+msgid "plugins.themes.vestnik.imprint.name.en"
+msgstr "Ағылшын тілінде"
+
+msgid "plugins.themes.vestnik.imprint.place"
+msgstr "Шығарылатын жері"
+
+msgid "plugins.themes.vestnik.imprint.place.value"
+msgstr "Өскемен, Қазақстан"
+
+msgid "plugins.themes.vestnik.imprint.group.schedule"
+msgstr "Шығуы"
+
+msgid "plugins.themes.vestnik.imprint.group.ids"
+msgstr "Сәйкестендіргіштер"
+
+msgid "plugins.themes.vestnik.imprint.group.addresses"
+msgstr "Мекенжайлар"
+
+msgid "plugins.themes.vestnik.imprint.contact"
+msgstr "Редакциямен байланыс"
+
+msgid "plugins.themes.vestnik.imprint.contact.value"
+msgstr "Байланыс беті"
+
+msgid "plugins.themes.vestnik.oa.lead"
+msgstr "{$name} - ашық қолжетімді журнал. Барлық мақалалар мен шығарылымдар жарияланғаннан кейін бірден сайтта тегін және тіркелусіз қолжетімді."
+
+msgid "plugins.themes.vestnik.oa.group.readers"
+msgstr "Оқырмандарға"
+
+msgid "plugins.themes.vestnik.oa.access.value"
+msgstr "Тегін, жазылымсыз және тіркелусіз"
+
+msgid "plugins.themes.vestnik.oa.use"
+msgstr "Не істеуге болады"
+
+msgid "plugins.themes.vestnik.oa.use.value"
+msgstr "Оқу, жүктеп алу, басып шығару және мақала бетіне сілтеме арқылы тарату"
+
+msgid "plugins.themes.vestnik.oa.formats"
+msgstr "Пішімдері"
+
+msgid "plugins.themes.vestnik.oa.formats.value"
+msgstr "Мақала беті, мақаланың PDF файлы және бүкіл шығарылымның PDF файлы"
+
+msgid "plugins.themes.vestnik.oa.archive"
+msgstr "Мұрағат"
+
+msgid "plugins.themes.vestnik.oa.archive.value"
+msgstr "Серияның барлық шығарылымдары"
+
+msgid "plugins.themes.vestnik.oa.group.authors"
+msgstr "Авторларға"
+
+msgid "plugins.themes.vestnik.oa.when"
+msgstr "Мақала қашан ашылады"
+
+msgid "plugins.themes.vestnik.oa.when.value"
+msgstr "Шығарылым жарияланғаннан кейін бірден"
+
+msgid "plugins.themes.vestnik.oa.doi.value"
+msgstr "Әр мақалаға беріледі, префиксі {$prefix}: дәйексөзге арналған тұрақты сілтеме"
+
+msgid "plugins.themes.vestnik.oa.group.metadata"
+msgstr "Ашық метадеректер"
+
+msgid "plugins.themes.vestnik.oa.search"
+msgstr "Іздеу жүйелері"
+
+msgid "plugins.themes.vestnik.oa.oai.value"
+msgstr "Журнал метадеректерін жинау"
+
+msgid "plugins.themes.vestnik.oa.feeds"
+msgstr "Жаңа мақалалар таспалары"
+
+msgid "plugins.themes.vestnik.privacy.group.collected"
+msgstr "Қандай деректер"
+
+msgid "plugins.themes.vestnik.privacy.registration"
+msgstr "Тіркелу кезінде"
+
+msgid "plugins.themes.vestnik.privacy.registration.value"
+msgstr "Аты, тегі, ұйым, қала, ғылыми дәреже, ел, e-mail, пайдаланушы аты және құпиясөз"
+
+msgid "plugins.themes.vestnik.privacy.submission"
+msgstr "Мақала жіберу кезінде"
+
+msgid "plugins.themes.vestnik.privacy.submission.value"
+msgstr "Авторлар мен қосалқы авторлар туралы мәліметтер: аттары, ұйымдары, e-mail, ORCID (көрсетілсе)"
+
+msgid "plugins.themes.vestnik.privacy.reviewers"
+msgstr "Рецензенттерден"
+
+msgid "plugins.themes.vestnik.privacy.reviewers.value"
+msgstr "Рецензенттік қызығушылықтар, егер рецензиялауға сұраныс алуға келіссеңіз"
+
+msgid "plugins.themes.vestnik.privacy.group.access"
+msgstr "Деректерді кім көреді"
+
+msgid "plugins.themes.vestnik.privacy.editors"
+msgstr "Редакция"
+
+msgid "plugins.themes.vestnik.privacy.editors.value"
+msgstr "Қолжазба және оның қатысушылары туралы барлық мәліметтер"
+
+msgid "plugins.themes.vestnik.privacy.reviewersSee"
+msgstr "Рецензенттер"
+
+msgid "plugins.themes.vestnik.privacy.reviewersSee.value"
+msgstr "Авторлардың аттарынсыз қолжазба: рецензиялау қос жасырын"
+
+msgid "plugins.themes.vestnik.privacy.readers"
+msgstr "Оқырмандар"
+
+msgid "plugins.themes.vestnik.privacy.readers.value"
+msgstr "Жарияланғаннан кейін - авторлардың аттары, ұйымдары және ORCID; e-mail мекенжайлары сайтта көрсетілмейді"
+
+msgid "plugins.themes.vestnik.privacy.services"
+msgstr "Сыртқы қызметтер"
+
+msgid "plugins.themes.vestnik.privacy.services.crossref"
+msgstr "Crossref DOI тіркеу үшін жарияланған мақала авторлары туралы мәліметтерді алады."
+
+msgid "plugins.themes.vestnik.privacy.services.metadata"
+msgstr "Жарияланған мақалалардың метадеректері Google Scholar үшін және OAI-PMH бойынша ашық."
+
+msgid "plugins.themes.vestnik.privacy.group.site"
+msgstr "Сайт"
+
+msgid "plugins.themes.vestnik.privacy.cookies"
+msgstr "Cookie"
+
+msgid "plugins.themes.vestnik.privacy.cookies.value"
+msgstr "Тек екеуі: кіру сеансы (7 күн) және таңдалған тіл"
+
+msgid "plugins.themes.vestnik.privacy.thirdParty"
+msgstr "Үшінші тарап қызметтері"
+
+msgid "plugins.themes.vestnik.privacy.thirdParty.value"
+msgstr "Сайт сыртқы есептегіштерді, жарнаманы, қаріптер мен скрипттерді қоспайды"
+
+msgid "plugins.themes.vestnik.privacy.stats"
+msgstr "Статистика"
+
+msgid "plugins.themes.vestnik.privacy.stats.value"
+msgstr "Мақалаларды қарау және жүктеп алу журнал серверінде есептеледі"
+
+msgid "plugins.themes.vestnik.privacy.password"
+msgstr "Құпиясөз"
+
+msgid "plugins.themes.vestnik.privacy.password.value"
+msgstr "Шифрланған түрде сақталады, редакция оны көрмейді"
+
+msgid "plugins.themes.vestnik.privacy.group.yours"
+msgstr "Сіздің деректеріңіз"
+
+msgid "plugins.themes.vestnik.privacy.edit"
+msgstr "Өзгерту"
+
+msgid "plugins.themes.vestnik.privacy.edit.value"
+msgstr "Кіргеннен кейін профильде"
+
+msgid "plugins.themes.vestnik.privacy.mailing"
+msgstr "Хабарландырулар"
+
+msgid "plugins.themes.vestnik.privacy.mailing.value"
+msgstr "Жаңа жарияланымдар туралы - тек сіздің келісіміңізбен; профильде өшіріледі"
+
+msgid "plugins.themes.vestnik.privacy.questions"
+msgstr "Деректер туралы сұрақтар"
+
+msgid "plugins.themes.vestnik.privacy.questions.value"
+msgstr "Журнал редакциясы арқылы"
+
+msgid "plugins.themes.vestnik.privacy.related"
+msgstr "Бөлімнің басқа беттері"
+
+msgid "plugins.themes.vestnik.privacy.related.details"
+msgstr "Шығу деректері"
+
+msgid "plugins.themes.vestnik.contact.lead"
+msgstr "Қолжазба жіберу, рецензиялау және сериядағы жарияланым туралы сұрақтарды журнал редакциясына жолдаңыз."
+
+msgid "plugins.themes.vestnik.contact.person"
+msgstr "Байланыс тұлғасы"
+
+msgid "plugins.themes.vestnik.contact.hours"
+msgstr "Жұмыс уақыты"
+
+msgid "plugins.themes.vestnik.contact.hours.value"
+msgstr "Дүйсенбі - жұма, 9:00-18:00; сенбі мен жексенбі - демалыс"
+
+msgid "plugins.themes.vestnik.contact.portal"
+msgstr "Портал жұмысы"
+
+msgid "plugins.themes.vestnik.contact.portal.same"
+msgstr "Сайт жұмысы туралы сұрақтар - осы мекенжайға"
+
+msgid "plugins.themes.vestnik.masthead.empty"
+msgstr "{$name}: редакциялық алқаның құрамы бекітілуде. Мұнда бас редактор, оның орынбасары, жауапты редактор және редакциялық алқа мүшелері жұмыс орны, ғылыми дәрежесі және ORCID көрсетіліп шығады."
+
+msgid "plugins.themes.vestnik.ep.lead"
+msgstr "{$name} серия тақырыбы бойынша рецензияланған түпнұсқа зерттеулер мен шолуларды жариялайды. Төменде - қолжазбаға қойылатын талаптар, оның жіберілгеннен шешімге дейінгі жолы және жариялау шарттары."
+
+msgid "plugins.themes.vestnik.ep.group.manuscripts"
+msgstr "Қолжазбалар"
+
+msgid "plugins.themes.vestnik.ep.length"
+msgstr "Көлемі"
+
+msgid "plugins.themes.vestnik.ep.length.value"
+msgstr "Суреттер мен әдебиеттер тізімін қоса алғанда 10-15 бет"
+
+msgid "plugins.themes.vestnik.ep.structure"
+msgstr "Құрылымы"
+
+msgid "plugins.themes.vestnik.ep.structure.value"
+msgstr "IMRAD: кіріспе, материалдар мен әдістер, нәтижелер мен талқылау, қорытынды"
+
+msgid "plugins.themes.vestnik.ep.submission"
+msgstr "Жіберу"
+
+msgid "plugins.themes.vestnik.ep.submission.value"
+msgstr "Журналдың электрондық жүйесі арқылы; авторлармен хат алмасу да сонда"
+
+msgid "plugins.themes.vestnik.ep.group.path"
+msgstr "Қолжазбаның жолы"
+
+msgid "plugins.themes.vestnik.ep.screening"
+msgstr "Бастапқы тексеру"
+
+msgid "plugins.themes.vestnik.ep.screening.value"
+msgstr "Журнал бейініне, құрылым мен рәсімдеу талаптарына сәйкестігі"
+
+msgid "plugins.themes.vestnik.ep.originality"
+msgstr "Түпнұсқалылық"
+
+msgid "plugins.themes.vestnik.ep.originality.value"
+msgstr "Кемінде 70%. Мәтін рецензиялауға дейін кірме мәтінді анықтау жүйесімен тексеріледі; одан төмен болса - пысықтауға 5 жұмыс күні, әйтпесе қолжазба қабылданбайды"
+
+msgid "plugins.themes.vestnik.ep.review.value"
+msgstr "Қос жасырын, екі сарапшы, 30 күнге дейін"
+
+msgid "plugins.themes.vestnik.ep.revisions"
+msgstr "Түзетулер"
+
+msgid "plugins.themes.vestnik.ep.revisions.value"
+msgstr "Әр кезеңде 5 жұмыс күні; мерзім өтіп кетсе, қолжазба қабылданбайды"
+
+msgid "plugins.themes.vestnik.ep.decision"
+msgstr "Шешім"
+
+msgid "plugins.themes.vestnik.ep.decision.value"
+msgstr "Рецензенттер мен редакциялық алқаның оң қорытындысын алған мақалалар жарияланады"
+
+msgid "plugins.themes.vestnik.ep.term"
+msgstr "Жалпы мерзім"
+
+msgid "plugins.themes.vestnik.ep.term.value"
+msgstr "2-4 ай"
+
+msgid "plugins.themes.vestnik.ep.group.limits"
+msgstr "Шектеулер"
+
+msgid "plugins.themes.vestnik.ep.rejected"
+msgstr "Қабылданбайды"
+
+msgid "plugins.themes.vestnik.ep.rejected.scope"
+msgstr "Журнал бейініне сәйкес келмейтін"
+
+msgid "plugins.themes.vestnik.ep.rejected.published"
+msgstr "Бұрын жарияланған"
+
+msgid "plugins.themes.vestnik.ep.rejected.errors"
+msgstr "Елеулі тілдік немесе деректік қателері бар"
+
+msgid "plugins.themes.vestnik.ep.rejected.machine"
+msgstr "Редакциялық өңдеусіз автоматты түрде аударылған"
+
+msgid "plugins.themes.vestnik.ep.rejected.facts"
+msgstr "Ғылыми тұрғыдан дәлелденген деректерге қайшы келетін"
+
+msgid "plugins.themes.vestnik.ep.group.after"
+msgstr "Жарияланғаннан кейін"
+
+msgid "plugins.themes.vestnik.ep.access.value"
+msgstr "Ашық, шығарылым шыққаннан кейін бірден"
+
+msgid "plugins.themes.vestnik.ep.errors"
+msgstr "Қателер"
+
+msgid "plugins.themes.vestnik.ep.errors.value"
+msgstr "Жарияланған мақаладағы елеулі қателер туралы редакцияға хабарлаңыз"
+
+msgid "plugins.themes.vestnik.authors.page"
+msgstr "Авторларға"
+
+msgid "plugins.themes.vestnik.authors.seeAlso"
+msgstr "Сондай-ақ қараңыз"
+
+msgid "plugins.themes.vestnik.announcements.lead"
+msgstr "Мұнда редакция жаңа шығарылымдарға мақала қабылдау, мерзімдер және ережелердегі өзгерістер туралы хабарлайды."
+
+msgid "plugins.themes.vestnik.announcements.readMore"
+msgstr "Толық оқу"
+
+msgid "plugins.themes.vestnik.announcements.others"
+msgstr "Басқа хабарландырулар"
+
+msgid "plugins.themes.vestnik.search.nothingFor"
+msgstr "«{$query}» сұрауы бойынша ештеңе табылмады."
+
+msgid "plugins.themes.vestnik.search.tip"
+msgstr "Жазылуын тексеріңіз немесе басқа тілде іздеп көріңіз: мақалалардың атауы, аңдатпасы және түйінді сөздері қазақ, орыс және ағылшын тілдерінде бар."
+
+msgid "plugins.themes.vestnik.info.readers.title"
+msgstr "Оқырмандарға"
+
+msgid "plugins.themes.vestnik.info.librarians.title"
+msgstr "Кітапханашыларға"
+
+msgid "plugins.themes.vestnik.info.readers.lead"
+msgstr "{$name} - ашық қолжетімді журнал: мақалаларды жарияланғаннан кейін бірден тегін және тіркелусіз оқуға және жүктеп алуға болады."
+
+msgid "plugins.themes.vestnik.info.librarians.lead"
+msgstr "Кітапхана каталогына және метадеректерді жинауға арналған мәліметтер. Журналдың барлық шығарылымдары ашық қолжетімді."
+
+msgid "plugins.themes.vestnik.aboutOJSSite"
+msgstr "Бұл сайтта ашық журналдарды басқару мен жариялауға арналған Open Journal Systems {$ojsVersion} бағдарламалық жасақтамасы қолданылады. Бұл бағдарлама GNU General Public License лицензиясы бойынша Public Knowledge Project көмегімен таратылады. Бұл бағдарлама туралы <a href=\"https://pkp.sfu.ca/\">қосымша ақпарат алу үшін</a> PKP веб-сайтына кіріңіз. Сайттағы журналдар мен оларға материал жіберу туралы сұрақтар бойынша сайтқа тікелей хабарласыңыз."
+
+msgid "plugins.themes.vestnik.account.activateTitle"
+msgstr "Поштаны растау"
+
+msgid "plugins.themes.vestnik.account.activatedTitle"
+msgstr "Пошта расталды"
+
+msgid "plugins.themes.vestnik.register.haveAccount"
+msgstr "Есептік жазбаңыз бар ма?"
+
+
+
+
+
+
+
+msgid "plugins.themes.vestnik.register.loginData"
+msgstr "Кіру деректері"
+
+msgid "plugins.themes.vestnik.register.lead"
+msgstr "Есептік жазба журналдың барлық бес сериясына біреу: онымен мақала жібереді, рецензиялайды (өтінім бойынша немесе редакцияның шақыруымен) және жаңа шығарылымдар туралы хаттар алады."
+
+msgid "plugins.themes.vestnik.register.signIn"
+msgstr "Кіріңіз"
+
+msgid "plugins.themes.vestnik.register.required"
+msgstr "Жұлдызшасы бар өрістер міндетті."
+
+msgid "plugins.themes.vestnik.register.consents"
+msgstr "Келісімдер"
+
+msgid "plugins.themes.vestnik.register.submit"
+msgstr "Тіркелу"
+
+msgid "plugins.themes.vestnik.register.after"
+msgstr "Көрсетілген поштаға сілтемесі бар хат келеді. Поштаны растау үшін оны ашыңыз, содан кейін кіруге болады."
+
+msgid "plugins.themes.vestnik.register.orcidHint"
+msgstr "Аты ORCID-тен алынады, расталған ORCID мақалаларыңызда көрсетіледі және ол арқылы кіруге болады."
+
+msgid "plugins.themes.vestnik.register.affiliationHint"
+msgstr "Сіз жұмыс істейтін немесе оқитын университет не ұйым."
+
+msgid "plugins.themes.vestnik.register.emailHint"
+msgstr "Осы мекенжайға растау хаты келеді. Сайтта ол көрсетілмейді."
+
+msgid "plugins.themes.vestnik.register.usernameHint"
+msgstr "Латынның кіші әріптері мен сандары, олардың арасында «-» немесе «_» болуы мүмкін. Мысалы: ivanov_a."
+
+# Настройки родительской темы OJS (Сайт > Тема): у неё нет казахского
+# перевода, а её параметры собираются раньше переопределений модуля
+# vestnikRules - поэтому здесь, в языке темы.
+
+msgid "plugins.themes.default.option.displayStats.bar"
+msgstr "Пайдалану статистикасын бағаналы диаграммамен көрсету."
+
+msgid "plugins.themes.default.option.displayStats.label"
+msgstr "Пайдалану статистикасын көрсету"
+
+msgid "plugins.themes.default.option.displayStats.line"
+msgstr "Пайдалану статистикасын сызықтық диаграммамен көрсету."
+
+msgid "plugins.themes.default.option.displayStats.none"
+msgstr "Оқырманға материалды пайдалану статистикасының диаграммасын көрсетпеу."

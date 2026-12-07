@@ -1,0 +1,601 @@
+{
+  "_comment": "Демонстрационные данные: выпуски, статьи, объявления и учётные записи для проверки портала. Удаляются скриптом cleanup-test-data.php.",
+  "journalPath": "tfm",
+  "users": [
+    {
+      "username": "demo_secretary",
+      "given": "Асель",
+      "family": "Демо-Секретарь",
+      "email": "demo.secretary@example.org",
+      "group": "Section editor",
+      "role": "технический секретарь серии TFM (редактор раздела)",
+      "sections": [
+        "TFM1",
+        "TFM2",
+        "TFM3",
+        "TFM4",
+        "TFM5",
+        "TFM6"
+      ]
+    },
+    {
+      "username": "demo_specialist",
+      "given": "Ирина",
+      "family": "Демо-Специалист",
+      "email": "demo.specialist@example.org",
+      "group": "Journal editor",
+      "role": "специалист серии TFM (редактор журнала)",
+      "sections": []
+    },
+    {
+      "username": "demo_reviewer",
+      "given": "Канат",
+      "family": "Демо-Рецензент",
+      "email": "demo.reviewer@example.org",
+      "group": "Reviewer",
+      "role": "рецензент",
+      "sections": []
+    },
+    {
+      "username": "demo_author",
+      "given": "Сергей",
+      "family": "Демо-Автор",
+      "email": "demo.author@example.org",
+      "group": "Author",
+      "role": "автор",
+      "sections": []
+    }
+  ],
+  "announcements": [
+    {
+      "title": {
+        "ru": "Открыт приём статей",
+        "kk": "Мақалалар қабылдау басталды",
+        "en": "Call for papers is open"
+      },
+      "descriptionShort": {
+        "ru": "Редакция принимает статьи по тематике серии через портал.",
+        "kk": "Редакция сериялар тақырыбы бойынша мақалаларды портал арқылы қабылдайды.",
+        "en": "The editorial office accepts articles within the scope of the series through the portal."
+      },
+      "description": {
+        "ru": "<p>Статьи принимаются через портал: зарегистрируйтесь и отправьте материал в подходящий раздел. Требования к оформлению приведены в правилах для авторов.</p><p><em>Демонстрационное объявление, создано для проверки работы портала.</em></p>",
+        "kk": "<p>Мақалалар портал арқылы қабылданады: тіркеліп, материалды тиісті бөлімге жіберіңіз. Рәсімдеу талаптары авторларға арналған ережелерде келтірілген.</p><p><em>Демонстрациялық хабарландыру, порталдың жұмысын тексеру үшін жасалған.</em></p>",
+        "en": "<p>Articles are accepted through the portal: register and submit your manuscript to the appropriate section. Formatting requirements are given in the author guidelines.</p><p><em>Demonstration announcement created to test the portal.</em></p>"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "volume": 1,
+      "number": "1",
+      "year": 2025,
+      "datePublished": "2025-06-30 12:00:00",
+      "current": false,
+      "title": {
+        "ru": "Демонстрационный выпуск",
+        "kk": "Демонстрациялық шығарылым",
+        "en": "Demonstration issue"
+      },
+      "description": {
+        "ru": "<p>Демонстрационный выпуск. Материалы созданы для проверки работы портала и не являются научными публикациями.</p>",
+        "kk": "<p>Демонстрациялық шығарылым. Материалдар порталдың жұмысын тексеру үшін жасалған, ғылыми жарияланым болып табылмайды.</p>",
+        "en": "<p>Demonstration issue. The materials were created to test the portal and are not scholarly publications.</p>"
+      },
+      "articles": [
+        {
+          "section": "TFM2",
+          "locale": "ru",
+          "pages": "5-16",
+          "publish": true,
+          "title": {
+            "ru": "Спектральные характеристики плазменного разряда в аргоне при низком давлении",
+            "kk": "Төмен қысымдағы аргондағы плазмалық разрядтың спектрлік сипаттамалары",
+            "en": "Spectral characteristics of an argon plasma discharge at low pressure"
+          },
+          "abstract": {
+            "ru": "<p>Измерены спектры излучения тлеющего разряда в аргоне в диапазоне давлений от 10 до 120 Па. Показано смещение интенсивности линий при росте тока разряда и предложена оценка электронной температуры по отношению интенсивностей.</p>",
+            "kk": "<p>Аргондағы солғын разрядтың сәуле шығару спектрлері 10-120 Па қысым аралығында өлшенді. Разряд тогы артқан кезде сызықтар қарқындылығының ығысуы көрсетілді.</p>",
+            "en": "<p>Emission spectra of a glow discharge in argon were measured in the pressure range from 10 to 120 Pa. A shift in line intensity with increasing discharge current is shown and an estimate of the electron temperature is proposed.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "плазменный разряд",
+              "аргон",
+              "спектроскопия",
+              "электронная температура"
+            ],
+            "kk": [
+              "плазмалық разряд",
+              "аргон",
+              "спектроскопия",
+              "электрондық температура"
+            ],
+            "en": [
+              "plasma discharge",
+              "argon",
+              "spectroscopy",
+              "electron temperature"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Канат",
+                "kk": "Қанат",
+                "en": "Kanat"
+              },
+              "family": {
+                "ru": "Демо-Исследователь",
+                "kk": "Демо-Зерттеуші",
+                "en": "Demo-Researcher"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.researcher@example.org",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "section": "TFM4",
+          "locale": "kk",
+          "pages": "17-28",
+          "publish": true,
+          "title": {
+            "ru": "Адаптивное управление приводом конвейера при переменной нагрузке",
+            "kk": "Айнымалы жүктеме кезіндегі конвейер жетегін бейімдеп басқару",
+            "en": "Adaptive control of a conveyor drive under variable load"
+          },
+          "abstract": {
+            "ru": "<p>Предложен закон управления приводом ленточного конвейера, учитывающий изменение массы материала на ленте. На модели показано снижение пиковых токов двигателя при пусках под нагрузкой.</p>",
+            "kk": "<p>Таспадағы материал массасының өзгеруін ескеретін таспалы конвейер жетегін басқару заңы ұсынылды. Модельде жүктемемен іске қосу кезінде қозғалтқыштың шыңдық токтарының азайғаны көрсетілді.</p>",
+            "en": "<p>A control law for a belt conveyor drive that accounts for the changing mass of material on the belt is proposed. Simulation shows a reduction of peak motor currents during loaded starts.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "конвейер",
+              "адаптивное управление",
+              "электропривод",
+              "моделирование"
+            ],
+            "kk": [
+              "конвейер",
+              "бейімді басқару",
+              "электржетек",
+              "модельдеу"
+            ],
+            "en": [
+              "conveyor",
+              "adaptive control",
+              "electric drive",
+              "simulation"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Ирина",
+                "kk": "Ирина",
+                "en": "Irina"
+              },
+              "family": {
+                "ru": "Демо-Энергетик",
+                "kk": "Демо-Энергетик",
+                "en": "Demo-Engineer"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.engineer@example.org",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 1,
+      "number": "2",
+      "year": 2025,
+      "datePublished": "2025-12-25 12:00:00",
+      "current": false,
+      "title": {
+        "ru": "Демонстрационный выпуск",
+        "kk": "Демонстрациялық шығарылым",
+        "en": "Demonstration issue"
+      },
+      "description": {
+        "ru": "<p>Демонстрационный выпуск. Материалы созданы для проверки работы портала и не являются научными публикациями.</p>",
+        "kk": "<p>Демонстрациялық шығарылым. Материалдар порталдың жұмысын тексеру үшін жасалған, ғылыми жарияланым болып табылмайды.</p>",
+        "en": "<p>Demonstration issue. The materials were created to test the portal and are not scholarly publications.</p>"
+      },
+      "articles": [
+        {
+          "section": "TFM6",
+          "locale": "ru",
+          "pages": "5-15",
+          "publish": true,
+          "title": {
+            "ru": "Структура и твёрдость покрытий, нанесённых электродуговой наплавкой",
+            "kk": "Электр доғалық балқыту арқылы жағылған жабындардың құрылымы мен қаттылығы",
+            "en": "Structure and hardness of coatings applied by arc surfacing"
+          },
+          "abstract": {
+            "ru": "<p>Исследованы покрытия, полученные электродуговой наплавкой порошковой проволокой. Показана связь скорости охлаждения с размером карбидной фазы и твёрдостью наплавленного слоя.</p>",
+            "kk": "<p>Ұнтақты сыммен электр доғалық балқыту арқылы алынған жабындар зерттелді. Салқындау жылдамдығының карбидті фаза өлшемімен және қаттылықпен байланысы көрсетілді.</p>",
+            "en": "<p>Coatings produced by arc surfacing with flux-cored wire were studied. A relationship between cooling rate, carbide phase size and the hardness of the deposited layer is shown.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "наплавка",
+              "покрытия",
+              "твёрдость",
+              "карбидная фаза"
+            ],
+            "kk": [
+              "балқыту",
+              "жабындар",
+              "қаттылық",
+              "карбидті фаза"
+            ],
+            "en": [
+              "surfacing",
+              "coatings",
+              "hardness",
+              "carbide phase"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Сергей",
+                "kk": "Сергей",
+                "en": "Sergey"
+              },
+              "family": {
+                "ru": "Демо-Автор",
+                "kk": "Демо-Автор",
+                "en": "Demo-Author"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.author@example.org",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "section": "TFM1",
+          "locale": "en",
+          "pages": "16-27",
+          "publish": true,
+          "title": {
+            "ru": "Оценка погрешности разностной схемы для уравнения переноса",
+            "kk": "Тасымал теңдеуіне арналған айырымдық сұлбаның қателігін бағалау",
+            "en": "Error estimation for a difference scheme of the transport equation"
+          },
+          "abstract": {
+            "ru": "<p>Для явной разностной схемы уравнения переноса получена оценка погрешности на последовательности сгущающихся сеток. Результаты сопоставлены с аналитическим решением модельной задачи.</p>",
+            "kk": "<p>Тасымал теңдеуінің айқын айырымдық сұлбасы үшін қателік бағасы алынды. Нәтижелер модельдік есептің аналитикалық шешімімен салыстырылды.</p>",
+            "en": "<p>An error estimate for an explicit difference scheme of the transport equation is obtained on a sequence of refined grids. The results are compared with the analytical solution of a model problem.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "разностная схема",
+              "уравнение переноса",
+              "погрешность",
+              "сходимость"
+            ],
+            "kk": [
+              "айырымдық сұлба",
+              "тасымал теңдеуі",
+              "қателік",
+              "жинақтылық"
+            ],
+            "en": [
+              "difference scheme",
+              "transport equation",
+              "error",
+              "convergence"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Асель",
+                "kk": "Әсел",
+                "en": "Assel"
+              },
+              "family": {
+                "ru": "Демо-Соавтор",
+                "kk": "Демо-Соавтор",
+                "en": "Demo-Coauthor"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.coauthor@example.org",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 2,
+      "number": "1",
+      "year": 2026,
+      "datePublished": "2026-11-11 12:00:00",
+      "current": true,
+      "title": {
+        "ru": "Демонстрационный выпуск",
+        "kk": "Демонстрациялық шығарылым",
+        "en": "Demonstration issue"
+      },
+      "description": {
+        "ru": "<p>Демонстрационный выпуск. Материалы созданы для проверки работы портала и не являются научными публикациями.</p>",
+        "kk": "<p>Демонстрациялық шығарылым. Материалдар порталдың жұмысын тексеру үшін жасалған, ғылыми жарияланым болып табылмайды.</p>",
+        "en": "<p>Demonstration issue. The materials were created to test the portal and are not scholarly publications.</p>"
+      },
+      "articles": [
+        {
+          "section": "TFM1",
+          "locale": "ru",
+          "pages": "7-19",
+          "publish": true,
+          "title": {
+            "ru": "Численное моделирование теплопереноса в многослойных ограждающих конструкциях",
+            "kk": "Көп қабатты қоршау конструкцияларындағы жылу алмасуды сандық модельдеу",
+            "en": "Numerical modelling of heat transfer in multilayer building envelopes"
+          },
+          "abstract": {
+            "ru": "<p>Рассматривается конечно-разностная модель нестационарного теплопереноса в многослойной стене. Приведено сравнение расчётных и измеренных температурных профилей для трёх вариантов утепления. Показано, что расхождение не превышает 4 процентов в диапазоне наружных температур от минус 30 до плюс 25 градусов.</p>",
+            "kk": "<p>Көп қабатты қабырғадағы стационар емес жылу алмасудың ақырлы-айырымдық моделі қарастырылады. Жылыту үш нұсқасы үшін есептік және өлшенген температура профильдері салыстырылады. Ауытқу 4 пайыздан аспайтыны көрсетілген.</p>",
+            "en": "<p>A finite-difference model of transient heat transfer in a multilayer wall is considered. Calculated and measured temperature profiles are compared for three insulation options. The deviation does not exceed 4 percent.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "теплоперенос",
+              "конечно-разностная схема",
+              "ограждающие конструкции",
+              "энергоэффективность"
+            ],
+            "kk": [
+              "жылу алмасу",
+              "ақырлы-айырымдық сұлба",
+              "қоршау конструкциялары",
+              "энергия тиімділігі"
+            ],
+            "en": [
+              "heat transfer",
+              "finite-difference scheme",
+              "building envelope",
+              "energy efficiency"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Сергей",
+                "kk": "Сергей",
+                "en": "Sergey"
+              },
+              "family": {
+                "ru": "Демо-Автор",
+                "kk": "Демо-Автор",
+                "en": "Demo-Author"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.author@example.org",
+              "primary": true
+            },
+            {
+              "given": {
+                "ru": "Асель",
+                "kk": "Әсел",
+                "en": "Assel"
+              },
+              "family": {
+                "ru": "Демо-Соавтор",
+                "kk": "Демо-Соавтор",
+                "en": "Demo-Coauthor"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.coauthor@example.org",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "section": "TFM3",
+          "locale": "kk",
+          "pages": "20-33",
+          "publish": true,
+          "title": {
+            "ru": "Прогнозирование отказов горного оборудования методами машинного обучения",
+            "kk": "Машиналық оқыту әдістерімен тау-кен жабдығының істен шығуын болжау",
+            "en": "Predicting mining equipment failures with machine learning methods"
+          },
+          "abstract": {
+            "ru": "<p>Сравниваются три модели прогнозирования отказов по данным датчиков вибрации и температуры. На выборке из 14 месяцев эксплуатации градиентный бустинг даёт наилучшую полноту при приемлемом числе ложных срабатываний.</p>",
+            "kk": "<p>Діріл мен температура датчиктерінің деректері бойынша істен шығуды болжаудың үш моделі салыстырылады. 14 айлық пайдалану іріктемесінде градиенттік бустинг ең жақсы толықтық береді.</p>",
+            "en": "<p>Three failure prediction models are compared using vibration and temperature sensor data. On a 14-month operating sample, gradient boosting gives the best recall with an acceptable false alarm rate.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "машинное обучение",
+              "предиктивное обслуживание",
+              "горное оборудование",
+              "градиентный бустинг"
+            ],
+            "kk": [
+              "машиналық оқыту",
+              "болжамды қызмет көрсету",
+              "тау-кен жабдығы",
+              "градиенттік бустинг"
+            ],
+            "en": [
+              "machine learning",
+              "predictive maintenance",
+              "mining equipment",
+              "gradient boosting"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Канат",
+                "kk": "Қанат",
+                "en": "Kanat"
+              },
+              "family": {
+                "ru": "Демо-Исследователь",
+                "kk": "Демо-Зерттеуші",
+                "en": "Demo-Researcher"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.researcher@example.org",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "section": "TFM5",
+          "locale": "en",
+          "pages": "34-45",
+          "publish": true,
+          "title": {
+            "ru": "Оценка потенциала ветровой энергетики Восточно-Казахстанской области",
+            "kk": "Шығыс Қазақстан облысының жел энергетикасы әлеуетін бағалау",
+            "en": "Assessment of wind energy potential in the East Kazakhstan region"
+          },
+          "abstract": {
+            "ru": "<p>По данным восьми метеостанций за десять лет построены карты среднегодовой скорости ветра на высотах 50 и 80 метров. Выделены четыре участка с плотностью потока выше 400 ватт на квадратный метр.</p>",
+            "kk": "<p>Сегіз метеостанцияның он жылдық деректері бойынша 50 және 80 метр биіктікте желдің орташа жылдық жылдамдығының карталары жасалды. Ағын тығыздығы шаршы метрге 400 ваттан жоғары төрт учаске анықталды.</p>",
+            "en": "<p>Maps of mean annual wind speed at 50 and 80 metres were built from ten years of data from eight weather stations. Four sites with a flux density above 400 watts per square metre were identified.</p>"
+          },
+          "keywords": {
+            "ru": [
+              "ветровая энергетика",
+              "возобновляемые источники",
+              "ресурсная оценка",
+              "Восточный Казахстан"
+            ],
+            "kk": [
+              "жел энергетикасы",
+              "жаңартылатын көздер",
+              "ресурстық бағалау",
+              "Шығыс Қазақстан"
+            ],
+            "en": [
+              "wind energy",
+              "renewable sources",
+              "resource assessment",
+              "East Kazakhstan"
+            ]
+          },
+          "authors": [
+            {
+              "given": {
+                "ru": "Ирина",
+                "kk": "Ирина",
+                "en": "Irina"
+              },
+              "family": {
+                "ru": "Демо-Энергетик",
+                "kk": "Демо-Энергетик",
+                "en": "Demo-Engineer"
+              },
+              "affiliation": {
+                "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+                "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+                "en": "S. Amanzholov East Kazakhstan University"
+              },
+              "email": "demo.engineer@example.org",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "drafts": [
+    {
+      "section": "TFM6",
+      "locale": "ru",
+      "pages": "",
+      "publish": false,
+      "title": {
+        "ru": "Износостойкость наплавленных покрытий при циклических нагрузках",
+        "kk": "Циклдік жүктемелердегі балқытылған жабындардың тозуға төзімділігі",
+        "en": "Wear resistance of surfaced coatings under cyclic loading"
+      },
+      "abstract": {
+        "ru": "<p>Материал оставлен на стадии рецензирования, чтобы в рабочем столе редактора было видно текущее производство.</p>",
+        "kk": "<p>Материал редактордың жұмыс үстелінде ағымдағы өндіріс көрінуі үшін рецензиялау сатысында қалдырылған.</p>",
+        "en": "<p>The submission is left at the review stage so that the editor dashboard shows work in progress.</p>"
+      },
+      "keywords": {
+        "ru": [
+          "износостойкость",
+          "наплавка",
+          "циклические нагрузки"
+        ],
+        "kk": [
+          "тозуға төзімділік",
+          "балқыту",
+          "циклдік жүктемелер"
+        ],
+        "en": [
+          "wear resistance",
+          "surfacing",
+          "cyclic loading"
+        ]
+      },
+      "authors": [
+        {
+          "given": {
+            "ru": "Сергей",
+            "kk": "Сергей",
+            "en": "Sergey"
+          },
+          "family": {
+            "ru": "Демо-Автор",
+            "kk": "Демо-Автор",
+            "en": "Demo-Author"
+          },
+          "affiliation": {
+            "ru": "Восточно-Казахстанский университет имени С. Аманжолова",
+            "kk": "С. Аманжолов атындағы Шығыс Қазақстан университеті",
+            "en": "S. Amanzholov East Kazakhstan University"
+          },
+          "email": "demo.author@example.org",
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

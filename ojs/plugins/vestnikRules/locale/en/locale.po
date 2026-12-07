@@ -1,0 +1,498 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.vestnikRules.name"
+msgstr "Bulletin of EKU journal rules"
+
+
+msgid "plugins.generic.vestnikRules.tooManyAuthors"
+msgstr "Under the journal rules an article may have no more than {$max} authors; {$count} are listed."
+
+msgid "plugins.generic.vestnikRules.sameIssue"
+msgstr "This issue already contains an article by: {$authors}. Under the journal rules an issue includes no more than one article by the same author, co-authorship included."
+
+msgid "plugins.generic.vestnikRules.adjacentIssue"
+msgstr "The author appears in an adjacent issue: {$authors}. Under the journal rules authors do not publish in consecutive issues."
+
+msgid "plugins.generic.vestnikRules.description"
+msgstr "Rules from the specification: at most five authors; peer review only after the plagiarism check (originality of 70% or more); review decisions only after two reviews; \"Accept\" only with a volume and number. Hints about authors in adjacent issues."
+
+msgid "plugins.generic.vestnikRules.block.originality"
+msgstr "The submission can be sent to review only after a plagiarism check with originality of at least {$threshold}%. Current status: {$status}."
+
+msgid "plugins.generic.vestnikRules.block.issue"
+msgstr "An article goes to production only with a volume and issue number. The specialist chooses them on the \"Specialist\" page (\"Accept\") or the editors under \"Publication\" > \"Issue\"."
+
+msgid "plugins.generic.vestnikRules.block.reviews"
+msgstr "A decision on the review results requires {$min} completed reviews; completed so far: {$count}."
+
+msgid "plugins.generic.vestnikRules.originality.title"
+msgstr "Plagiarism Check"
+
+msgid "plugins.generic.vestnikRules.originality.description"
+msgstr "Submissions in the submission stage. The check is passed when originality is at least {$threshold}%. Each action is reported to the author: it appears in the submission discussions and is sent by email."
+
+msgid "plugins.generic.vestnikRules.originality.open"
+msgstr "Open \"Plagiarism Check\""
+
+msgid "plugins.generic.vestnikRules.originality.empty"
+msgstr "There are no new submissions in the submission stage."
+
+msgid "plugins.generic.vestnikRules.originality.submission"
+msgstr "Submission"
+
+msgid "plugins.generic.vestnikRules.originality.status"
+msgstr "Check status"
+
+msgid "plugins.generic.vestnikRules.originality.action"
+msgstr "Action"
+
+msgid "plugins.generic.vestnikRules.originality.percent"
+msgstr "Originality, %"
+
+msgid "plugins.generic.vestnikRules.originality.comment"
+msgstr "Comment to the author (optional)"
+
+msgid "plugins.generic.vestnikRules.originality.record"
+msgstr "Record result"
+
+msgid "plugins.generic.vestnikRules.originality.start"
+msgstr "Start check"
+
+msgid "plugins.generic.vestnikRules.originality.saved"
+msgstr "The status of submission #{$id} is saved and the author has been notified."
+
+msgid "plugins.generic.vestnikRules.originality.error.submission"
+msgstr "The submission was not found, has left the submission stage or is not assigned to you."
+
+msgid "plugins.generic.vestnikRules.originality.error.percent"
+msgstr "Enter originality as a number from 0 to 100."
+
+msgid "plugins.generic.vestnikRules.originality.status.none"
+msgstr "not checked"
+
+msgid "plugins.generic.vestnikRules.originality.status.checking"
+msgstr "check in progress"
+
+msgid "plugins.generic.vestnikRules.originality.status.passed"
+msgstr "passed"
+
+msgid "plugins.generic.vestnikRules.originality.status.failed"
+msgstr "not passed"
+
+msgid "plugins.generic.vestnikRules.originality.checking.subject"
+msgstr "Plagiarism check: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.passed.subject"
+msgstr "Plagiarism check passed: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.failed.subject"
+msgstr "Plagiarism check not passed: {$title}"
+
+msgid "plugins.generic.vestnikRules.originality.checking.body"
+msgstr "The article \"{$title}\" submitted to \"{$journal}\" is undergoing a plagiarism check. We will inform you of the result separately."
+
+msgid "plugins.generic.vestnikRules.originality.passed.body"
+msgstr "The article \"{$title}\" has passed the plagiarism check: originality {$percent}% with {$threshold}% required. The article proceeds to editorial screening and peer review."
+
+msgid "plugins.generic.vestnikRules.originality.failed.body"
+msgstr "The article \"{$title}\" has not passed the plagiarism check: originality {$percent}% with at least {$threshold}% required. Please revise the text and send the corrected version as a reply in this discussion: use \"Add Message\" and attach the file to the reply. The deadline is {$days} working days, until {$deadline} inclusive; otherwise the article will be declined."
+
+msgid "plugins.generic.vestnikRules.originality.link"
+msgstr "Submission page:"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.subject"
+msgstr "Last day for revisions: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.originality.body"
+msgstr "Today, {$deadline}, is the last day to revise the article \"{$title}\" after the plagiarism check. Please send the corrected version as a reply in the discussion. If it does not arrive by the end of the day, the article will be declined under the journal rules ({$days} working days for revisions)."
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.subject"
+msgstr "Last day for revisions: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.remind.revisions.body"
+msgstr "Today, {$deadline}, is the last day to revise the article \"{$title}\" according to the reviewers' comments. Please upload the corrected version on the submission page. If it does not arrive by the end of the day, the article will be declined under the journal rules ({$days} working days for revisions)."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.subject"
+msgstr "Article declined, revision deadline passed: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.originality.body"
+msgstr "The corrected version of the article \"{$title}\" after the plagiarism check did not arrive within {$days} working days (the deadline was {$deadline}). Under the journal rules the article is declined. A revised article may be submitted again as a new submission."
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.subject"
+msgstr "Article declined, revision deadline passed: {$title}"
+
+msgid "plugins.generic.vestnikRules.deadline.declined.revisions.body"
+msgstr "The corrected version of the article \"{$title}\" based on the reviewers' comments did not arrive within {$days} working days (the deadline was {$deadline}). Under the journal rules the article is declined. A revised article may be submitted again as a new submission."
+
+msgid "plugins.generic.vestnikRules.originality.deadline"
+msgstr "Revisions due {$deadline}"
+
+msgid "plugins.generic.vestnikRules.specialist.title"
+msgstr "Specialist"
+
+msgid "plugins.generic.vestnikRules.specialist.description"
+msgstr "Articles accepted by the executive secretary after review, by series and section. \"Accept\" - choose the volume and number, the article goes to production. \"Reject\" - return the article to the secretary with a reason."
+
+msgid "plugins.generic.vestnikRules.specialist.series"
+msgstr "Series"
+
+msgid "plugins.generic.vestnikRules.specialist.section"
+msgstr "Section"
+
+msgid "plugins.generic.vestnikRules.specialist.empty"
+msgstr "There are no articles for the specialist."
+
+msgid "plugins.generic.vestnikRules.specialist.abstract"
+msgstr "Abstract"
+
+msgid "plugins.generic.vestnikRules.specialist.download"
+msgstr "Download"
+
+msgid "plugins.generic.vestnikRules.specialist.accept"
+msgstr "Accept"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptSubmit"
+msgstr "Accept into issue"
+
+msgid "plugins.generic.vestnikRules.specialist.reject"
+msgstr "Reject"
+
+msgid "plugins.generic.vestnikRules.specialist.rejectSubmit"
+msgstr "Return to secretary"
+
+msgid "plugins.generic.vestnikRules.specialist.issue"
+msgstr "Issue"
+
+msgid "plugins.generic.vestnikRules.specialist.newIssue"
+msgstr "New issue (fill in volume, number and year)"
+
+msgid "plugins.generic.vestnikRules.specialist.volume"
+msgstr "Volume"
+
+msgid "plugins.generic.vestnikRules.specialist.number"
+msgstr "Number"
+
+msgid "plugins.generic.vestnikRules.specialist.year"
+msgstr "Year"
+
+msgid "plugins.generic.vestnikRules.specialist.issueHint"
+msgstr "An article cannot be accepted without a volume and number. If such an issue already exists, it is used."
+
+msgid "plugins.generic.vestnikRules.specialist.published"
+msgstr "published"
+
+msgid "plugins.generic.vestnikRules.specialist.reason"
+msgstr "Reason (the secretary will see it)"
+
+msgid "plugins.generic.vestnikRules.specialist.acceptedIn"
+msgstr "Accepted: {$issue}"
+
+msgid "plugins.generic.vestnikRules.specialist.done.accepted"
+msgstr "Article #{$id} is accepted and sent to production."
+
+msgid "plugins.generic.vestnikRules.specialist.done.returned"
+msgstr "Article #{$id} is returned to the secretary with your reason."
+
+msgid "plugins.generic.vestnikRules.specialist.error.submission"
+msgstr "The article was not found, is already processed or belongs to a series where you are not an editor."
+
+msgid "plugins.generic.vestnikRules.specialist.error.issue"
+msgstr "Choose an issue or enter the volume (a number), number and year."
+
+msgid "plugins.generic.vestnikRules.specialist.error.reason"
+msgstr "Enter the reason."
+
+msgid "plugins.generic.vestnikRules.specialist.error.decision"
+msgstr "OJS did not accept the decision for this article. Open its page and check the stage."
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.subject"
+msgstr "The specialist returned the article: {$title}"
+
+msgid "plugins.generic.vestnikRules.specialist.rejected.body"
+msgstr "The specialist {$name} did not accept the article \"{$title}\" for publication and returned it to the review stage. Reason:"
+
+msgid "plugins.generic.vestnikRules.profile.city"
+msgstr "City"
+
+msgid "plugins.generic.vestnikRules.profile.cityInvalid"
+msgstr "Enter a city (up to 120 characters)."
+
+msgid "plugins.generic.vestnikRules.profile.degree"
+msgstr "Academic degree"
+
+msgid "plugins.generic.vestnikRules.profile.degreeChoose"
+msgstr "Select an academic degree"
+
+msgid "plugins.generic.vestnikRules.profile.degreeInvalid"
+msgstr "Select an academic degree from the list."
+
+msgid "plugins.generic.vestnikRules.profile.degree.none"
+msgstr "No academic degree"
+
+msgid "plugins.generic.vestnikRules.profile.degree.master"
+msgstr "Master's degree"
+
+msgid "plugins.generic.vestnikRules.profile.degree.candidate"
+msgstr "Candidate of Sciences"
+
+msgid "plugins.generic.vestnikRules.profile.degree.phd"
+msgstr "PhD"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctor"
+msgstr "Doctor of Sciences"
+
+msgid "plugins.generic.vestnikRules.profile.degree.doctorProfile"
+msgstr "Doctor by profile"
+
+msgid "plugins.generic.vestnikRules.profile.degree.other"
+msgstr "Other academic degree"
+
+msgid "plugins.generic.vestnikRules.issuePdf.contents"
+msgstr "Contents"
+
+msgid "plugins.generic.vestnikRules.issuePdf.failed"
+msgstr "The PDF of {$issue} was not built: the PDF of the article \"{$article}\" cannot be read. Replace the article file and the issue PDF will be rebuilt automatically."
+
+msgid "plugins.generic.vestnikRules.validation.title"
+msgstr "Email confirmation"
+
+msgid "plugins.generic.vestnikRules.validation.lead"
+msgstr "Did not receive the email with the confirmation link? Enter the address you registered with and we will send it again. The link from the previous email will stop working."
+
+msgid "plugins.generic.vestnikRules.validation.submit"
+msgstr "Send the email again"
+
+msgid "plugins.generic.vestnikRules.validation.sent"
+msgstr "If an account with this address is waiting for confirmation, we have sent the email again. It will arrive within a few minutes; please also check your spam folder. You can request another email in 10 minutes."
+
+msgid "plugins.generic.vestnikRules.validation.link"
+msgstr "Did not receive the confirmation email?"
+
+
+msgid "plugins.generic.vestnikRules.orcid.login"
+msgstr "Sign in with ORCID"
+
+msgid "plugins.generic.vestnikRules.orcid.or"
+msgstr "or"
+
+msgid "plugins.generic.vestnikRules.orcid.connect"
+msgstr "Connect ORCID"
+
+msgid "plugins.generic.vestnikRules.orcid.connected"
+msgstr "ORCID verified and will be connected to the account:"
+
+msgid "plugins.generic.vestnikRules.orcid.cancel"
+msgstr "Cancel"
+
+msgid "plugins.generic.vestnikRules.orcid.registerHint"
+msgstr "ORCID is verified on orcid.org. A connected ORCID is shown with your articles, and you can sign in with it."
+
+msgid "plugins.generic.vestnikRules.orcid.alreadyLinked"
+msgstr "This ORCID is already connected to another account. Sign in with ORCID."
+
+msgid "plugins.generic.vestnikRules.orcid.message.failed"
+msgstr "Could not connect to ORCID. Please try again or sign in with your password."
+
+msgid "plugins.generic.vestnikRules.orcid.message.denied"
+msgstr "Signing in with ORCID was cancelled on orcid.org."
+
+msgid "plugins.generic.vestnikRules.orcid.message.disabled"
+msgstr "The account with this ORCID is disabled. Please contact the editorial office."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notValidated"
+msgstr "The email of the account with this ORCID is not confirmed yet: open the link from the email."
+
+msgid "plugins.generic.vestnikRules.orcid.message.alreadyLinked"
+msgstr "This ORCID is already connected to an account. Sign in with ORCID."
+
+msgid "plugins.generic.vestnikRules.orcid.message.notLinked"
+msgstr "This ORCID is not connected to any account yet. Fill in the form: the ORCID will be connected and you will be able to sign in with it."
+
+msgid "plugins.generic.vestnikRules.orcid.message.linked"
+msgstr "ORCID verified. Fill in the form: it will be connected to the new account."
+
+msgid "plugins.generic.vestnikRules.password.common"
+msgstr "This is one of the most common passwords and is easy to guess."
+
+msgid "plugins.generic.vestnikRules.password.repeated"
+msgstr "The password is a single repeated character."
+
+msgid "plugins.generic.vestnikRules.password.identity"
+msgstr "The password matches your username or email address."
+
+msgid "plugins.generic.vestnikRules.password.tooLong"
+msgstr "The password must be at most 32 characters long."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.title"
+msgstr "Apply to become a reviewer"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.lead"
+msgstr "Reviewers of the journal are specialists with an academic degree or substantial research and publication experience in the field of the series. The editorial office of the series reviews the application: the reviewer role is granted after approval, and you will receive an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.profile"
+msgstr "Profile details"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.editProfile"
+msgstr "Edit profile details"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.application"
+msgstr "Application"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topics"
+msgstr "Topics you are ready to review"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsHint"
+msgstr "Comma-separated, for example: machine learning, heat transfer."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experience"
+msgstr "Experience and publications"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHint"
+msgstr "Required without an academic degree: a few lines about your experience in the field and your main publications or a link to their list."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceHintRequired"
+msgstr "Your profile has no academic degree, so describe your experience in the field and your main publications or give a link to their list."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.submit"
+msgstr "Submit application"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.after"
+msgstr "You will receive an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.sent"
+msgstr "Your application has been sent to the editorial office of the series. You will receive an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.reviewer"
+msgstr "You are already a reviewer for this series."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.pending"
+msgstr "Your application is being reviewed by the editorial office of the series. You will receive an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.blocked.retry"
+msgstr "Your application was recently declined. You can submit a new one {$days} days after the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.topicsRequired"
+msgstr "Enter the topics you are ready to review."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.experienceRequired"
+msgstr "Describe your experience and publications (at least 20 characters): your profile has no academic degree."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optin"
+msgstr "Apply to become a reviewer for this series"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinHint"
+msgstr "The reviewer role is granted after approval by the editorial office; you will receive an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.optinPortal"
+msgstr "Apply to become a reviewer"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.series"
+msgstr "Series you are ready to review for"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesChoose"
+msgstr "Choose a series"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.seriesRequired"
+msgstr "Choose the series you are ready to review for."
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.subject"
+msgstr "New reviewer application: {$name}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.new.body"
+msgstr "<p>{$name} has applied to become a reviewer. Journal: {$series}.</p><p>Review the application: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.subject"
+msgstr "Reviewer applications awaiting a decision: {$count}"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.reminder.body"
+msgstr "<p>Reviewer applications have been awaiting a decision for more than 7 days. Journal: {$series}. Pending applications: {$count}.</p><p>Open the applications: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.subject"
+msgstr "Reviewer application approved"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.approved.body"
+msgstr "<p>{$name}, your reviewer application has been approved. Journal: {$series}.</p><p>The editors can now invite you to review articles; invitations will be sent to this email. Peer review process: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.subject"
+msgstr "Reviewer application not approved"
+
+msgid "plugins.generic.vestnikRules.reviewerApply.mail.rejected.body"
+msgstr "<p>{$name}, your reviewer application has not been approved. Journal: {$series}.</p>{$reason}<p>You can submit a new application in 3 months: <a href=\"{$url}\">{$url}</a></p>"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.title"
+msgstr "Reviewer applications"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.description"
+msgstr "Applications to become a reviewer for this series. Reviewers are specialists with an academic degree or substantial research and publication experience in the field. The role is granted on approval, and the applicant receives an email about the decision."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.pending"
+msgstr "Awaiting a decision"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.empty"
+msgstr "No new applications."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.decided"
+msgstr "Recent decisions"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noDegree"
+msgstr "No academic degree"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.noOrcid"
+msgstr "not connected"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.date"
+msgstr "Submitted"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approve"
+msgstr "Approve"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reject"
+msgstr "Decline"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.reason"
+msgstr "Reason - sent to the applicant (optional)"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejectSubmit"
+msgstr "Decline application"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.approved"
+msgstr "Application approved: the reviewer role is granted, the applicant will receive an email."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.rejected"
+msgstr "Application declined, the applicant will receive an email."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.error"
+msgstr "The application was not found or has already been decided."
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.approved"
+msgstr "Approved"
+
+msgid "plugins.generic.vestnikRules.reviewerApplications.status.rejected"
+msgstr "Declined"
+
+# Ограничение неудачных попыток входа (LoginThrottle).
+
+msgid "plugins.generic.vestnikRules.login.locked"
+msgstr "Too many failed sign-in attempts. Sign-in is closed for now, try again in {$reason} min. If you do not remember your password, reset it with the \"Forgot your password?\" link."
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.subject"
+msgstr "Several failed attempts to sign in to your account"
+
+msgid "plugins.generic.vestnikRules.login.lockedMail.body"
+msgstr "<p>Dear {$name},</p><p>There were {$attempts} failed attempts to sign in to your account on \"{$site}\" with a wrong password. Sign-in to it is closed for {$minutes} minutes.</p><p>If it was you, please wait or reset your password: <a href=\"{$url}\">{$url}</a></p><p>If it was not you, change your password in your profile after signing in. This email was sent automatically, there is no need to reply.</p>"
+
+# Язык писем (EmailLanguage).
+
+msgid "plugins.generic.vestnikRules.emailLocale.label"
+msgstr "Email language"
+
+msgid "plugins.generic.vestnikRules.emailLocale.hint"
+msgstr "Journal emails about submissions, reviews and decisions will come in this language. You can change it in your profile, Contact section."
+
+msgid "plugins.generic.vestnikRules.emailLocale.invalid"
+msgstr "Choose the email language from the list."

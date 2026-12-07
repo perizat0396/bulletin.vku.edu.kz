@@ -1,0 +1,17 @@
+# Обратный прокси сервера (docker-compose.prod.yml): HTTPS для SITE_DOMAIN.
+{
+	email {$ACME_EMAIL}
+}
+
+{$SITE_DOMAIN} {
+	encode zstd gzip
+
+	header {
+		# Только HTTPS на год вперёд. Включается здесь, а не в Apache: прокси
+		# отвечает только по HTTPS, и заголовок не попадёт на HTTP.
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	reverse_proxy ojs:80
+}

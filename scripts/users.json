@@ -1,0 +1,78 @@
+{
+ "journalPath": "vestnik",
+ "users": [
+  {
+   "username": "chief",
+   "given": "Тест",
+   "family": "Главред",
+   "email": "chief@vestnik.test",
+   "group": "Journal manager",
+   "role": "Главный редактор"
+  },
+  {
+   "username": "specialist",
+   "given": "Тест",
+   "family": "Специалист",
+   "email": "specialist@vestnik.test",
+   "group": "Journal editor",
+   "role": "Специалист: включает статью в номер и публикует"
+  },
+  {
+   "username": "sec_tfm",
+   "given": "Тест",
+   "family": "Секретарь ТФМ",
+   "email": "sec.tfm@vestnik.test",
+   "group": "Section editor",
+   "role": "Секретарь серий TFM и NAT",
+   "sections": [
+    "TFM",
+    "NAT"
+   ]
+  },
+  {
+   "username": "sec_pp",
+   "given": "Тест",
+   "family": "Секретарь ПП",
+   "email": "sec.pp@vestnik.test",
+   "group": "Section editor",
+   "role": "Секретарь серий PP, SH, EL",
+   "sections": [
+    "PP",
+    "SH",
+    "EL"
+   ]
+  },
+  {
+   "username": "reviewer1",
+   "given": "Тест",
+   "family": "Рецензент 1",
+   "email": "rev1@vestnik.test",
+   "group": "Reviewer",
+   "role": "Рецензент"
+  },
+  {
+   "username": "reviewer2",
+   "given": "Тест",
+   "family": "Рецензент 2",
+   "email": "rev2@vestnik.test",
+   "group": "Reviewer",
+   "role": "Рецензент"
+  },
+  {
+   "username": "reviewer3",
+   "given": "Тест",
+   "family": "Рецензент 3",
+   "email": "rev3@vestnik.test",
+   "group": "Reviewer",
+   "role": "Третий рецензент при расхождении"
+  },
+  {
+   "username": "author1",
+   "given": "Тест",
+   "family": "Автор",
+   "email": "author1@vestnik.test",
+   "group": "Author",
+   "role": "Автор"
+  }
+ ]
+}

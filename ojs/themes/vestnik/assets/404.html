@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Страница не найдена</title>
+<link rel="icon" href="/plugins/themes/vestnik/assets/favicon-32.png" sizes="32x32">
+<style>
+@font-face { font-family: "Onest"; font-weight: 100 900; font-display: swap; src: url("/plugins/themes/vestnik/fonts/onest/onest-cyrillic-ext.woff2") format("woff2"); unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: "Onest"; font-weight: 100 900; font-display: swap; src: url("/plugins/themes/vestnik/fonts/onest/onest-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-weight: 100 900; font-display: swap; src: url("/plugins/themes/vestnik/fonts/onest/onest-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+ :root { color-scheme: light; }
+ * { box-sizing: border-box; }
+ body {
+   margin: 0;
+   background: #fff;
+   color: #2e3749;
+   font-family: "Onest", "Segoe UI", Arial, sans-serif;
+   line-height: 1.6;
+ }
+ .band {
+   padding: 1rem 1.25rem;
+   background: #3056d3;
+   color: #fff;
+ }
+ .band a {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.85rem;
+   max-width: 1160px;
+   color: #fff;
+   font-weight: 700;
+   text-decoration: none;
+   letter-spacing: 0.02em;
+   text-transform: uppercase;
+ }
+ .band img { width: 44px; height: auto; }
+ /* Без карточки-оболочки: текст прямо на странице, как на остальном сайте. */
+ .box {
+   max-width: 680px;
+   margin: 3.5rem auto 4rem;
+   padding: 0 1.25rem;
+ }
+ .code {
+   margin: 0 0 0.25rem;
+   color: #3056d3;
+   font-family: "Onest", "Segoe UI", Arial, sans-serif;
+   font-size: 4rem;
+   font-weight: 700;
+   line-height: 1;
+ }
+ h1 {
+   margin: 0 0 1.25rem;
+   color: #1c315a;
+   font-family: "Onest", "Segoe UI", Arial, sans-serif;
+   font-size: 1.6rem;
+   font-weight: 600;
+ }
+ p { margin: 0 0 0.75rem; }
+ p[lang] { color: #4c5a72; }
+ /* «На главную» - ссылкой со стрелкой: синяя кнопка уже есть у поиска. */
+ .actions { margin: 1rem 0 0; }
+ .button {
+   color: #2341a3;
+   font-weight: 600;
+   text-decoration: none;
+ }
+ .button::after { content: " \2192"; }
+ .button:hover, .button:focus { text-decoration: underline; }
+ /* Поиск без цветной панели вокруг: подпись, поле и кнопка. */
+ .search { margin: 1.75rem 0 0; }
+ .search label { display: block; margin-bottom: 0.5rem; color: #1c315a; font-weight: 600; }
+ .search__row { display: flex; gap: 0.5rem; }
+ .search input { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0.55rem 0.75rem; border: 1px solid #c3cddd; border-radius: 5px; font: inherit; }
+ .search input:focus { border-color: #3056d3; box-shadow: 0 0 0 3px rgba(48, 86, 211, 0.18); outline: none; }
+ .search button { flex: 0 0 auto; min-height: 44px; padding: 0 1.2rem; background: #3056d3; border: 0; border-radius: 5px; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+ .search button:hover, .search button:focus-visible { background: #2343ad; }
+ .search button:focus-visible { outline: 3px solid #163c9d; outline-offset: 2px; }
+ .series { margin-top: 2.25rem; }
+ h2 { margin: 0 0 0.6rem; color: #59667c; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
+ ul { margin: 0; padding: 0; list-style: none; }
+ li { border-top: 1px solid #eef1f6; }
+ li:first-child { border-top: 0; }
+ li a {
+   display: block;
+   padding: 0.5rem 0;
+   color: #2341a3;
+   font-weight: 600;
+   text-decoration: none;
+ }
+ li a:hover, li a:focus { text-decoration: underline; }
+ a:focus-visible { outline: 3px solid #163c9d; outline-offset: 3px; }
+ .band a:focus-visible { outline-color: #fff; }
+ @media (max-width: 480px) {
+   .box { margin: 2rem auto 2.5rem; padding: 0 1rem; }
+   .code { font-size: 3.2rem; }
+   .band a { font-size: 0.85rem; }
+ }
+</style>
+</head>
+<body>
+ <header class="band">
+  <a href="/"><img src="/plugins/themes/vestnik/assets/university-logo.svg" alt="" width="44" height="47"><span>Вестник ВКУ имени С. Аманжолова</span></a>
+ </header>
+ <main class="box">
+  <p class="code" aria-hidden="true">404</p>
+  <h1>Страница не найдена</h1>
+  <p lang="ru">Такой страницы на портале научных журналов нет. Возможно, адрес набран с ошибкой или материал был перемещён.</p>
+  <p lang="kk">Ғылыми журналдар порталында мұндай бет жоқ. Мекенжай қате терілген немесе материал ауыстырылған болуы мүмкін.</p>
+  <p lang="en">This page does not exist on the research journals portal. The address may be mistyped or the item may have been moved.</p>
+   <form class="search" action="/index/search/search" method="get" role="search">
+   <label for="query">Найти статью по названию, автору или ключевому слову</label>
+   <span class="search__row">
+    <input type="search" id="query" name="query" autocomplete="off">
+    <button type="submit">Найти</button>
+   </span>
+  </form>
+ <p class="actions"><a class="button" href="/">На главную портала</a></p>
+  <section class="series" aria-labelledby="series-title">
+   <h2 id="series-title">Серии журнала</h2>
+   <ul>
+    <li><a href="/tfm">Технические и физико-математические науки</a></li>
+    <li><a href="/nat">Естественные науки</a></li>
+    <li><a href="/pp">Психолого-педагогические науки</a></li>
+    <li><a href="/sh">Социально-гуманитарные науки</a></li>
+    <li><a href="/el">Экономические и юридические науки</a></li>
+   </ul>
+  </section>
+ </main>
+</body>
+</html>
