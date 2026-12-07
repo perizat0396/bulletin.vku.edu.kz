@@ -1,0 +1,294 @@
+# Правила журнала «Вестник ВКУ имени С. Аманжолова» для автопроверки.
+# Источник: docs/tz/vestnik-instrukciya.txt (ПРАВИЛА ДЛЯ АВТОРОВ), строки 392-625.
+# kind: code - проверяется кодом, llm - смысловая проверка моделью.
+# level: critical - без исправления на антиплагиат не отправлять; warning - замечание; hint - подсказка.
+# При изменении правил поднимайте version: она сохраняется в отчёте.
+version: "2026-12-07.1"
+rules:
+  - id: file.format
+    kind: code
+    level: critical
+    source: "vestnik-instrukciya.txt:464-465"
+    text:
+      ru: "Статья должна быть одним файлом в формате DOCX (или RTF), подготовленным в Microsoft Word."
+      kk: "Мақала Microsoft Word-та дайындалған бір DOCX (немесе RTF) файлы болуы тиіс."
+      en: "The article must be a single DOCX (or RTF) file prepared in Microsoft Word."
+
+  - id: font.family
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:468"
+    text:
+      ru: "Шрифт текста должен быть Times New Roman."
+      kk: "Мәтін қарпі Times New Roman болуы тиіс."
+      en: "The text font must be Times New Roman."
+
+  - id: font.size
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:469"
+    text:
+      ru: "Размер шрифта основного текста - 12 pt."
+      kk: "Негізгі мәтіннің қаріп өлшемі - 12 pt."
+      en: "The body text size must be 12 pt."
+
+  - id: margins
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:470-474"
+    text:
+      ru: "Поля страницы: верхнее 2 см, нижнее 2 см, левое 3 см, правое 1,5 см."
+      kk: "Бет жиектері: жоғарғы 2 см, төменгі 2 см, сол жақ 3 см, оң жақ 1,5 см."
+      en: "Page margins: top 2 cm, bottom 2 cm, left 3 cm, right 1.5 cm."
+
+  - id: spacing
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:475"
+    text:
+      ru: "Межстрочный интервал - одинарный."
+      kk: "Жол аралық интервал - бір еселі."
+      en: "Line spacing must be single."
+
+  - id: pages.range
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:571"
+    text:
+      ru: "Объём статьи (с рисунками и списком литературы) - от 10 до 15 страниц."
+      kk: "Мақала көлемі (суреттер мен әдебиеттер тізімімен) - 10-нан 15 бетке дейін."
+      en: "The article length (including figures and references) must be 10 to 15 pages."
+
+  - id: figures.range
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:476"
+    text:
+      ru: "Количество иллюстраций - от 5 до 10."
+      kk: "Суреттер саны - 5-тен 10-ға дейін."
+      en: "The number of illustrations must be 5 to 10."
+
+  - id: title.format
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:577"
+    text:
+      ru: "Название статьи - по центру, прописными буквами, полужирным шрифтом."
+      kk: "Мақала атауы - ортасында, бас әріптермен, жартылай қалың қаріппен."
+      en: "The title must be centered, in capital letters, bold."
+
+  - id: order.elements
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:410-421"
+    text:
+      ru: "Элементы статьи идут в порядке: УДК, МРНТИ, название, аннотация, ключевые слова, основной текст, список литературы."
+      kk: "Мақала элементтері реті: ӘОЖ (УДК), ҒТАМР (МРНТИ), атауы, аңдатпа, түйін сөздер, негізгі мәтін, әдебиеттер тізімі."
+      en: "Article elements must follow the order: UDC, IRSTI, title, abstract, keywords, main text, references."
+
+  - id: abstract.words
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:448"
+    text:
+      ru: "Объём аннотации - от 200 до 300 слов."
+      kk: "Аңдатпа көлемі - 200-ден 300 сөзге дейін."
+      en: "The abstract must be 200 to 300 words."
+
+  - id: abstract.trilingual
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:450,586"
+    text:
+      ru: "Аннотация и ключевые слова должны быть на казахском, русском и английском языках."
+      kk: "Аңдатпа мен түйін сөздер қазақ, орыс және ағылшын тілдерінде болуы тиіс."
+      en: "The abstract and keywords must be given in Kazakh, Russian and English."
+
+  - id: keywords.count
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:457"
+    text:
+      ru: "Ключевых слов - от 6 до 8."
+      kk: "Түйін сөздер саны - 6-дан 8-ге дейін."
+      en: "There must be 6 to 8 keywords."
+
+  - id: authors.max
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:625"
+    text:
+      ru: "Максимальное число соавторов - пять."
+      kk: "Ең көп дегенде бес бірлескен автор."
+      en: "The maximum number of co-authors is five."
+
+  - id: corresponding.marker
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:436,601"
+    text:
+      ru: "Автор, ответственный за переписку, отмечается символом «*», указывается только его e-mail."
+      kk: "Хат алмасуға жауапты автор «*» таңбасымен белгіленеді, тек оның e-mail мекенжайы көрсетіледі."
+      en: "The corresponding author is marked with «*»; only that author's e-mail is given."
+
+  - id: tables.as_image
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:528,556"
+    text:
+      ru: "Таблицы выполняются средствами Word, вставка таблиц изображениями не допускается."
+      kk: "Кестелер Word құралдарымен жасалады, кестені сурет ретінде қою рұқсат етілмейді."
+      en: "Tables must be made in Word; tables inserted as images are not allowed."
+
+  - id: refs.missing
+    kind: code
+    level: critical
+    source: "vestnik-instrukciya.txt:420,502"
+    text:
+      ru: "В статье нет раздела «Список литературы»."
+      kk: "Мақалада «Әдебиеттер тізімі» бөлімі жоқ."
+      en: "The article has no reference list."
+
+  - id: refs.count
+    kind: code
+    level: hint
+    source: "vestnik-instrukciya.txt:513"
+    text:
+      ru: "Рекомендуемый объём списка литературы - 10-15 источников."
+      kk: "Әдебиеттер тізімінің ұсынылатын көлемі - 10-15 дереккөз."
+      en: "The recommended reference list size is 10-15 sources."
+
+  - id: refs.cited_not_listed
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:403,512"
+    text:
+      ru: "В тексте есть ссылки на номера, которых нет в списке литературы."
+      kk: "Мәтінде әдебиеттер тізімінде жоқ нөмірлерге сілтемелер бар."
+      en: "The text cites reference numbers that are not in the reference list."
+
+  - id: refs.listed_not_cited
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:403,512"
+    text:
+      ru: "Источники из списка литературы не процитированы в тексте."
+      kk: "Әдебиеттер тізімінен кейбір дереккөздерге мәтінде сілтеме жоқ."
+      en: "Some listed sources are not cited in the text."
+
+  - id: refs.no_doi_when_expected
+    kind: code
+    level: hint
+    source: "vestnik-instrukciya.txt:509"
+    text:
+      ru: "У журнальных статей при наличии DOI он должен быть указан."
+      kk: "Журнал мақалаларында DOI бар болса, ол көрсетілуі тиіс."
+      en: "A DOI must be given for journal articles when one exists."
+
+  - id: refs.no_english_block
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:421,510"
+    text:
+      ru: "Нет блока References: список литературы на английском (транслитерация, перевод названий)."
+      kk: "References блогы жоқ: әдебиеттер тізімі ағылшын тілінде (транслитерация, атауларды аудару)."
+      en: "The References block is missing: the list in English (transliteration, translated titles)."
+
+  - id: refs.bsi_missing
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:511"
+    text:
+      ru: "В блоке References остались кириллические записи: нужна транслитерация по системе BSI."
+      kk: "References блогында кириллица жазбалары қалған: BSI жүйесі бойынша транслитерация қажет."
+      en: "The References block contains Cyrillic entries: BSI transliteration is required."
+
+  - id: refs.apa_shape
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:503-508"
+    text:
+      ru: "Запись списка литературы не соответствует APA 7: нет авторов или года."
+      kk: "Әдебиеттер тізіміндегі жазба APA 7 талаптарына сай емес: авторлары не жылы жоқ."
+      en: "A reference entry does not follow APA 7: authors or year are missing."
+
+  - id: style.scientific
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:404"
+    text:
+      ru: "Строгий научный стиль: без разговорной лексики, эмоционально-оценочных выражений и субъективных утверждений."
+      kk: "Қатаң ғылыми стиль: ауызекі лексикасыз, эмоциялық бағалау сөздерінсіз және субъективті пікірлерсіз."
+      en: "Strict scientific style: no colloquial vocabulary, emotive evaluation or subjective claims."
+
+  - id: imrad.structure
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:479-495"
+    text:
+      ru: "Структура IMRAD: введение (актуальность, цель, задачи, состояние проблемы), методы, результаты, обсуждение и заключение."
+      kk: "IMRAD құрылымы: кіріспе (өзектілік, мақсат, міндеттер, мәселенің жай-күйі), әдістер, нәтижелер, талқылау және қорытынды."
+      en: "IMRAD structure: introduction (relevance, aim, tasks, state of the problem), methods, results, discussion and conclusion."
+
+  - id: abstract.matches_text
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:439,449"
+    text:
+      ru: "Аннотация соответствует содержанию статьи и не повторяет название дословно."
+      kk: "Аңдатпа мақала мазмұнына сәйкес келеді және атауын сөзбе-сөз қайталамайды."
+      en: "The abstract matches the article and does not repeat the title verbatim."
+
+  - id: abstract.covers_elements
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:440-446"
+    text:
+      ru: "Аннотация отражает актуальность, объект и задачи, цель, методы, основные результаты и выводы."
+      kk: "Аңдатпа өзектілікті, нысан мен міндеттерді, мақсатты, әдістерді, негізгі нәтижелер мен қорытындыларды қамтиды."
+      en: "The abstract covers relevance, object and tasks, aim, methods, main results and conclusions."
+
+  - id: section.fit
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:606"
+    text:
+      ru: "Статья должна соответствовать тематике выбранного раздела журнала."
+      kk: "Мақала таңдалған журнал бөлімінің тақырыбына сәйкес болуы тиіс."
+      en: "The article must fit the topic of the selected journal section."
+
+  - id: title.no_abbreviations
+    kind: llm
+    level: warning
+    source: "vestnik-instrukciya.txt:426"
+    text:
+      ru: "В названии не допускаются сокращения и аббревиатуры."
+      kk: "Атауда қысқартулар мен аббревиатуралар болмауы тиіс."
+      en: "The title must not contain abbreviations."
+
+  - id: keywords.quality
+    kind: llm
+    level: hint
+    source: "vestnik-instrukciya.txt:455-460"
+    text:
+      ru: "Ключевые слова - термины или устойчивые словосочетания, без фраз, жаргона и неофициальных сокращений."
+      kk: "Түйін сөздер - терминдер не тұрақты тіркестер, сөйлемсіз, жаргонсыз және ресми емес қысқартусыз."
+      en: "Keywords are terms or stable phrases, without sentences, jargon or informal abbreviations."
+
+  - id: refs.recency
+    kind: llm
+    level: hint
+    source: "vestnik-instrukciya.txt:405"
+    text:
+      ru: "Статья должна опираться преимущественно на современные научные источники."
+      kk: "Мақала негізінен заманауи ғылыми дереккөздерге сүйенуі тиіс."
+      en: "The article should rely mainly on recent scientific sources."
+
+  - id: refs.self_citation
+    kind: llm
+    level: hint
+    source: "vestnik-instrukciya.txt:403"
+    text:
+      ru: "Чрезмерное самоцитирование и цитаты, не относящиеся к теме источника, нежелательны."
+      kk: "Шамадан тыс өзін-өзі дәйектеу және дереккөз тақырыбына қатысы жоқ дәйексөздер қажет емес."
+      en: "Excessive self-citation and citations unrelated to the source's topic are undesirable."

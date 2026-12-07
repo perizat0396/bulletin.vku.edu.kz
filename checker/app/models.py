@@ -13,6 +13,7 @@ class Finding(BaseModel):
     level: Level
     message: str
     location: str | None = None
+    detail: str | None = None
     fix: str | None = None
 
 
