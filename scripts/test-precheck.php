@@ -82,6 +82,7 @@ class TestPrecheckTool extends CommandLineTool
     private ?string $pdfPath = null;
     private ?string $docxPath = null;
     private array $userIds = [];
+    private EditorialRoles $roles;
 
     private const SECRET = 'precheck-test-secret-value';
 
@@ -262,6 +263,7 @@ class TestPrecheckTool extends CommandLineTool
     public function execute()
     {
         $path = $this->argv[0] ?? 'tfm';
+        $this->roles = new EditorialRoles();
         $this->router = new PrecheckCheckRouter();
         $this->router->setApplication(Application::get());
         Application::get()->getRequest()->setRouter($this->router);
