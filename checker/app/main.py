@@ -7,25 +7,21 @@ from pathlib import Path
 
 from fastapi import BackgroundTasks, FastAPI, File, Form, Header, HTTPException, UploadFile
 
+import httpx
+
+from app import pipeline, rules
 from app.config import Settings
-from app.models import CheckRequestMeta, Report
-
-
-def run_pipeline(path: Path, meta: CheckRequestMeta) -> Report:
-    """Заглушка; настоящий конвейер подключается в app.pipeline (Task 8)."""
-    return Report(
-        rules_version="0",
-        verdict="human",
-        complete=False,
-        reason="pipeline_not_ready",
-        feedback_locale=meta.locale,
-    )
+from app.gemini import GeminiClient
+from app.models import CheckRequestMeta
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or Settings.from_env()
     app = FastAPI(title="vestnik-checker")
     jobs: dict[str, dict] = {}
+    ruleset = rules.load()
+    gemini = GeminiClient(settings)
+    http = httpx.Client(headers={"User-Agent": "vestnik-checker/1.0"})
 
     def authorize(secret: str | None) -> None:
         if not settings.secret or not secret or not hmac.compare_digest(secret, settings.secret):
@@ -39,7 +35,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     def work(check_id: str, path: Path, meta: CheckRequestMeta) -> None:
         jobs[check_id]["state"] = "running"
         try:
-            jobs[check_id]["report"] = run_pipeline(path, meta).model_dump()
+            jobs[check_id]["report"] = pipeline.run(path, meta, settings, ruleset, gemini, http).model_dump()
             jobs[check_id]["state"] = "done"
         except Exception:  # текст статьи в журнал не пишем, только факт сбоя
             jobs[check_id]["state"] = "failed"

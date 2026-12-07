@@ -3,7 +3,7 @@
 # kind: code - проверяется кодом, llm - смысловая проверка моделью.
 # level: critical - без исправления на антиплагиат не отправлять; warning - замечание; hint - подсказка.
 # При изменении правил поднимайте version: она сохраняется в отчёте.
-version: "2026-12-07.1"
+version: "2026-12-07.2"
 rules:
   - id: file.format
     kind: code
@@ -211,6 +211,15 @@ rules:
       ru: "Запись списка литературы не соответствует APA 7: нет авторов или года."
       kk: "Әдебиеттер тізіміндегі жазба APA 7 талаптарына сай емес: авторлары не жылы жоқ."
       en: "A reference entry does not follow APA 7: authors or year are missing."
+
+  - id: refs.mismatch
+    kind: code
+    level: warning
+    source: "vestnik-instrukciya.txt:506-509"
+    text:
+      ru: "Данные источника не совпадают с найденной публикацией (например, DOI ведёт на другую работу): проверьте запись."
+      kk: "Дереккөз деректері табылған жарияланымға сәйкес келмейді (мысалы, DOI басқа жұмысқа апарады): жазбаны тексеріңіз."
+      en: "The source data does not match the publication found (for example, the DOI leads to another work): please check the entry."
 
   - id: style.scientific
     kind: llm
