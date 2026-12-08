@@ -1123,7 +1123,7 @@ msgid "plugins.themes.vestnik.hero.indexLabel"
 msgstr "Identifiers"
 
 msgid "plugins.themes.vestnik.home.about.text"
-msgstr "The journal is published by Sarsen Amanzholov East Kazakhstan University, four issues a year. The series brings together authors, reviewers and readers around strong research in its field."
+msgstr "Four issues a year. The series brings together authors, reviewers and readers around strong research in its field."
 
 msgid "plugins.themes.vestnik.home.portal.text"
 msgstr "Three research series of one journal: open access and peer review for every article. Choose a series to read issues or submit a paper."

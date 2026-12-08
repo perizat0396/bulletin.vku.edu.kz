@@ -55,9 +55,9 @@
 					{/if}
 					{if $contextLocales && $contextLocales|@count > 1}
 						<div class="vestnik_lang" data-vestnik-lang>
-							<button type="button" class="vestnik_lang__toggle" aria-haspopup="true" aria-expanded="false" aria-controls="vestnikLangList" title="{translate|escape key="common.language"}">
+							<button type="button" class="vestnik_lang__toggle" aria-haspopup="true" aria-expanded="false" aria-controls="vestnikLangList" title="{translate|escape key="common.language"}: {$localeLabels[$currentLocale]|default:$currentLocale|escape}">
 								<svg class="vestnik_lang__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>
-								<span>{$localeLabels[$currentLocale]|default:$currentLocale|escape}</span>
+								<span class="vestnik_lang__current">{$localeLabels[$currentLocale]|default:$currentLocale|escape}</span>
 								<span class="pkp_screen_reader">{translate key="common.language"}</span>
 							</button>
 							<ul class="vestnik_lang__list" id="vestnikLangList" hidden>
@@ -114,6 +114,7 @@
 						<div class="vh__user vh__user--bar">
 							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
 						</div>
+					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 					</div>
 				</div>
 			</div>
@@ -149,7 +150,6 @@
 						</div>
 					</nav>
 
-					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 					<button class="vh__burger" type="button" aria-expanded="false" aria-controls="vestnikSiteNav">
 						<span class="vh__burger_lines" aria-hidden="true"></span>
 						<span class="pkp_screen_reader">{translate key="plugins.themes.vestnik.menu"}</span>

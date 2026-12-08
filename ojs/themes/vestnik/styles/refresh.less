@@ -1808,3 +1808,61 @@ html .vh .vh__main .vh__cta--bar { margin-left: auto !important; }
 	html .vh .vh__main:has(#navigationPrimary li) .vh__cta--bar, html .vh .vh__main .vh__cta--bar { display: inline-flex !important; margin-left: auto !important; }
 }
 html .vh .vh__top .vh__tools { padding-left: 1.9rem; }
+
+// ============================================================================
+// Шапка в два ряда: сверху сервисы и кнопка, снизу герб и меню серии
+@media (min-width: 992px) {
+	html .vh .vh__main .vh__wrap { flex-wrap: nowrap; }
+	html .vh .vh__main .vh__nav:has(#navigationPrimary li) {
+		order: 0; flex: 1 1 auto !important; justify-content: flex-end !important; margin: 0 0 0 auto !important; min-height: 0;
+		&::before { display: none; }
+	}
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.88rem !important; padding: 0.75rem 0.7rem !important; }
+	html .vh .vh__main .pkp_navigation_primary > li:first-child > a { padding-left: 0.7rem !important; }
+	html .vh .vh__main .pkp_navigation_primary > li:last-child > a { padding-right: 0 !important; }
+	html .vh .vh__main .vh__brand { flex: none; }
+}
+@media (min-width: 992px) and (max-width: 1299px) {
+	html .vh .vh__main .vh__brandname, html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { font-size: 0.74rem !important; max-width: 15rem !important; }
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.8rem !important; padding: 0.6rem 0.45rem !important; }
+}
+// Кнопка «Отправить статью» в верхней строке, компактная
+html .vh .vh__top .vh__cta--bar {
+	display: inline-flex !important; align-items: center; height: 1.9rem; min-height: 0; padding: 0 0.95rem !important; margin-left: 0.35rem !important;
+	font-size: 0.8rem; font-weight: 700; border-radius: 999px; background: #fff !important; color: @rf-blue !important; box-shadow: none !important; white-space: nowrap;
+	&:hover { background: #e9edff !important; }
+}
+@media (max-width: 991px) { html .vh .vh__top .vh__cta--bar { display: none !important; } }
+// Язык и «для слабовидящих» - только иконки, подпись во всплывающей подсказке
+html .vh .vestnik_lang__current, html .vh .vestnik_a11y__label { display: none !important; }
+html .vh .vestnik_lang__toggle, html .vh .vestnik_a11y__toggle { width: 2rem !important; height: 2rem !important; padding: 0 !important; justify-content: center; gap: 0 !important; }
+
+// Первый экран серии: название без разрыва по словам, карточки справа компактнее
+html .vestnik_journal .vestnik_hero { grid-template-columns: minmax(0, 1fr) 16.5rem !important; column-gap: 2.5rem !important; }
+html .vestnik_journal .vestnik_hero__text, html .vestnik_journal .vestnik_hero h1 { max-width: none !important; }
+html .vestnik_journal .vestnik_hero__series { display: block; max-width: none !important; font-size: ~"clamp(1.6rem, 2.4vw, 2.2rem)" !important; text-wrap: balance; }
+html .vestnik_journal .vestnik_hero__cards { gap: 0.6rem !important; align-self: center; }
+html .vestnik_journal .vestnik_glass {
+	padding: 0.85rem 1.05rem !important; border-radius: 14px !important;
+	.vestnik_glass__label { font-size: 0.66rem !important; margin-bottom: 0.25rem; }
+	b { font-size: 1rem !important; }
+	span, li { font-size: 0.8rem !important; }
+	ul { gap: 0.2rem !important; margin: 0; }
+	li { padding: 0.1rem 0 !important; }
+}
+@media (max-width: 899px) { html .vestnik_journal .vestnik_hero { grid-template-columns: 1fr !important; } }
+@media (min-width: 992px) and (max-width: 1299px) {
+	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { font-size: 0.7rem !important; max-width: 12.5rem !important; }
+	html .vh .vh__main:has(#navigationPrimary li) .vh__logo { width: 2.75rem !important; }
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.76rem !important; padding: 0.6rem 0.34rem !important; }
+	html .vh .vh__main .vh__wrap { gap: 0.5rem; }
+}
+@media (min-width: 992px) and (max-width: 1299px) {
+	html .vh .vh__main .pkp_navigation_primary > li > a { padding: 0.6rem 0.28rem !important; }
+	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 11.5rem !important; }
+}
+@media (min-width: 992px) and (max-width: 1299px) {
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.72rem !important; }
+	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 12.5rem !important; }
+}
+html .vh .vh__main .vh__series { display: none !important; }

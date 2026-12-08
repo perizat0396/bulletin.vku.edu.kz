@@ -34,7 +34,6 @@
 			<a class="vestnik_hero__back" href="{url journal="index"}"><span class="fa fa-long-arrow-left" aria-hidden="true"></span> {translate key="plugins.themes.vestnik.action.allJournals"}</a>
 			<h1>
 				{if $vestnikTitle.series}
-					<span class="vestnik_hero__brand">{$vestnikTitle.brand|escape}</span>
 					<span class="vestnik_hero__series">{$vestnikTitle.series|escape}</span>
 				{else}
 					{$currentContext->getLocalizedName()|escape}
@@ -100,9 +99,6 @@
 		{/if}
 	</header>
 
-	{* Полоса орнамента, как на первой странице портала: серия и портал -
-	   одно издание. *}
-	<div class="vestnik_ornament vestnik_ornament--journal" aria-hidden="true"></div>
 
 	{* О журнале: коллаж картинок по сферам серии (c1-c4.jpg или заглушки .svg),
 	   текст, три числа и подпись; как блок «About Us» в макете. *}
@@ -111,7 +107,7 @@
 			{include file="frontend/components/vestnikCover2.tpl" path=$currentJournal->getPath() issn=$printIssn|default:$onlineIssn}
 		</div>
 		<div class="vestnik_about__text">
-			<h2 id="vestnikAboutTitle">{$vestnikTitle.brand|escape} <span>{$vestnikTitle.series|escape}</span></h2>
+			<h2 id="vestnikAboutTitle">{translate key="about.aboutContext"}</h2>
 			<div class="vestnik_about__lead">
 				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.home.about.text"}</p>{/if}
 			</div>
@@ -124,9 +120,7 @@
 				{if $vestnikFacts.editors|@count}
 					{assign var="chief" value=$vestnikFacts.editors|@reset}
 					<b>{$chief.names|escape}</b><span>{$chief.role|escape}</span>
-				{else}
-					<b>{$publisher|escape}</b>
-				{/if}
+								{/if}
 			</p>
 		</div>
 	</section>
@@ -337,7 +331,6 @@
 		</ol>
 	</section>
 
-	<div class="vestnik_ornament vestnik_ornament--journal vestnik_ornament--footer" aria-hidden="true"></div>
 
 	{* «Стандарты журнала» и «Порядок подачи» убраны с главной: то же самое
 	   есть в «Паспорте журнала» и в «Как опубликоваться». *}
