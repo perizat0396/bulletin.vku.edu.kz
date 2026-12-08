@@ -42,6 +42,10 @@
 					<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>
 				{/if}
 			</div>
+			<p class="vestnik_actions vestnik_hero__actions">
+				<a class="vestnik_actions__primary" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a>
+				<a class="vestnik_hero__link" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions" anchor="authorGuidelines"}">{translate key="plugins.themes.vestnik.action.authorInfo"}</a>
+			</p>
 			{* Факты строкой: история и периодичность из ТЗ, остальное - что
 			   настроено в OJS. *}
 			<ul class="vestnik_hero__issn">
@@ -74,34 +78,6 @@
 	{* Полоса орнамента, как на первой странице портала: серия и портал -
 	   одно издание. *}
 	<div class="vestnik_ornament vestnik_ornament--journal" aria-hidden="true"></div>
-
-	{* «Как опубликоваться»: четыре шага с правилами, которые сайт и правда
-	   проверяет (модуль vestnikRules), и ближайший срок подачи по графику. *}
-	<section class="vestnik_publish" aria-labelledby="vestnikPublishTitle">
-		<div class="vestnik_publish__head">
-			<h2 id="vestnikPublishTitle">{translate key="plugins.themes.vestnik.publish.title"}</h2>
-			{if $vestnikDeadline}
-				<p class="vestnik_publish__deadline">{translate key="plugins.themes.vestnik.publish.deadline" number=$vestnikDeadline.number year=$vestnikDeadline.year deadline=$vestnikDeadline.deadline out=$vestnikDeadline.out}</p>
-			{/if}
-		</div>
-		<ol class="vestnik_publish__steps">
-			{foreach from=[1, 2, 3, 4] item=step}
-				<li>
-					<b>{translate key="plugins.themes.vestnik.publish.step`$step`"}</b>
-					<span>{translate key="plugins.themes.vestnik.publish.step`$step`.text"}</span>
-				</li>
-			{/foreach}
-		</ol>
-		<p class="vestnik_actions vestnik_publish__actions">
-			<a class="vestnik_actions__primary" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
-			<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions" anchor="authorGuidelines"}">{translate key="plugins.themes.vestnik.action.authorInfo"}</a>
-			{if $isUserLoggedIn}
-				<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="submissions"}">{translate key="plugins.themes.vestnik.action.dashboard"}</a>
-			{else}
-				<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="peer-review" anchor="becomeReviewer"}">{translate key="plugins.themes.vestnik.action.reviewer"}</a>
-			{/if}
-		</p>
-	</section>
 
 	<div class="vestnik_journal_layout">
 		<div class="vestnik_journal_body">
@@ -268,6 +244,27 @@
 			{/if}
 		</section>
 	{/if}
+
+	{* «Как опубликоваться»: четыре шага с правилами, которые сайт и правда
+	   проверяет (модуль vestnikRules), и ближайший срок подачи по графику. *}
+	<section class="vestnik_publish" aria-labelledby="vestnikPublishTitle">
+		<div class="vestnik_publish__head">
+			<h2 id="vestnikPublishTitle">{translate key="plugins.themes.vestnik.publish.title"}</h2>
+			{if $vestnikDeadline}
+				<p class="vestnik_publish__deadline">{translate key="plugins.themes.vestnik.publish.deadline" number=$vestnikDeadline.number year=$vestnikDeadline.year deadline=$vestnikDeadline.deadline out=$vestnikDeadline.out}</p>
+			{/if}
+		</div>
+		<ol class="vestnik_publish__steps">
+			{foreach from=[1, 2, 3, 4] item=step}
+				<li>
+					<b>{translate key="plugins.themes.vestnik.publish.step`$step`"}</b>
+					<span>{translate key="plugins.themes.vestnik.publish.step`$step`.text"}</span>
+				</li>
+			{/foreach}
+		</ol>
+	</section>
+
+	<div class="vestnik_ornament vestnik_ornament--journal vestnik_ornament--footer" aria-hidden="true"></div>
 
 	{* «Стандарты журнала» и «Порядок подачи» убраны с главной: то же самое
 	   есть в «Паспорте журнала» и в «Как опубликоваться». *}
