@@ -18,7 +18,7 @@
 		<img class="vcov__logo" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/cover/logo.png" alt="">
 		<span class="vcov__univ"><b>Sarsen Amanzholov</b><b>East Kazakhstan University</b></span>
 	</span>
-	<span class="vcov__small">{if $vcPath == 'all'}<i>Three</i> <i>research</i> <i>series</i>{else}<i>{$vcName|escape}</i> <i>Series</i>{/if}</span>
+	{if $vcPath != 'all'}<span class="vcov__small"><i>{$vcName|escape}</i> <i>Series</i></span>{/if}
 	<span class="vcov__big"><span>BUL</span><span>LE</span><span>TIN</span></span>
 	{if $vcArt}<img class="vcov__flask" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/cover/art-{$vcArt}.jpg" alt="">{else}<span class="vcov__emblem">{include file="frontend/components/vestnikLogoDraw.tpl"}</span>{/if}
 	<span class="vcov__note"><svg width="40" height="30" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V26C0 10 8 2 24 0v10c-8 2-11 7-11 14h11v24Z M36 48V26C36 10 44 2 60 0v10c-8 2-11 7-11 14h11v24Z" fill="currentColor"/></svg><span>{if $vcPath == 'all'}Natural and Technical Sciences<br>Psychology, Pedagogy and Social Sciences<br>Economic and Legal Sciences{else}{$vcName|escape} Series<br>Published four times a year{/if}</span></span>

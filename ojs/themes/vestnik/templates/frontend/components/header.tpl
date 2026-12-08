@@ -35,7 +35,14 @@
 			   язык и вход. Нижняя строка: герб, название и основное меню. *}
 			<div class="vh__top">
 				<div class="vh__wrap">
-					<a class="vh__univ vh__univ--top" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
+					<ul class="vh__contacts">
+						<li><a class="vh__univ vh__univ--top" href="https://www.vku.edu.kz" rel="noopener external" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>{translate key="plugins.themes.vestnik.universitySite"}</a></li>
+						{if $currentContext && $currentContext->getData('contactEmail')}
+							{assign var="vhEmail" value=$currentContext->getData('contactEmail')}
+							<li><a href="mailto:{$vhEmail|escape}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>{$vhEmail|escape}</a></li>
+						{/if}
+						<li class="vh__contacts-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>{translate key="plugins.themes.vestnik.header.city"}</li>
+					</ul>
 					<div class="vh__tools">
 					{assign var="localeLabels" value=["ru" => "РУС", "kk" => "ҚАЗ", "en" => "ENG"]}
 					{if $currentContext}

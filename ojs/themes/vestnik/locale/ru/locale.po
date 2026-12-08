@@ -1130,3 +1130,9 @@ msgstr "Три научные серии одного издания: естес
 
 msgid "plugins.themes.vestnik.home.portal"
 msgstr "О портале"
+
+msgid "plugins.themes.vestnik.header.city"
+msgstr "Усть-Каменогорск, Казахстан"
+
+msgid "plugins.themes.vestnik.footer.cta"
+msgstr "Готовы опубликовать <span>своё исследование</span>?"

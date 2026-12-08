@@ -1162,3 +1162,9 @@ msgstr "Бір басылымның үш ғылыми сериясы: жарат
 
 msgid "plugins.themes.vestnik.home.portal"
 msgstr "Портал туралы"
+
+msgid "plugins.themes.vestnik.header.city"
+msgstr "Өскемен, Қазақстан"
+
+msgid "plugins.themes.vestnik.footer.cta"
+msgstr "<span>Зерттеуіңізді</span> жариялауға дайынсыз ба?"

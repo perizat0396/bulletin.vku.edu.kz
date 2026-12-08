@@ -31,6 +31,11 @@
 
 	<div class="pkp_structure_footer">
 
+		<div class="vf_cta">
+			<p class="vf_cta__title">{translate key="plugins.themes.vestnik.footer.cta"}</p>
+			<a class="vf_cta__btn" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
+		</div>
+
 		{* Колонки: о портале, меню шапки, индексация.
 		   Контакты редакции ниже - из настройки pageFooter. *}
 		<div class="vestnik_footer_columns">
