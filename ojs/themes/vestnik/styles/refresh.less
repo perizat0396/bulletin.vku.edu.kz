@@ -78,7 +78,7 @@ a.cmp_button.primary {
 .vestnik_hero {
 	position: relative;
 	margin-top: 1.5rem;
-	padding: 2.5rem clamp(1.25rem, 4vw, 3.5rem);
+	padding: 2.5rem ~"clamp(1.25rem, 4vw, 3.5rem)";
 	border-radius: @rf-radius;
 	color: #fff;
 	background:
@@ -429,7 +429,7 @@ html { overflow-x: clip; }
 		text-underline-offset: 5px;
 	}
 }
-.vestnik_hero h1 { font-size: clamp(1.5rem, 4vw, 3rem); line-height: 1.15; }
+.vestnik_hero h1 { font-size: ~"clamp(1.5rem, 4vw, 3rem)"; line-height: 1.15; }
 
 // Разделы идут с широкими промежутками, как у референса.
 .vestnik_journal > section,
@@ -441,7 +441,7 @@ html { overflow-x: clip; }
 	box-shadow: none;
 	padding: 0;
 	background: transparent;
-	h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+	h2 { font-size: ~"clamp(1.6rem, 2.6vw, 2.2rem)"; }
 }
 .vestnik_numbers {
 	position: relative;
@@ -454,7 +454,7 @@ html { overflow-x: clip; }
 		background: @rf-grey;
 		z-index: -1;
 	}
-	> h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); margin-top: 0; }
+	> h2 { font-size: ~"clamp(1.6rem, 2.6vw, 2.2rem)"; margin-top: 0; }
 }
 .vestnik_numbers__list {
 	display: grid;
@@ -474,7 +474,7 @@ html { overflow-x: clip; }
 	b {
 		display: block;
 		color: @rf-blue;
-		font-size: clamp(1.8rem, 3vw, 2.5rem);
+		font-size: ~"clamp(1.8rem, 3vw, 2.5rem)";
 		font-weight: 700;
 		line-height: 1.1;
 	}
@@ -499,7 +499,7 @@ html { overflow-x: clip; }
 	padding: 0 !important;
 	text-align: center;
 	margin-top: 4.5rem;
-	h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+	h2 { font-size: ~"clamp(1.6rem, 2.6vw, 2.2rem)"; }
 	.vestnik_publish__head { display: block; }
 	.vestnik_publish__deadline { margin: 0.5rem auto 0; color: #5a6485; }
 }
@@ -574,13 +574,13 @@ html { overflow-x: clip; }
 // ============================================================================
 .vestnik_portal2__hero {
 	margin-top: 1.5rem;
-	padding: 2.75rem clamp(1.25rem, 4vw, 3.5rem);
+	padding: 2.75rem ~"clamp(1.25rem, 4vw, 3.5rem)";
 	border-radius: @rf-radius;
 	background:
 		radial-gradient(900px 380px at 90% 0%, rgba(59, 99, 242, 0.55), transparent 65%),
 		linear-gradient(135deg, #17206a 0%, @rf-navy 100%) !important;
 	&, h1, h2, p, dt, dd, a, .vestnik_portal2__intro * { color: #fff; }
-	h1 { font-size: clamp(1.5rem, 4vw, 3rem); line-height: 1.15; font-weight: 700; }
+	h1 { font-size: ~"clamp(1.5rem, 4vw, 3rem)"; line-height: 1.15; font-weight: 700; }
 	dd, dl b { color: #7e9bff; font-weight: 700; }
 }
 .vestnik_portal2 .vestnik_ornament {
@@ -649,7 +649,7 @@ html { overflow-x: clip; }
 		right: 0;
 		overflow: hidden;
 		white-space: nowrap;
-		font-size: clamp(3rem, 9vw, 7rem);
+		font-size: ~"clamp(3rem, 9vw, 7rem)";
 		font-weight: 800;
 		text-transform: uppercase;
 		line-height: 1;
@@ -661,7 +661,7 @@ html { overflow-x: clip; }
 
 // ---- Первый экран с фото ------------------------------------------------------
 .vestnik_journal .vestnik_hero {
-	min-height: clamp(22rem, 48vw, 30rem);
+	min-height: ~"clamp(22rem, 48vw, 30rem)";
 	display: flex;
 	align-items: center;
 	padding-block: 3rem;
@@ -682,11 +682,11 @@ html { overflow-x: clip; }
 .vestnik_journal .vestnik_about {
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-	gap: clamp(1.5rem, 5vw, 4rem);
+	gap: ~"clamp(1.5rem, 5vw, 4rem)";
 	align-items: center;
 	margin-top: 5rem;
 	padding-top: 1rem;
-	h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0 0 1rem; }
+	h2 { font-size: ~"clamp(1.7rem, 3vw, 2.4rem)"; line-height: 1.2; margin: 0 0 1rem; }
 }
 .vestnik_about__collage {
 	position: relative;
@@ -760,7 +760,7 @@ html { overflow-x: clip; }
 		background: @rf-grey;
 		z-index: -2;
 	}
-	h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0; }
+	h2 { font-size: ~"clamp(1.7rem, 3vw, 2.4rem)"; line-height: 1.2; margin: 0; }
 }
 .vestnik_services__head {
 	display: flex;
@@ -835,7 +835,7 @@ html { overflow-x: clip; }
 	justify-content: space-between;
 	gap: 1rem;
 	margin-bottom: 1.5rem;
-	h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+	h2 { margin: 0; font-size: ~"clamp(1.5rem, 2.6vw, 2.1rem)"; }
 	.vestnik_pill { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
 }
 .vestnik_passport_summary__grid {
@@ -858,7 +858,7 @@ html { overflow-x: clip; }
 dialog.vestnik_passport_dialog {
 	width: min(56rem, calc(100vw - 2rem));
 	max-height: calc(100vh - 3rem);
-	padding: 2rem clamp(1.25rem, 3vw, 2.5rem);
+	padding: 2rem ~"clamp(1.25rem, 3vw, 2.5rem)";
 	border: 0;
 	border-radius: 20px;
 	background: #fff;
@@ -1212,10 +1212,10 @@ html.a11y-contrast-dark .pkp_structure_head.vh, html.a11y-contrast-yellow .pkp_s
 .vestnik_journal .vestnik_hero {
 	display: grid !important;
 	grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-	gap: clamp(1.5rem, 4vw, 3.5rem);
+	gap: ~"clamp(1.5rem, 4vw, 3.5rem)";
 	align-items: center;
-	min-height: clamp(26rem, 46vw, 34rem);
-	padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 4vw, 3.5rem);
+	min-height: ~"clamp(26rem, 46vw, 34rem)";
+	padding: ~"clamp(2rem, 5vw, 4rem)" ~"clamp(1.25rem, 4vw, 3.5rem)";
 }
 .vestnik_hero__text { max-width: none; position: relative; z-index: 1; }
 .vestnik_hero h1 { margin: 0 0 1.25rem; font-size: inherit; }
@@ -1223,20 +1223,20 @@ html.a11y-contrast-dark .pkp_structure_head.vh, html.a11y-contrast-yellow .pkp_s
 	display: block;
 	margin-bottom: 0.6rem;
 	color: #9db4ff;
-	font-size: clamp(0.85rem, 1.2vw, 1rem);
+	font-size: ~"clamp(0.85rem, 1.2vw, 1rem)";
 	font-weight: 600;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 }
 .vestnik_hero__series {
 	display: block;
-	font-size: clamp(2rem, 4.4vw, 3.6rem);
+	font-size: ~"clamp(2rem, 4.4vw, 3.6rem)";
 	font-weight: 800;
 	line-height: 1.08;
 	letter-spacing: -0.02em;
 	text-wrap: balance;
 }
-.vestnik_hero__lead { max-width: 38rem; font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.65; }
+.vestnik_hero__lead { max-width: 38rem; font-size: ~"clamp(1rem, 1.3vw, 1.15rem)"; line-height: 1.65; }
 .vestnik_hero__kicker { margin: 1.25rem 0 0.9rem !important; }
 
 .vestnik_hero__cards {
@@ -1388,4 +1388,21 @@ html[lang^="en"] .vestnik_ornament--journal::before {
 	.vh__main .vh__cta--bar { display: none; }
 	.vh__burger { margin-left: auto; }
 	.vh__nav { inset: 6.25rem 0 0 0; }
+}
+
+// Первый экран: воздух по краям и крупнее, чтобы текст не липнул к краю карточки.
+.vestnik_journal .vestnik_hero {
+	padding: ~"clamp(2.5rem, 5vw, 4.5rem)" ~"clamp(1.5rem, 5vw, 5rem)" !important;
+	min-height: ~"clamp(28rem, 40vw, 36rem)";
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	gap: ~"clamp(2rem, 5vw, 5rem)";
+}
+.vestnik_hero__back { margin-bottom: 1.5rem; }
+.vestnik_hero__series { font-size: ~"clamp(2.2rem, 4vw, 4rem)"; }
+.vestnik_hero__lead { font-size: ~"clamp(1.05rem, 1.2vw, 1.25rem)"; }
+.vestnik_hero__actions { margin-top: 2rem; gap: 1rem; }
+.vestnik_hero__cards { gap: 1.1rem; }
+.vestnik_glass { padding: 1.4rem 1.7rem; }
+@media (max-width: 899px) {
+	.vestnik_journal .vestnik_hero { padding: 2rem 1.5rem !important; grid-template-columns: 1fr; min-height: 0; }
 }
