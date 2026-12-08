@@ -17,9 +17,8 @@
 	{include file="frontend/objects/announcements_list.tpl" numAnnouncements=$numAnnouncementsHomepage}
 
 	{* О портале: слева название, текст и числа, справа общая обложка с гербом. *}
-	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.portal"}" aria-labelledby="vestnikPortalTitle">
+	<section class="vestnik_about vestnik_about--portal" aria-labelledby="vestnikPortalTitle">
 		<div class="vestnik_about__text">
-			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.portal"}</p>
 			<h1 id="vestnikPortalTitle">{$siteTitle|escape}</h1>
 			<div class="vestnik_about__lead">
 				{if $about}{$about}{/if}

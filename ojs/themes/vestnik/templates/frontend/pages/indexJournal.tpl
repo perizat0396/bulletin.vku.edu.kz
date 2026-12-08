@@ -32,7 +32,6 @@
 	<header class="vestnik_hero" style="--vh: url('{$seriesImg}/hero.jpg'), url('{$seriesImg}/hero.svg')">
 		<div class="vestnik_hero__text">
 			<a class="vestnik_hero__back" href="{url journal="index"}"><span class="fa fa-long-arrow-left" aria-hidden="true"></span> {translate key="plugins.themes.vestnik.action.allJournals"}</a>
-			<p class="vestnik_hero__kicker">{translate key="plugins.themes.vestnik.journal.kicker"}</p>
 			<h1>
 				{if $vestnikTitle.series}
 					<span class="vestnik_hero__brand">{$vestnikTitle.brand|escape}</span>
@@ -107,12 +106,11 @@
 
 	{* О журнале: коллаж картинок по сферам серии (c1-c4.jpg или заглушки .svg),
 	   текст, три числа и подпись; как блок «About Us» в макете. *}
-	<section class="vestnik_about" data-watermark="{translate|escape key="plugins.themes.vestnik.home.about"}" aria-labelledby="vestnikAboutTitle">
+	<section class="vestnik_about" aria-labelledby="vestnikAboutTitle">
 		<div class="vestnik_fan" aria-hidden="true">
 			{include file="frontend/components/vestnikCover2.tpl" path=$currentJournal->getPath() issn=$printIssn|default:$onlineIssn}
 		</div>
 		<div class="vestnik_about__text">
-			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
 			<h2 id="vestnikAboutTitle">{$vestnikTitle.brand|escape} <span>{$vestnikTitle.series|escape}</span></h2>
 			<div class="vestnik_about__lead">
 				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.home.about.text"}</p>{/if}
@@ -135,7 +133,7 @@
 
 	{* Тематика и разделы карточками, как «Our Services» в макете. *}
 	{if $vestnikSections && $vestnikSections->count()}
-		<section class="vestnik_services" data-watermark="{translate|escape key="plugins.themes.vestnik.scope"}" aria-labelledby="vestnikScopeTitle">
+		<section class="vestnik_services" aria-labelledby="vestnikScopeTitle">
 			<div class="vestnik_services__head">
 				<div>
 					<h2 id="vestnikScopeTitle">{capture assign="scopeTitle"}{translate key="plugins.themes.vestnik.scope"}{/capture}{$scopeTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
@@ -322,9 +320,8 @@
 
 	{* «Как опубликоваться»: четыре шага с правилами, которые сайт и правда
 	   проверяет (модуль vestnikRules), и ближайший срок подачи по графику. *}
-	<section class="vestnik_publish" data-watermark="{translate|escape key="plugins.themes.vestnik.publish.title"}" aria-labelledby="vestnikPublishTitle">
+	<section class="vestnik_publish" aria-labelledby="vestnikPublishTitle">
 		<div class="vestnik_publish__head">
-			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.action.submit"}</p>
 			<h2 id="vestnikPublishTitle">{capture assign="pubTitle"}{translate key="plugins.themes.vestnik.publish.title"}{/capture}{$pubTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
 			{if $vestnikDeadline}
 				<p class="vestnik_publish__deadline">{translate key="plugins.themes.vestnik.publish.deadline" number=$vestnikDeadline.number year=$vestnikDeadline.year deadline=$vestnikDeadline.deadline out=$vestnikDeadline.out}</p>
