@@ -1139,3 +1139,12 @@ msgstr "Готовы опубликовать <span>своё исследова�
 
 msgid "plugins.themes.vestnik.header.brand"
 msgstr "Вестник Восточно-Казахстанского университета им. Сарсена Аманжолова"
+
+msgid "plugins.themes.vestnik.authorsBox.title"
+msgstr "Авторам"
+
+msgid "plugins.themes.vestnik.authorsBox.review"
+msgstr "Рецензирование"
+
+msgid "plugins.themes.vestnik.authorsBox.ethics"
+msgstr "Публикационная этика"

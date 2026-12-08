@@ -1139,3 +1139,12 @@ msgstr "Ready to publish <span>your research</span>?"
 
 msgid "plugins.themes.vestnik.header.brand"
 msgstr "Bulletin of Sarsen Amanzholov East Kazakhstan University"
+
+msgid "plugins.themes.vestnik.authorsBox.title"
+msgstr "For authors"
+
+msgid "plugins.themes.vestnik.authorsBox.review"
+msgstr "Peer review"
+
+msgid "plugins.themes.vestnik.authorsBox.ethics"
+msgstr "Publication ethics"

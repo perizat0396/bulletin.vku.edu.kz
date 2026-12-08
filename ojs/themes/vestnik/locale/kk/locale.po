@@ -1171,3 +1171,12 @@ msgstr "<span>Зерттеуіңізді</span> жариялауға дайын�
 
 msgid "plugins.themes.vestnik.header.brand"
 msgstr "Сәрсен Аманжолов атындағы Шығыс Қазақстан университетінің Хабаршысы"
+
+msgid "plugins.themes.vestnik.authorsBox.title"
+msgstr "Авторларға"
+
+msgid "plugins.themes.vestnik.authorsBox.review"
+msgstr "Рецензиялау"
+
+msgid "plugins.themes.vestnik.authorsBox.ethics"
+msgstr "Жарияланым этикасы"

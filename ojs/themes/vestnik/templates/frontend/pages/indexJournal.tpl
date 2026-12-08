@@ -106,7 +106,7 @@
 
 	{* Тематика и разделы карточками, как «Our Services» в макете. *}
 	{if $vestnikSections && $vestnikSections->count()}
-		<section class="vestnik_services" data-watermark="{translate|escape key="plugins.themes.vestnik.scope"}" aria-labelledby="vestnikScopeTitle">
+		<section class="vestnik_services" aria-labelledby="vestnikScopeTitle">
 			<div class="vestnik_services__head">
 				<div>
 					<h2 id="vestnikScopeTitle">{capture assign="scopeTitle"}{translate key="plugins.themes.vestnik.scope"}{/capture}{$scopeTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
@@ -118,20 +118,23 @@
 					<li class="vestnik_card">
 						<span class="vestnik_card__icon" aria-hidden="true">{$smarty.foreach.sec.iteration|string_format:"%02d"}</span>
 						<h3>{$section->getLocalizedTitle()|escape}</h3>
-						<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a>
 					</li>
 				{/foreach}
 			</ul>
 		</section>
 	{/if}
 
-	<div class="vestnik_journal_layout">
+	{* Паспорт журнала и рядом то, что нужно авторам: правила, подача, этика. *}
+	<div class="vestnik_passport_row">
+		{include file="frontend/components/journalProfile.tpl"}
+		{include file="frontend/components/vestnikAuthorsBox.tpl"}
+	</div>
+
+	<div class="vestnik_journal_layout vestnik_journal_layout--wide">
 		<div class="vestnik_journal_body">
 			{if $highlights->count()}
 				{include file="frontend/components/highlights.tpl" highlights=$highlights}
 			{/if}
-
-			{include file="frontend/components/journalProfile.tpl"}
 
 			{include file="frontend/objects/announcements_list.tpl" numAnnouncements=$numAnnouncementsHomepage}
 
@@ -201,10 +204,6 @@
 			{/if}
 		</div>
 
-		{* Боковая колонка: страницы о журнале и самые читаемые статьи. *}
-		<aside class="vestnik_journal_aside" aria-label="{translate|escape key="plugins.themes.vestnik.aside.title"}">
-			{include file="frontend/components/vestnikAside.tpl"}
-		</aside>
 	</div>
 
 	{if $vestnikStats && $vestnikStats.articles}
