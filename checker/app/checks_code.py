@@ -90,7 +90,7 @@ def run(doc: ParsedDoc, ruleset: RuleSet, meta: CheckRequestMeta) -> list[Findin
     odd_sizes = sorted(s for s in doc.font_sizes_pt if s not in ALLOWED_SIZES)
     if odd_sizes or (doc.font_sizes_pt and 12.0 not in doc.font_sizes_pt):
         add("font.size", ", ".join(f"{s:g}" for s in sorted(doc.font_sizes_pt)))
-    wrong = [f"{k} {doc.margins_cm[k]:g} (нужно {v:g})" for k, v in MARGINS.items() if abs(doc.margins_cm[k] - v) > 0.1]
+    wrong = [f"{k} {doc.margins_cm[k]:g} (нужно {v:g})" for k, v in MARGINS.items() if k in doc.margins_cm and abs(doc.margins_cm[k] - v) > 0.1]
     if wrong:
         add("margins", "; ".join(wrong))
     if any(abs(v - 1.0) > 0.05 for v in doc.line_spacing_values):

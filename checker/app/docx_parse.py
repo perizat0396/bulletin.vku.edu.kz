@@ -183,13 +183,15 @@ def parse(path: Path) -> ParsedDoc:
     full_text = "\n".join(p.text for p in paragraphs)
     if tables_text:
         full_text += "\n" + "\n".join(tables_text)
-    sec = doc.sections[0]
-    margins = {
-        "top": round(sec.top_margin.cm, 2),
-        "bottom": round(sec.bottom_margin.cm, 2),
-        "left": round(sec.left_margin.cm, 2),
-        "right": round(sec.right_margin.cm, 2),
-    }
+    # Некоторые конвертеры не пишут раздел страницы (w:sectPr) или поля в нём:
+    # тогда поля неизвестны, и проверка полей пропускается.
+    margins: dict[str, float] = {}
+    if len(doc.sections):
+        sec = doc.sections[0]
+        for side in ("top", "bottom", "left", "right"):
+            value = getattr(sec, f"{side}_margin")
+            if value is not None:
+                margins[side] = round(value.cm, 2)
     pages, estimated = _pages(path, full_text)
     return ParsedDoc(
         paragraphs=paragraphs,

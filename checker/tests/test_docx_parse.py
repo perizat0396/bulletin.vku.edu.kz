@@ -11,6 +11,22 @@ def test_reads_margins_font_size(make_docx):
     assert d.line_spacing_values == {1.0}
 
 
+def test_docx_without_page_settings_is_parsed(make_docx, tmp_path):
+    """Файл без раздела страницы (w:sectPr) - так сохраняют некоторые конвертеры: поля неизвестны, разбор не падает."""
+    import docx
+
+    path = make_docx(paragraphs=["Текст"])
+    document = docx.Document(str(path))
+    body = document.element.body
+    for sect in body.findall("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}sectPr"):
+        body.remove(sect)
+    bare = tmp_path / "bare.docx"
+    document.save(str(bare))
+    d = parse(bare)
+    assert d.margins_cm == {}
+    assert "Текст" in d.full_text
+
+
 def test_font_inherited_from_style_is_resolved(make_docx):
     d = parse(make_docx(paragraphs=["Текст"], font="Arial", size=14, font_on_style_only=True))
     assert d.fonts == {"Arial"}
