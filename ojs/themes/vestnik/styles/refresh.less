@@ -468,9 +468,8 @@ html { overflow-x: clip; }
 		background: #fff;
 		border-radius: @rf-radius;
 		box-shadow: @rf-shadow;
-		border-bottom: 3px solid transparent;
-		transition: border-color 0.2s, transform 0.2s;
-		&:hover { border-color: @rf-blue; transform: translateY(-3px); }
+		transition: box-shadow 0.2s, transform 0.2s;
+		&:hover { box-shadow: 0 0 0 2px @rf-blue, @rf-shadow; transform: translateY(-3px); }
 	}
 	b {
 		display: block;
