@@ -43,7 +43,7 @@
 			<p>{translate key="site.noJournals"}</p>
 		{else}
 			<ul class="vestnik_shelf2">
-				{foreach from=$journals item=journal}
+				{foreach from=$journals item=journal name=shelf}
 					{capture assign="url"}{url journal=$journal->getPath()}{/capture}
 					{* Строка серии без слова «Серия»: оно уже есть на обложке. *}
 					{assign var="seriesName" value=$journal->getLocalizedName()|regex_replace:'/^.*\.\s+/u':''}
@@ -51,28 +51,20 @@
 					{assign var="printIssn" value=$journal->getData('printIssn')}
 					{assign var="onlineIssn" value=$journal->getData('onlineIssn')}
 					{assign var="seriesData" value=$vestnikPortalSeries[$journal->getId()]}
-					<li class="vestnik_shelf2__item">
-						<a class="vestnik_shelf2__cover" href="{$url}" tabindex="-1" aria-hidden="true">
-							{include file="frontend/components/vestnikCover2.tpl" mini=true path=$journal->getPath() issn=$printIssn|default:$onlineIssn}
-						</a>
-						{* h3: тема по умолчанию прячет h2 в блоке .journals портала. *}
-						<h3 class="vestnik_shelf2__title">
-							<a href="{$url}" title="{$journal->getLocalizedName()|escape}">{$seriesShort|escape}</a>
-						</h3>
-						<dl class="vestnik_shelf2__meta">
-							{if $printIssn || $onlineIssn}
-								<div><dt>ISSN</dt><dd>{if $printIssn}{$printIssn|escape}{else}{$onlineIssn|escape}{/if}</dd></div>
-							{/if}
-							{if $seriesData.latest}
-								<div><dt>{translate key="plugins.themes.vestnik.site.lastIssue"}</dt><dd><a href="{$seriesData.latestUrl|escape}">{$seriesData.latest|escape}</a></dd></div>
-							{/if}
-							{if $seriesData.articles}
-								<div><dt>{translate key="plugins.themes.vestnik.site.facts.articles"}</dt><dd>{$seriesData.articles}</dd></div>
-							{/if}
-						</dl>
-						<p class="vestnik_shelf2__links">
-							<a href="{$url}">{translate key="plugins.themes.vestnik.site.open"}</a>
-						</p>
+					<li class="vcard">
+						<span class="vcard__cover" aria-hidden="true">
+							{include file="frontend/components/vestnikCover2.tpl" mini=true path=$journal->getPath()}
+						</span>
+						<div class="vcard__body">
+							<span class="vcard__num" aria-hidden="true">0{$smarty.foreach.shelf.iteration}</span>
+							{* h3: тема по умолчанию прячет h2 в блоке .journals портала. *}
+							<h3 class="vcard__title"><a href="{$url}" title="{$journal->getLocalizedName()|escape}">{$seriesShort|escape}</a></h3>
+							<p class="vcard__meta">
+								{if $printIssn || $onlineIssn}<span>ISSN {if $printIssn}{$printIssn|escape}{else}{$onlineIssn|escape}{/if}</span>{/if}
+								{if $seriesData.articles}<span>{translate key="plugins.themes.vestnik.site.facts.articles"}: {$seriesData.articles}</span>{/if}
+							</p>
+							<span class="vcard__go" aria-hidden="true">{translate key="plugins.themes.vestnik.site.open"}</span>
+						</div>
 					</li>
 				{/foreach}
 			</ul>
