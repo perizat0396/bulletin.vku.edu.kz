@@ -2068,3 +2068,13 @@ html body .pkp_structure_main { padding-left: 0 !important; padding-right: 0 !im
 html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8vw, 2.6rem)" !important; }
 .page_index_site.vestnik_portal2 .vestnik_portal2__series { margin-top: 4rem !important; }
 .vestnik_portal_hero .vestnik_hero__cover .vcov { box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+
+// Шапка одинакового размера везде: на главной портала нет меню серии, поэтому
+// правила «с меню» на ней не срабатывали. :is(..., #id) даёт ту же специфичность.
+@media (min-width: 992px) {
+	html .vh :is(.vh__main, #vhNoMenu) .vh__brandname { font-size: 0.9rem !important; max-width: 24rem !important; }
+}
+@media (min-width: 992px) and (max-width: 1299px) {
+	html .vh :is(.vh__main, #vhNoMenu) .vh__brandname { font-size: 0.7rem !important; max-width: 12.5rem !important; }
+	html .vh :is(.vh__main, #vhNoMenu) .vh__logo { width: 2.75rem !important; }
+}
