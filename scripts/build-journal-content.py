@@ -359,17 +359,17 @@ def make_workflow(journal):
 
 
 def main():
-    if len(JOURNALS) != 5 or {j["path"] for j in JOURNALS} != {"tfm", "nat", "pp", "sh", "el"}:
-        raise ValueError("Expected the five approved journals")
+    if not JOURNALS:
+        raise ValueError("No journals in the manifest")
     OUTPUT.mkdir(exist_ok=True)
     for journal in JOURNALS:
-        if len(journal["sections"]) != 6:
-            raise ValueError(f"Expected six sections for {journal['path']}")
+        if not journal["sections"]:
+            raise ValueError(f"No sections for {journal['path']}")
         for kind, data in (("pages", make_pages(journal)), ("workflow", make_workflow(journal))):
             (OUTPUT / f"{journal['path']}-{kind}.json").write_text(
                 json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
-    print("Generated content for five journals in", OUTPUT)
+    print(f"Generated content for {len(JOURNALS)} journals in", OUTPUT)
 
 
 if __name__ == "__main__":

@@ -16,7 +16,7 @@ class SeedMastheadTool extends CommandLineTool
         $jsonPath = $this->argv[0] ?? dirname(__FILE__) . '/journals.json';
         $dryRun = in_array('--dry-run', $this->argv, true);
         $rows = json_decode(file_get_contents($jsonPath), true, 512, JSON_THROW_ON_ERROR)['journals'];
-        if (count($rows) !== 5) {
+        if (!$rows) {
             throw new RuntimeException('Expected exactly five journals');
         }
 

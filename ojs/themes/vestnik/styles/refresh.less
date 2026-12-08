@@ -1491,3 +1491,11 @@ html[lang^="en"] .vestnik_ornament--journal::before {
 
 .vcov__small { font-size: 3.4cqw; gap: 1cqw; }
 .vcov__big { font-size: 21cqw; line-height: 0.86; }
+
+.vcov__univ { gap: 0.2cqw; b { font-size: 3cqw; line-height: 1.12; } }
+.vcov__logo { height: 10cqw; }
+
+// Три серии на витрине портала
+.vestnik_shelf2 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; max-width: 72rem; margin-inline: auto !important; }
+@media (max-width: 760px) { .vestnik_shelf2 { grid-template-columns: 1fr !important; } }
+.vestnik_shelf2__cover { width: 12rem; }

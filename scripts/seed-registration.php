@@ -21,9 +21,9 @@ class SeedRegistrationTool extends CommandLineTool
         $dryRun = in_array('--dry-run', $this->argv, true);
         $siteDao = DAORegistry::getDAO('SiteDAO');
         $site = $siteDao->getSite();
-        $journal = DAORegistry::getDAO('JournalDAO')->getByPath('tfm');
+        $journal = DAORegistry::getDAO('JournalDAO')->getByPath('nt');
         if (!$journal || !$journal->getData('supportEmail') || !$journal->getData('supportName')) {
-            throw new RuntimeException('Series tfm or its support email is missing');
+            throw new RuntimeException('Series nt or its support email is missing');
         }
 
         $changes = [];

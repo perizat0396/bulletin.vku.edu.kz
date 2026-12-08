@@ -39,14 +39,14 @@
 
 	{* О портале: веер обложек серий и краткий текст. *}
 	{if $journals|@count}
-	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.about"}" aria-labelledby="vestnikPortalAbout">
+	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.portal"}" aria-labelledby="vestnikPortalAbout">
 		<div class="vestnik_fan" aria-hidden="true">
-			{foreach from=$journals item=fj name=fan}{if $smarty.foreach.fan.index < 3}
-				{include file="frontend/components/vestnikCover2.tpl" mini=true path=$fj->getPath()}
-			{/if}{/foreach}
+			{foreach from=['nt','psh','el'] item=fp}
+				{include file="frontend/components/vestnikCover2.tpl" mini=true path=$fp}
+			{/foreach}
 		</div>
 		<div class="vestnik_about__text">
-			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
+			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.portal"}</p>
 			<h2 id="vestnikPortalAbout">{$siteTitle|escape}</h2>
 			<div class="vestnik_about__lead"><p>{translate key="plugins.themes.vestnik.home.portal.text"}</p></div>
 		</div>

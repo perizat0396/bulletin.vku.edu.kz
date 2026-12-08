@@ -43,8 +43,8 @@ class SeedJournalsTool extends CommandLineTool
         }
         $data = json_decode(file_get_contents($this->jsonPath), true, 512, JSON_THROW_ON_ERROR);
         $rows = $data['journals'] ?? [];
-        if (count($rows) !== 5) {
-            throw new RuntimeException('Ожидалось ровно пять журналов');
+        if (!$rows) {
+            throw new RuntimeException('В манифесте нет журналов');
         }
 
         $locales = ['ru', 'kk', 'en'];
@@ -76,8 +76,8 @@ class SeedJournalsTool extends CommandLineTool
             }
             $paths[$path] = true;
             $codes[$code] = true;
-            if (array_keys($row['name'] ?? []) !== $locales || count($row['sections'] ?? []) !== 6) {
-                throw new RuntimeException("У журнала {$path} нужны названия на ru/kk/en и шесть разделов");
+            if (array_keys($row['name'] ?? []) !== $locales || count($row['sections'] ?? []) < 1) {
+                throw new RuntimeException("У журнала {$path} нужны названия на ru/kk/en и хотя бы один раздел");
             }
             foreach ($row['sections'] as $section) {
                 $abbrev = $section['abbrev'] ?? '';
@@ -108,14 +108,14 @@ class SeedJournalsTool extends CommandLineTool
                 }
             }
         }
-        if (count($sectionCodes) !== 30) {
-            throw new RuntimeException('Ожидалось 30 уникальных разделов');
+        if (count($sectionCodes) !== array_sum(array_map(fn ($r) => count($r['sections']), $rows))) {
+            throw new RuntimeException('Коды разделов повторяются');
         }
 
         foreach ($rows as $row) {
             $journal = $dao->getByPath($row['path']);
             if ($this->dryRun) {
-                echo ($journal ? 'Уже есть' : 'Будет создан') . " {$row['path']}: {$row['name']['ru']}, разделов 6\n";
+                echo ($journal ? 'Уже есть' : 'Будет создан') . " {$row['path']}: {$row['name']['ru']}, разделов " . count($row['sections']) . "\n";
                 continue;
             }
             if (!$journal) {
@@ -134,8 +134,9 @@ class SeedJournalsTool extends CommandLineTool
         }
         if ($this->retireLegacy) {
             $this->retireLegacy($dao, $service, $request, $rows);
+            $this->retireSeries($dao, $service, $request, $data['retiredPaths'] ?? []);
         }
-        echo $this->dryRun ? "Проверка завершена, база не менялась\n" : "Пять журналов и 30 разделов готовы\n";
+        echo $this->dryRun ? "Проверка завершена, база не менялась\n" : count($rows) . " журн. и " . count($sectionCodes) . " разделов готовы\n";
     }
 
     protected function journalData(array $row): array
@@ -236,7 +237,7 @@ class SeedJournalsTool extends CommandLineTool
             if ($active !== $expected || $inactive !== 1) {
                 throw new RuntimeException("Разделы журнала {$row['path']} не совпадают с манифестом");
             }
-            echo "Проверено {$row['path']}: 3 языка, 6 активных разделов, стандартный раздел скрыт\n";
+            echo "Проверено {$row['path']}: 3 языка, " . count($expected) . " активных разделов, стандартный раздел скрыт\n";
         }
     }
 
@@ -250,8 +251,8 @@ class SeedJournalsTool extends CommandLineTool
                     $active++;
                 }
             }
-            if ($active !== 6) {
-                throw new RuntimeException("У журнала {$row['path']} {$active} активных разделов вместо шести");
+            if ($active !== count($row['sections'])) {
+                throw new RuntimeException("У журнала {$row['path']} {$active} активных разделов вместо " . count($row['sections']));
             }
         }
         $legacy = $dao->getByPath('vestnik');
@@ -266,6 +267,20 @@ class SeedJournalsTool extends CommandLineTool
         }
         $service->edit($legacy, ['enabled' => false], $request);
         echo "Исходный /vestnik скрыт, его данные сохранены\n";
+    }
+
+    // Старые серии после объединения: журнал выключается, материалы и выпуски остаются в базе.
+    protected function retireSeries($dao, $service, $request, array $paths): void
+    {
+        foreach ($paths as $path) {
+            $journal = $dao->getByPath($path);
+            if (!$journal || !$journal->getData('enabled')) {
+                echo "Серия /{$path} уже скрыта или отсутствует\n";
+                continue;
+            }
+            $service->edit($journal, ['enabled' => false], $request);
+            echo "Серия /{$path} скрыта, её данные сохранены\n";
+        }
     }
 }
 

@@ -1127,3 +1127,6 @@ msgstr "The journal is published by Sarsen Amanzholov East Kazakhstan University
 
 msgid "plugins.themes.vestnik.home.portal.text"
 msgstr "Three research series of a single publication: natural and technical; psychological, pedagogical and social; economic and legal sciences. One set of rules, open access and peer review for every article."
+
+msgid "plugins.themes.vestnik.home.portal"
+msgstr "About the portal"

@@ -18,7 +18,7 @@ class SeedNavigationTool extends CommandLineTool
         $jsonPath = $this->argv[0] ?? dirname(__FILE__) . '/journals.json';
         $dryRun = in_array('--dry-run', $this->argv, true);
         $rows = json_decode(file_get_contents($jsonPath), true, 512, JSON_THROW_ON_ERROR)['journals'];
-        if (count($rows) !== 5 || !is_dir(dirname(__FILE__) . '/../plugins/themes/vestnik')) {
+        if (!$rows || !is_dir(dirname(__FILE__) . '/../plugins/themes/vestnik')) {
             throw new RuntimeException('Expected five journals and the vestnik theme');
         }
         $journalDao = DAORegistry::getDAO('JournalDAO');
