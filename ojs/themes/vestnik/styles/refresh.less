@@ -1715,34 +1715,6 @@ html .vh__main .vh__title { max-width: none !important; }
 html .vh .vh__logo { width: 3.75rem !important; }
 @media (max-width: 991px) { html .vh .vh__logo { width: 2.9rem !important; } }
 
-// Общая обложка: иллюстрация рисуется линией, потом проступает заливка
-.vcov__draw { position: absolute; left: 36cqw; top: 36cqw; width: 58cqw; }
-.vdraw { display: block; width: 100%; height: auto; overflow: visible; }
-.vdraw path {
-	stroke: #4b4a8c;
-	stroke-width: 2.2;
-	stroke-dasharray: 1;
-	stroke-dashoffset: 1;
-	fill: transparent;
-	animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards;
-	&.thin { stroke: #8a87b8; stroke-width: 1.6; }
-	&.spark { stroke: #b2a6f2; }
-	&.fillable { animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards, vdraw-fill 1.2s ease 3.6s forwards; }
-	&.liquid { stroke: #6b52d9; }
-	&.node { stroke: #6b52d9; animation: vdraw-line 0.6s ease var(--d, 0s) forwards, vdraw-node 1s ease 3.4s forwards; }
-}
-@keyframes vdraw-line { to { stroke-dashoffset: 0; } }
-@keyframes vdraw-fill { to { fill: rgba(139, 124, 232, 0.18); } }
-@keyframes vdraw-node { to { fill: #b9a6ff; } }
-.vdraw path.liquid { animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards, vdraw-liquid 1.2s ease 3.6s forwards; }
-@keyframes vdraw-liquid { to { fill: rgba(107, 82, 217, 0.45); } }
-@media (prefers-reduced-motion: reduce) {
-	.vdraw path, .vdraw path.fillable, .vdraw path.node, .vdraw path.liquid { animation: none; stroke-dashoffset: 0; }
-	.vdraw path.fillable { fill: rgba(139, 124, 232, 0.18); }
-	.vdraw path.liquid { fill: rgba(107, 82, 217, 0.45); }
-	.vdraw path.node { fill: #b9a6ff; }
-}
-
 // Верхняя строка: выпадающие списки поверх всего
 .vh__top { overflow: visible !important; position: relative; z-index: 60; }
 .vh__top .vh__wrap { overflow: visible; }
@@ -1759,3 +1731,26 @@ html .vh .vh__logo { width: 3.75rem !important; }
 .vh__main .vh__user--bar + .vh__cta--bar { margin-left: 0.5rem; }
 .vh__main:has(#navigationPrimary li) .vh__user--bar { margin-left: 0; }
 @media (max-width: 991px) { .vh__main .vh__user--bar { display: none !important; } }
+
+// Общая обложка: иллюстрация «прорисовывается» — сначала карандашный набросок, потом цвет
+.vcov__art { position: absolute; left: 27cqw; top: 58cqw; width: 66cqw; mix-blend-mode: multiply; }
+.vcov__art img {
+	display: block; width: 100%; height: auto;
+	-webkit-mask-image: linear-gradient(100deg, #000 40%, transparent 60%);
+	mask-image: linear-gradient(100deg, #000 40%, transparent 60%);
+	-webkit-mask-size: 260% 100%; mask-size: 260% 100%;
+	-webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+	-webkit-mask-position: 100% 0; mask-position: 100% 0;
+	filter: grayscale(1) contrast(1.6) brightness(1.15);
+	animation: vart-draw 2.4s cubic-bezier(.45, 0, .2, 1) 0.3s forwards, vart-color 1.4s ease 2.5s forwards;
+}
+@keyframes vart-draw { to { -webkit-mask-position: 0 0; mask-position: 0 0; } }
+@keyframes vart-color { to { filter: none; } }
+@media (prefers-reduced-motion: reduce) {
+	.vcov__art img { animation: none; -webkit-mask-image: none; mask-image: none; filter: none; }
+}
+
+// Шапка и блок «о портале» на одной ширине, по центру
+.vh__wrap { max-width: 1280px !important; }
+.vestnik_about--portal { max-width: 1280px; margin-left: auto !important; margin-right: auto !important; }
+.vestnik_about--portal .vestnik_about__lead { max-width: 34rem; font-size: 1.05rem; }

@@ -21,7 +21,6 @@
 		<div class="vestnik_about__text">
 			<h1 id="vestnikPortalTitle">{$siteTitle|escape}</h1>
 			<div class="vestnik_about__lead">
-				{if $about}{$about}{/if}
 				<p>{translate key="plugins.themes.vestnik.home.portal.text"}</p>
 			</div>
 			{if $vestnikPortalFacts}
