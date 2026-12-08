@@ -2018,3 +2018,14 @@ html .vestnik_journal .vestnik_hero::after { left: auto !important; right: ~"cal
 .vestnik_authors_box__foot { margin-top: auto; padding-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .vestnik_authors_box .vestnik_authors_box__deadline { margin: 0; }
 .vestnik_authors_box .vestnik_authors_box__cta { margin: 0 !important; padding: 0.6rem 1rem; font-size: 0.84rem; white-space: nowrap; align-self: center; }
+
+// Наведение в шапке - цвет герба (#4b4a8c): название издания и меню
+@vh-logo: #4b4a8c;
+html body .vh .vh__brand:hover .vh__brandname, html body .vh .vh__brand:focus .vh__brandname { color: @vh-logo !important; }
+html body .vh .vh__brand:hover { color: @vh-logo !important; }
+html body .vh #navigationPrimary > li > a:hover, html body .vh #navigationPrimary > li > a:focus,
+html body .vh .vh__main .pkp_navigation_primary > li.show > a,
+html body .vh .vh__main .pkp_navigation_primary > li:hover > a,
+html body .vh .vh__main .pkp_navigation_primary > li:focus-within > a { color: @vh-logo !important; }
+html .vh__main .pkp_navigation_primary > li > a { background-image: linear-gradient(@vh-logo, @vh-logo) !important; }
+html .vh .vh__nav #navigationPrimary > li > ul a:hover, html .vh .vh__nav #navigationPrimary > li > ul a:focus { background: rgba(75, 74, 140, 0.08) !important; color: @vh-logo !important; }
