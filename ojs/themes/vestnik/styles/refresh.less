@@ -1823,7 +1823,7 @@ html .vh .vh__top .vh__tools { padding-left: 1.9rem; }
 	html .vh .vh__main .vh__brand { flex: none; }
 }
 @media (min-width: 992px) and (max-width: 1299px) {
-	html .vh .vh__main .vh__brandname, html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { font-size: 0.74rem !important; max-width: 15rem !important; }
+	// (размер названия в шапке задан ниже: одинаковый на всех ширинах)
 	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.8rem !important; padding: 0.6rem 0.45rem !important; }
 }
 // Кнопка «Отправить статью» в верхней строке, компактная
@@ -1852,18 +1852,14 @@ html .vestnik_journal .vestnik_glass {
 }
 @media (max-width: 899px) { html .vestnik_journal .vestnik_hero { grid-template-columns: 1fr !important; } }
 @media (min-width: 992px) and (max-width: 1299px) {
-	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { font-size: 0.7rem !important; max-width: 12.5rem !important; }
-	html .vh .vh__main:has(#navigationPrimary li) .vh__logo { width: 2.75rem !important; }
 	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.76rem !important; padding: 0.6rem 0.34rem !important; }
 	html .vh .vh__main .vh__wrap { gap: 0.5rem; }
 }
 @media (min-width: 992px) and (max-width: 1299px) {
 	html .vh .vh__main .pkp_navigation_primary > li > a { padding: 0.6rem 0.28rem !important; }
-	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 11.5rem !important; }
 }
 @media (min-width: 992px) and (max-width: 1299px) {
 	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.72rem !important; }
-	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 12.5rem !important; }
 }
 html .vh .vh__main .vh__series { display: none !important; }
 
@@ -2069,17 +2065,31 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 .page_index_site.vestnik_portal2 .vestnik_portal2__series { margin-top: 4rem !important; }
 .vestnik_portal_hero .vestnik_hero__cover .vcov { box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
 
-// Шапка одинакового размера везде: на главной портала нет меню серии, поэтому
-// правила «с меню» на ней не срабатывали. :is(..., #id) даёт ту же специфичность.
+// Шапка одинакового размера везде и при любой ширине экрана: герб и название
+// всегда полного размера (как у серии на широком экране), сжимается только меню.
 @media (min-width: 992px) {
-	html .vh :is(.vh__main, #vhNoMenu) .vh__brandname { font-size: 0.9rem !important; max-width: 24rem !important; }
+	html body .vh :is(.vh__main, #vhNoMenu) .vh__brandname.vh__brandname { font-size: 0.9rem !important; max-width: 24rem !important; }
+	html body .vh :is(.vh__main, #vhNoMenu) .vh__logo.vh__logo { width: 3.75rem !important; }
 }
 @media (min-width: 992px) and (max-width: 1299px) {
-	html .vh :is(.vh__main, #vhNoMenu) .vh__brandname { font-size: 0.7rem !important; max-width: 12.5rem !important; }
-	html .vh :is(.vh__main, #vhNoMenu) .vh__logo { width: 2.75rem !important; }
+	html .vh .vh__main .vh__nav { min-width: 0; }
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.74rem !important; padding: 0.6rem 0.3rem !important; }
+}
+@media (min-width: 992px) and (max-width: 1179px) {
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.68rem !important; padding: 0.6rem 0.2rem !important; }
+}
+// Пустая декоративная полоса перед меню отнимала ~116px ширины
+@media (min-width: 992px) {
+	html body .vh .vh__main .vh__nav::before { display: none !important; content: none !important; }
+	html body .vh .vh__main .vh__nav #navigationPrimary { max-width: none !important; }
 }
 
 // Главная портала: синий блок вплотную к шапке, как у серии (без отступа 2.25rem)
 @media (min-width: 992px) {
 	.pkp_structure_main:first-child:last-child:has(> .vestnik_portal2) { margin-top: 0; }
+}
+// Узкие ноутбуки (992–1079): шрифт и герб те же, название переносится в 3 строки,
+// чтобы рядом поместилось меню
+@media (min-width: 992px) and (max-width: 1079px) {
+	html body .vh :is(.vh__main, #vhNoMenu) .vh__brandname.vh__brandname { max-width: 16rem !important; }
 }
