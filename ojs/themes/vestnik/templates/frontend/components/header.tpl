@@ -111,6 +111,9 @@
 						</div>
 					</div>
 
+						<div class="vh__user vh__user--bar">
+							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
+						</div>
 					</div>
 				</div>
 			</div>
@@ -146,9 +149,6 @@
 						</div>
 					</nav>
 
-						<div class="vh__user vh__user--bar">
-							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
-						</div>
 					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 					<button class="vh__burger" type="button" aria-expanded="false" aria-controls="vestnikSiteNav">
 						<span class="vh__burger_lines" aria-hidden="true"></span>

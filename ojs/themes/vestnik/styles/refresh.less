@@ -1758,3 +1758,53 @@ html .vh .vh__logo { width: 3.75rem !important; }
 // Подпись внизу обложки крупнее и темнее
 .vcov .vcov__note { top: auto; bottom: 7cqw; font-size: 2.6cqw; font-weight: 600; line-height: 1.35; color: #3b3a6e; }
 .vcov--all .vcov__note { font-size: 3.1cqw; gap: 1.2cqw; svg { width: 6cqw; } }
+
+// ============================================================================
+// Одна шапка для портала и серий: меню серии - отдельной строкой под гербом
+@media (min-width: 992px) {
+	html .vh .vh__main .vh__wrap { flex-wrap: wrap; row-gap: 0; }
+	html .vh .vh__main .vh__brandname { font-size: 0.9rem !important; max-width: 24rem !important; white-space: normal !important; line-height: 1.25 !important; }
+	html .vh .vh__main .vh__series { display: none !important; }
+	html .vh .vh__main .vh__user--bar { display: block !important; margin-left: auto !important; }
+	html .vh .vh__main .vh__cta--bar { display: inline-flex !important; margin-left: 0.5rem; }
+	html .vh .vh__main .vh__user--bar .pkp_navigation_user > li:first-child { display: block; }
+	html .vh .vh__main .vh__nav:has(#navigationPrimary li) {
+		order: 10; flex: 1 0 100% !important; margin: 0 !important; justify-content: flex-start !important;
+		position: relative; min-height: 3rem; align-items: center;
+		&::before { content: ""; position: absolute; top: 0; left: -100vmax; right: -100vmax; border-top: 1px solid @rf-line; }
+	}
+	html .vh .vh__main .vh__nav:not(:has(#navigationPrimary li)) { display: none; }
+	html .vh .vh__main .pkp_navigation_primary > li > a { font-size: 0.88rem !important; padding: 0.75rem 0.8rem !important; }
+	html .vh .vh__main .pkp_navigation_primary > li:first-child > a { padding-left: 0 !important; }
+}
+
+// Страницы серий: всё компактнее, та же ширина, что у шапки
+.page_index_journal.vestnik_journal { max-width: 1280px; margin-inline: auto; }
+html .vestnik_journal {
+	.vestnik_hero { padding: ~"clamp(1.75rem, 3.5vw, 3rem)" !important; }
+	.vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8vw, 2.6rem)" !important; line-height: 1.12 !important; }
+	.vestnik_hero p { font-size: 1rem !important; }
+	.vestnik_glass b { font-size: 1.2rem !important; }
+	h2, h2 span { font-size: ~"clamp(1.35rem, 1.9vw, 1.75rem)" !important; line-height: 1.2 !important; }
+	.vestnik_about__stats b { font-size: 1.5rem !important; }
+	.vestnik_about__sign b { font-size: 1.1rem !important; }
+	p, li { font-size: 0.95rem; }
+}
+
+// Регистрация и вход - в верхней синей строке, плашка растягивается под них
+html .vh .vh__top .vh__user--bar { display: block !important; margin: 0 0 0 0.25rem !important; }
+html .vh .vh__top .vh__user--bar .pkp_navigation_user { display: flex; gap: 0.1rem; margin: 0; padding: 0; }
+html .vh .vh__top .vh__user--bar .pkp_navigation_user > li { display: block !important; }
+html .vh .vh__top .vh__user--bar .pkp_navigation_user > li > a {
+	color: #fff !important; font-size: 0.82rem; font-weight: 600; padding: 0.3rem 0.6rem !important; border-radius: 999px; background: none !important; white-space: nowrap;
+	&:hover { background: rgba(255, 255, 255, 0.16) !important; }
+}
+html .vh .vh__main .vh__cta--bar { margin-left: auto !important; }
+@media (max-width: 991px) { html .vh .vh__top .vh__user--bar { display: none !important; } }
+@media (min-width: 992px) {
+	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { font-size: 0.9rem !important; max-width: 24rem !important; }
+}
+@media (min-width: 992px) {
+	html .vh .vh__main:has(#navigationPrimary li) .vh__cta--bar, html .vh .vh__main .vh__cta--bar { display: inline-flex !important; margin-left: auto !important; }
+}
+html .vh .vh__top .vh__tools { padding-left: 1.9rem; }
