@@ -2209,3 +2209,23 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 	html body .vh .vh__main .vh__brand { position: relative; z-index: 92; }
 	html body .vh .vh__main .vh__nav { top: 7.3rem !important; }
 }
+
+// Телефон: пункты меню и подменю с выделением при наведении/нажатии, как на ПК
+@media (max-width: 991px) {
+	html body .vh #navigationPrimary > li > a { border-radius: 8px; transition: background-color 0.15s, color 0.15s; }
+	html body .vh #navigationPrimary > li > a:hover, html body .vh #navigationPrimary > li > a:focus-visible, html body .vh #navigationPrimary > li > a:active,
+	html body .vh #navigationPrimary > li.is-open > a { background: #f1f1f8 !important; color: @vh-logo !important; }
+	html body .vh #navigationPrimary > li > ul {
+		width: 100% !important; max-width: none !important; min-width: 0 !important; box-sizing: border-box; margin: 0.25rem 0 0.6rem !important; padding: 0.3rem 0 !important;
+		box-shadow: none !important; border: 0 !important; border-radius: 10px !important; background: #f7f7fb !important;
+	}
+	html body .vh #navigationPrimary > li > ul a {
+		display: block !important; width: 100%; padding: 0.6rem 1rem !important; border-radius: 0 !important;
+		font-size: 0.9rem; color: @rf-ink !important; background: transparent !important; transition: background-color 0.15s, color 0.15s;
+	}
+	html body .vh #navigationPrimary > li > ul a:hover, html body .vh #navigationPrimary > li > ul a:focus-visible, html body .vh #navigationPrimary > li > ul a:active,
+	html body .vh #navigationPrimary > li > ul a[aria-current] { background: #e9e9f4 !important; color: @vh-logo !important; }
+}
+@media (max-width: 991px) {
+	html body .vh .vh__main .vh__nav #navigationPrimary.pkp_navigation_primary > li > ul { width: 100% !important; max-width: none !important; min-width: 0 !important; left: auto !important; right: auto !important; }
+}
