@@ -1106,3 +1106,6 @@ msgstr "выпуска в год"
 
 msgid "plugins.themes.vestnik.home.stat.languages"
 msgstr "языка публикации"
+
+msgid "plugins.themes.vestnik.passport.open"
+msgstr "Полный паспорт журнала"

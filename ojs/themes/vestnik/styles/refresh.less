@@ -814,3 +814,80 @@ html { overflow-x: clip; }
 }
 
 .vestnik_hero .vestnik_hero__link { color: #fff !important; }
+
+// ============================================================================
+// Боковое меню с отступами, паспорт сводкой и окном
+// ============================================================================
+.vestnik_aside_links {
+	padding: 1.25rem 1.5rem 1rem !important;
+	> h2 { margin: 0 0 0.5rem; }
+}
+
+.vestnik_passport_summary {
+	padding: 2rem;
+	border-radius: @rf-radius;
+	background: @rf-grey;
+}
+.vestnik_passport_summary__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-bottom: 1.5rem;
+	h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+	.vestnik_pill { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+}
+.vestnik_passport_summary__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+	gap: 1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	li {
+		padding: 1.1rem 1.25rem;
+		border-radius: 14px;
+		background: #fff;
+		box-shadow: @rf-shadow;
+	}
+	span { display: block; margin-bottom: 0.3rem; color: #5a6485; font-size: 0.85rem; }
+	b { display: block; font-weight: 600; line-height: 1.35; }
+}
+
+dialog.vestnik_passport_dialog {
+	width: min(56rem, calc(100vw - 2rem));
+	max-height: calc(100vh - 3rem);
+	padding: 2rem clamp(1.25rem, 3vw, 2.5rem);
+	border: 0;
+	border-radius: 20px;
+	background: #fff;
+	color: @rf-ink;
+	box-shadow: 0 30px 80px rgba(13, 20, 69, 0.35);
+	overflow: auto;
+	&::backdrop { background: rgba(13, 20, 69, 0.6); }
+	> h2 { margin-top: 0; padding-right: 3rem; font-size: 1.6rem; }
+}
+.vestnik_passport_dialog__close {
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+	margin: 0;
+	button {
+		width: 2.5rem;
+		height: 2.5rem;
+		border: 0;
+		border-radius: 50%;
+		background: @rf-grey;
+		color: @rf-ink;
+		font-size: 1.5rem;
+		line-height: 1;
+		cursor: pointer;
+		&:hover { background: @rf-blue; color: #fff; }
+	}
+}
+// Строки таблицы паспорта внутри окна: отступы с обеих сторон.
+.vestnik_passport_dialog .vestnik_passport__list {
+	dt, dd { padding: 0.65rem 0.5rem; }
+}
+.vestnik_passport_dialog .vestnik_passport__group { margin-top: 1.5rem; }

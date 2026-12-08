@@ -18,8 +18,27 @@
 			</a>
 		{/if}
 	</div>
+	{* На главной паспорт - краткая сводка и кнопка, полный паспорт в окне;
+	   на странице «О журнале» он остаётся на странице целиком. *}
+	{if !$vestnikOnAboutPage}
+		<div class="vestnik_passport_summary">
+			<div class="vestnik_passport_summary__head">
+				<h2>{translate key="plugins.themes.vestnik.passport"}</h2>
+				<button type="button" class="vestnik_pill" data-vestnik-open="vestnikPassportDialog">{translate key="plugins.themes.vestnik.passport.open"}</button>
+			</div>
+			<ul class="vestnik_passport_summary__grid">
+				<li><span>{translate key="plugins.themes.vestnik.passport.status"}</span><b>{if $currentContext->getEnabled()}{translate key="plugins.themes.vestnik.status.active"}{else}{translate key="plugins.themes.vestnik.status.archived"}{/if}</b></li>
+				<li><span>{translate key="plugins.themes.vestnik.passport.frequency"}</span><b>{translate key="plugins.themes.vestnik.passport.frequency.value"}</b></li>
+				<li><span>{translate key="plugins.themes.vestnik.passport.languages"}</span><b>{translate key="plugins.themes.vestnik.passport.languages.value"}</b></li>
+				{if $publisher}<li><span>{translate key="plugins.themes.vestnik.passport.founder"}</span><b>{$publisher|escape}</b></li>{/if}
+			</ul>
+		</div>
+		<dialog class="vestnik_profile__facts vestnik_passport_dialog" id="vestnikPassportDialog" aria-labelledby="vestnikPassportTitle">
+			<form method="dialog" class="vestnik_passport_dialog__close"><button type="submit" aria-label="{translate|escape key="common.close"}">&times;</button></form>
+	{else}
 	<div class="vestnik_profile__facts">
-		<h2>{translate key="plugins.themes.vestnik.passport"}</h2>
+	{/if}
+		<h2{if !$vestnikOnAboutPage} id="vestnikPassportTitle"{/if}>{translate key="plugins.themes.vestnik.passport"}</h2>
 
 		<h3 class="vestnik_passport__group">{translate key="plugins.themes.vestnik.passport.group.edition"}</h3>
 		<dl class="vestnik_passport__list">
@@ -106,7 +125,7 @@
 		<a class="vestnik_profile__more vestnik_profile__all" href="{url page="publication-details"}">
 			{translate key="plugins.themes.vestnik.passport.allDetails"} <span aria-hidden="true">→</span>
 		</a>
-	</div>
+	{if $vestnikOnAboutPage}</div>{else}</dialog>{/if}
 	{* «О журнале»: страницы политик и правил тем же списком
 	   «ссылка и строка пояснения», что на страницах «Читателям» и
 	   «Библиотекам». *}

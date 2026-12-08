@@ -1138,3 +1138,6 @@ msgstr "жылына нөмір"
 
 msgid "plugins.themes.vestnik.home.stat.languages"
 msgstr "жариялау тілі"
+
+msgid "plugins.themes.vestnik.passport.open"
+msgstr "Журналдың толық паспорты"

@@ -36,6 +36,16 @@
 
     function init() {
         apply();
+        document.addEventListener('click', function (e) {
+            var opener = e.target.closest('[data-vestnik-open]');
+            if (opener) {
+                var d = document.getElementById(opener.dataset.vestnikOpen);
+                if (d && d.showModal) d.showModal();
+                return;
+            }
+            // Клик по затемнению закрывает окно.
+            if (e.target.tagName === 'DIALOG' && e.target.classList.contains('vestnik_passport_dialog')) e.target.close();
+        });
         var lang = document.querySelector('[data-vestnik-lang]');
         if (lang) dropdown(lang, '.vestnik_lang__toggle', '.vestnik_lang__list');
         var box = document.querySelector('[data-vestnik-a11y]');

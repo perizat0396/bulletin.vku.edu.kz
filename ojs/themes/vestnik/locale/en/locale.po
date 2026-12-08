@@ -1106,3 +1106,6 @@ msgstr "issues a year"
 
 msgid "plugins.themes.vestnik.home.stat.languages"
 msgstr "publication languages"
+
+msgid "plugins.themes.vestnik.passport.open"
+msgstr "Full journal passport"
