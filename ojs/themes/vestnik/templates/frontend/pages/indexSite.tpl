@@ -10,48 +10,33 @@
 {include file="frontend/components/header.tpl"}
 
 <div class="page_index_site vestnik_site vestnik_portal2">
-	<section class="vestnik_portal2__hero" aria-labelledby="vestnikPortalTitle">
-		<div class="vestnik_portal2__intro">
-			<h1 id="vestnikPortalTitle" class="vestnik_portal2__title">{$siteTitle|escape}</h1>
-			{if $about}
-				<div class="vestnik_portal2__about">{$about}</div>
-			{/if}
-		</div>
-
-		{if $vestnikPortalFacts}
-			<dl class="vestnik_portal2__facts">
-				<div><dt>{translate key="plugins.themes.vestnik.site.facts.series"}</dt><dd>{$vestnikPortalFacts.series}</dd></div>
-				{if $vestnikPortalFacts.sections}<div><dt>{translate key="plugins.themes.vestnik.site.facts.sections"}</dt><dd>{$vestnikPortalFacts.sections}</dd></div>{/if}
-				{if $vestnikPortalFacts.articles}<div><dt>{translate key="plugins.themes.vestnik.site.facts.articles"}</dt><dd>{$vestnikPortalFacts.articles}</dd></div>{/if}
-			</dl>
-		{/if}
-	</section>
-
-	{* Полоса орнамента: мотив «қошқар мүйіз» (бараний рог), нарисован в
-	   стилях темы (styles/portal.less, @vestnik-ornament). *}
-	<div class="vestnik_ornament" aria-hidden="true"></div>
-
 	{if $highlights->count()}
 		{include file="frontend/components/highlights.tpl" highlights=$highlights}
 	{/if}
 
 	{include file="frontend/objects/announcements_list.tpl" numAnnouncements=$numAnnouncementsHomepage}
 
-	{* О портале: веер обложек серий и краткий текст. *}
-	{if $journals|@count}
-	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.portal"}" aria-labelledby="vestnikPortalAbout">
-		<div class="vestnik_fan" aria-hidden="true">
-			{foreach from=['nt','psh','el'] item=fp}
-				{include file="frontend/components/vestnikCover2.tpl" mini=true path=$fp}
-			{/foreach}
-		</div>
+	{* О портале: слева название, текст и числа, справа общая обложка с гербом. *}
+	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.portal"}" aria-labelledby="vestnikPortalTitle">
 		<div class="vestnik_about__text">
 			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.portal"}</p>
-			<h2 id="vestnikPortalAbout">{$siteTitle|escape}</h2>
-			<div class="vestnik_about__lead"><p>{translate key="plugins.themes.vestnik.home.portal.text"}</p></div>
+			<h1 id="vestnikPortalTitle">{$siteTitle|escape}</h1>
+			<div class="vestnik_about__lead">
+				{if $about}{$about}{/if}
+				<p>{translate key="plugins.themes.vestnik.home.portal.text"}</p>
+			</div>
+			{if $vestnikPortalFacts}
+				<ul class="vestnik_about__stats">
+					<li><b>{$vestnikPortalFacts.series}</b><span>{translate key="plugins.themes.vestnik.site.facts.series"}</span></li>
+					{if $vestnikPortalFacts.sections}<li><b>{$vestnikPortalFacts.sections}</b><span>{translate key="plugins.themes.vestnik.site.facts.sections"}</span></li>{/if}
+					{if $vestnikPortalFacts.articles}<li><b>{$vestnikPortalFacts.articles}</b><span>{translate key="plugins.themes.vestnik.site.facts.articles"}</span></li>{/if}
+				</ul>
+			{/if}
+		</div>
+		<div class="vestnik_about__cover" aria-hidden="true">
+			{include file="frontend/components/vestnikCover2.tpl" path="all"}
 		</div>
 	</section>
-	{/if}
 
 	<section class="vestnik_portal2__series journals" aria-label="{translate|escape key="plugins.themes.vestnik.footer.series"}">
 		{if !$journals|@count}

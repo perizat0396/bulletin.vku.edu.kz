@@ -1499,3 +1499,36 @@ html[lang^="en"] .vestnik_ornament--journal::before {
 .vestnik_shelf2 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; max-width: 72rem; margin-inline: auto !important; }
 @media (max-width: 760px) { .vestnik_shelf2 { grid-template-columns: 1fr !important; } }
 .vestnik_shelf2__cover { width: 12rem; }
+
+// Портал: текст слева, общая обложка справа
+.vestnik_about--portal {
+	grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr) !important;
+	margin-top: 2.5rem;
+	h1 { font-size: ~"clamp(1.9rem, 3.4vw, 3rem)"; line-height: 1.12; margin: 0 0 1.25rem; color: @rf-ink; }
+	.vestnik_about__lead { max-width: 38rem; }
+}
+.vestnik_about__cover { display: flex; justify-content: center; .vcov { width: ~"min(100%, 26rem)"; transform: rotate(2deg); box-shadow: 0 30px 70px rgba(34, 33, 90, 0.22), 0 0 0 1px #e8e7f3; } }
+@media (max-width: 899px) { .vestnik_about--portal .vestnik_about__cover { order: -1; } }
+
+// Герб на общей обложке: контур рисуется, затем заливается
+.vcov__emblem { position: absolute; left: 44cqw; top: 41cqw; width: 46cqw; }
+.vlogo { display: block; width: 100%; height: auto; overflow: visible; }
+.vlogo path {
+	fill: #4b4a8c;
+	fill-opacity: 0;
+	stroke: #6e6ba6;
+	stroke-width: 0.35;
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+	animation: vlogo-draw 2.6s ease-in-out 0.3s forwards, vlogo-fill 1s ease 2.4s forwards;
+}
+@keyframes vlogo-draw { to { stroke-dashoffset: 0; } }
+@keyframes vlogo-fill { to { fill-opacity: 1; stroke-opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+	.vlogo path { animation: none; stroke-dashoffset: 0; fill-opacity: 1; stroke-opacity: 0; }
+}
+.vestnik_about--portal .vestnik_about__stats { margin-top: 1.75rem; }
+@media (max-width: 899px) {
+	.vestnik_about--portal { grid-template-columns: 1fr !important; }
+	.vestnik_about__cover .vcov { width: 78%; }
+}
