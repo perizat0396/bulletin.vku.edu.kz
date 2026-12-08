@@ -2078,3 +2078,8 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 	html .vh :is(.vh__main, #vhNoMenu) .vh__brandname { font-size: 0.7rem !important; max-width: 12.5rem !important; }
 	html .vh :is(.vh__main, #vhNoMenu) .vh__logo { width: 2.75rem !important; }
 }
+
+// Главная портала: синий блок вплотную к шапке, как у серии (без отступа 2.25rem)
+@media (min-width: 992px) {
+	.pkp_structure_main:first-child:last-child:has(> .vestnik_portal2) { margin-top: 0; }
+}
