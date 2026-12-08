@@ -1126,3 +1126,15 @@ msgstr "Белгіленгенді дыбыстау"
 
 msgid "plugins.themes.vestnik.a11y.reset"
 msgstr "Баптауды тастау"
+
+msgid "plugins.themes.vestnik.home.about"
+msgstr "Журнал туралы"
+
+msgid "plugins.themes.vestnik.home.stat.since"
+msgstr "құрылған жылы"
+
+msgid "plugins.themes.vestnik.home.stat.frequency"
+msgstr "жылына нөмір"
+
+msgid "plugins.themes.vestnik.home.stat.languages"
+msgstr "жариялау тілі"

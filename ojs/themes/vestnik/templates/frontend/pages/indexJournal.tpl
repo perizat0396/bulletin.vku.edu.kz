@@ -20,6 +20,7 @@
 {capture assign="publisher"}{translate key="plugins.themes.vestnik.publisher"}{/capture}
 {assign var="doiPrefix" value=$currentContext->getData('doiPrefix')}
 
+{assign var="seriesImg" value="`$baseUrl`/plugins/themes/vestnik/assets/series/`$currentContext->getPath()`"}
 <div class="page_index_journal vestnik_journal">
 
 	{call_hook name="Templates::Index::journal"}
@@ -28,7 +29,7 @@
 	{if $issue}{assign var="issueCover" value=$issue->getLocalizedCoverImageUrl()}{/if}
 
 	{* Первый экран: название, описание и факты слева, обложка справа. *}
-	<header class="vestnik_hero">
+	<header class="vestnik_hero" style="--vh: url('{$seriesImg}/hero.jpg'), url('{$seriesImg}/hero.svg')">
 		<div class="vestnik_hero__text">
 			<a class="vestnik_hero__back" href="{url journal="index"}"><span class="fa fa-long-arrow-left" aria-hidden="true"></span> {translate key="plugins.themes.vestnik.action.allJournals"}</a>
 			<p class="vestnik_hero__kicker">{translate key="plugins.themes.vestnik.journal.kicker"}</p>
@@ -78,6 +79,59 @@
 	{* Полоса орнамента, как на первой странице портала: серия и портал -
 	   одно издание. *}
 	<div class="vestnik_ornament vestnik_ornament--journal" aria-hidden="true"></div>
+
+	{* О журнале: коллаж картинок по сферам серии (c1-c4.jpg или заглушки .svg),
+	   текст, три числа и подпись; как блок «About Us» в макете. *}
+	<section class="vestnik_about" data-watermark="{translate|escape key="plugins.themes.vestnik.home.about"}" aria-labelledby="vestnikAboutTitle">
+		<div class="vestnik_about__collage" aria-hidden="true">
+			<span class="vestnik_about__pic vestnik_about__pic--1" style="--img: url('{$seriesImg}/c1.jpg'), url('{$seriesImg}/c1.svg')"></span>
+			<span class="vestnik_about__pic vestnik_about__pic--2" style="--img: url('{$seriesImg}/c2.jpg'), url('{$seriesImg}/c2.svg')"></span>
+			<span class="vestnik_about__pic vestnik_about__pic--3" style="--img: url('{$seriesImg}/c3.jpg'), url('{$seriesImg}/c3.svg')"></span>
+			<span class="vestnik_about__pic vestnik_about__pic--4" style="--img: url('{$seriesImg}/c4.jpg'), url('{$seriesImg}/c4.svg')"></span>
+			<a class="vestnik_about__badge" tabindex="-1" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}"><span>→</span></a>
+		</div>
+		<div class="vestnik_about__text">
+			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
+			<h2 id="vestnikAboutTitle">{$vestnikTitle.brand|escape} <span>{$vestnikTitle.series|escape}</span></h2>
+			<div class="vestnik_about__lead">
+				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>{/if}
+			</div>
+			<ul class="vestnik_about__stats">
+				<li><b>1999</b><span>{translate key="plugins.themes.vestnik.home.stat.since"}</span></li>
+				<li><b>4</b><span>{translate key="plugins.themes.vestnik.home.stat.frequency"}</span></li>
+				<li><b>3</b><span>{translate key="plugins.themes.vestnik.home.stat.languages"}</span></li>
+			</ul>
+			<p class="vestnik_about__sign">
+				{if $vestnikFacts.editors|@count}
+					{assign var="chief" value=$vestnikFacts.editors|@reset}
+					<b>{$chief.names|escape}</b><span>{$chief.role|escape}</span>
+				{else}
+					<b>{$publisher|escape}</b>
+				{/if}
+			</p>
+		</div>
+	</section>
+
+	{* Тематика и разделы карточками, как «Our Services» в макете. *}
+	{if $vestnikSections && $vestnikSections->count()}
+		<section class="vestnik_services" data-watermark="{translate|escape key="plugins.themes.vestnik.scope"}" aria-labelledby="vestnikScopeTitle">
+			<div class="vestnik_services__head">
+				<div>
+					<h2 id="vestnikScopeTitle">{capture assign="scopeTitle"}{translate key="plugins.themes.vestnik.scope"}{/capture}{$scopeTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
+				</div>
+				<a class="vestnik_pill" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about"}">{translate key="plugins.themes.vestnik.action.about"}</a>
+			</div>
+			<ul class="vestnik_services__grid">
+				{foreach from=$vestnikSections item=section name=sec}
+					<li class="vestnik_card">
+						<span class="vestnik_card__icon" aria-hidden="true">{$smarty.foreach.sec.iteration|string_format:"%02d"}</span>
+						<h3>{$section->getLocalizedTitle()|escape}</h3>
+						<a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a>
+					</li>
+				{/foreach}
+			</ul>
+		</section>
+	{/if}
 
 	<div class="vestnik_journal_layout">
 		<div class="vestnik_journal_body">
@@ -247,9 +301,10 @@
 
 	{* «Как опубликоваться»: четыре шага с правилами, которые сайт и правда
 	   проверяет (модуль vestnikRules), и ближайший срок подачи по графику. *}
-	<section class="vestnik_publish" aria-labelledby="vestnikPublishTitle">
+	<section class="vestnik_publish" data-watermark="{translate|escape key="plugins.themes.vestnik.publish.title"}" aria-labelledby="vestnikPublishTitle">
 		<div class="vestnik_publish__head">
-			<h2 id="vestnikPublishTitle">{translate key="plugins.themes.vestnik.publish.title"}</h2>
+			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.action.submit"}</p>
+			<h2 id="vestnikPublishTitle">{capture assign="pubTitle"}{translate key="plugins.themes.vestnik.publish.title"}{/capture}{$pubTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
 			{if $vestnikDeadline}
 				<p class="vestnik_publish__deadline">{translate key="plugins.themes.vestnik.publish.deadline" number=$vestnikDeadline.number year=$vestnikDeadline.year deadline=$vestnikDeadline.deadline out=$vestnikDeadline.out}</p>
 			{/if}

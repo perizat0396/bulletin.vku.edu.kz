@@ -609,3 +609,208 @@ html { overflow-x: clip; }
 	transition: transform 0.2s, border-color 0.2s;
 	&:hover { transform: translateY(-4px); border-color: @rf-blue; }
 }
+
+// ============================================================================
+// Главная по макету: фото в первом экране, «О журнале» с коллажем,
+// карточки разделов, водяные заголовки
+// ============================================================================
+.vestnik_eyebrow {
+	margin: 0 0 0.5rem;
+	color: @rf-ink;
+	font-weight: 500;
+	&::before { content: "// "; color: @rf-blue; font-weight: 700; }
+}
+.vestnik_pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.65rem 1.4rem;
+	border-radius: 999px;
+	background: @rf-blue;
+	color: #fff !important;
+	font-weight: 600;
+	text-decoration: none;
+	white-space: nowrap;
+	&:hover { background: @rf-blue-dark; }
+}
+// Заголовки с синей второй половиной.
+.vestnik_journal h2 span { color: @rf-blue; }
+.vestnik_journal h2::before { content: none !important; }
+
+// Водяной заголовок за разделом.
+.vestnik_about, .vestnik_services, .vestnik_publish {
+	position: relative;
+	isolation: isolate;
+	&::after {
+		content: attr(data-watermark);
+		position: absolute;
+		z-index: -1;
+		top: -0.4em;
+		left: 0;
+		right: 0;
+		overflow: hidden;
+		white-space: nowrap;
+		font-size: clamp(3rem, 9vw, 7rem);
+		font-weight: 800;
+		text-transform: uppercase;
+		line-height: 1;
+		color: rgba(59, 99, 242, 0.06);
+		pointer-events: none;
+	}
+}
+.vestnik_publish::after { text-align: center; }
+
+// ---- Первый экран с фото ------------------------------------------------------
+.vestnik_journal .vestnik_hero {
+	min-height: clamp(22rem, 48vw, 30rem);
+	display: flex;
+	align-items: center;
+	padding-block: 3rem;
+	background: @rf-navy !important;
+}
+.vestnik_journal .vestnik_hero::before {
+	background:
+		linear-gradient(90deg, rgba(13, 20, 69, 0.95) 0%, rgba(13, 20, 69, 0.7) 42%, rgba(13, 20, 69, 0) 85%),
+		var(--vh) center / cover no-repeat !important;
+}
+.vestnik_hero__text { max-width: 36rem; }
+.vestnik_hero .vestnik_cover,
+.vestnik_hero .vestnik_hero__image { display: none; }
+.vestnik_hero__facts { display: none; }
+.vestnik_hero__issn { opacity: 0.85; }
+
+// ---- О журнале ------------------------------------------------------------------
+.vestnik_journal .vestnik_about {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	gap: clamp(1.5rem, 5vw, 4rem);
+	align-items: center;
+	margin-top: 5rem;
+	padding-top: 1rem;
+	h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0 0 1rem; }
+}
+.vestnik_about__collage {
+	position: relative;
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	grid-template-rows: 1fr 0.85fr;
+	gap: 0.9rem;
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	max-width: 30rem;
+	margin: 0 auto;
+}
+.vestnik_about__pic {
+	display: block;
+	background: var(--img) center / cover no-repeat;
+	min-height: 0;
+	&--1 { border-radius: 30px 30px 8px 30px; box-shadow: -10px -10px 0 @rf-blue; }
+	&--2 { border-radius: 30px 30px 30px 8px; }
+	&--3 { border-radius: 30px 8px 30px 30px; }
+	&--4 { border-radius: 8px 30px 30px 30px; box-shadow: 10px 10px 0 @rf-navy; }
+}
+.vestnik_about__badge {
+	position: absolute;
+	left: 50%;
+	top: 53%;
+	transform: translate(-50%, -50%);
+	display: grid;
+	place-items: center;
+	width: 4.6rem;
+	height: 4.6rem;
+	border-radius: 50%;
+	background: @rf-blue;
+	color: #fff;
+	font-size: 1.6rem;
+	text-decoration: none;
+	box-shadow: 0 0 0 6px #fff;
+	transition: transform 0.2s;
+	&:hover { transform: translate(-50%, -50%) rotate(-45deg); }
+}
+.vestnik_about__lead { color: #4a5478; line-height: 1.7; p { margin: 0 0 0.8rem; } }
+.vestnik_about__stats {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0;
+	margin: 1.5rem 0;
+	padding: 0;
+	list-style: none;
+	li {
+		padding: 0 1.75rem;
+		&:first-child { padding-left: 0; }
+		& + li { border-left: 2px solid @rf-line; }
+	}
+	b { display: block; color: @rf-blue; font-size: 2rem; line-height: 1.1; font-weight: 700; }
+	span { color: #5a6485; font-size: 0.85rem; }
+}
+.vestnik_about__sign {
+	margin: 0;
+	b { display: block; font-family: "Brush Script MT", "Segoe Script", cursive; font-weight: 400; font-size: 1.8rem; color: @rf-ink; }
+	span { color: #5a6485; font-size: 0.9rem; }
+}
+
+// ---- Разделы карточками (серая полоса) -----------------------------------------
+.vestnik_journal .vestnik_services {
+	position: relative;
+	margin-top: 5rem;
+	padding: 4rem 0;
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0 -100vmax;
+		background: @rf-grey;
+		z-index: -2;
+	}
+	h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0; }
+}
+.vestnik_services__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+.vestnik_services__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	gap: 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.vestnik_card {
+	padding: 1.75rem;
+	border-radius: @rf-radius;
+	background: #fff;
+	box-shadow: @rf-shadow;
+	transition: transform 0.2s, box-shadow 0.2s;
+	&:hover { transform: translateY(-4px); box-shadow: 0 0 0 2px @rf-blue, @rf-shadow; }
+	h3 { margin: 1rem 0 0.9rem; font-size: 1.15rem; line-height: 1.35; }
+	a { color: @rf-blue; font-weight: 600; text-decoration: none; &:hover { text-decoration: underline; } }
+}
+.vestnik_card__icon {
+	display: grid;
+	place-items: center;
+	width: 3.6rem;
+	height: 3.6rem;
+	border-radius: 14px;
+	background: @rf-blue;
+	color: #fff;
+	font-size: 1.15rem;
+	font-weight: 700;
+}
+
+// В «Паспорте» на главной больше нет списка разделов (он в карточках выше).
+.vestnik_journal .vestnik_profile__intro { display: none; }
+.vestnik_journal .vestnik_profile { margin-top: 4rem; }
+
+@media (max-width: 767px) {
+	.vestnik_journal .vestnik_about { grid-template-columns: 1fr; }
+	.vestnik_journal .vestnik_hero::before {
+		background:
+			linear-gradient(180deg, rgba(13, 20, 69, 0.92) 0%, rgba(13, 20, 69, 0.8) 100%),
+			var(--vh) center / cover no-repeat !important;
+	}
+}
+
+.vestnik_hero .vestnik_hero__link { color: #fff !important; }

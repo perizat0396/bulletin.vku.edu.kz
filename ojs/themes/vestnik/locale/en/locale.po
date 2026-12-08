@@ -1094,3 +1094,15 @@ msgstr "Read selection aloud"
 
 msgid "plugins.themes.vestnik.a11y.reset"
 msgstr "Reset settings"
+
+msgid "plugins.themes.vestnik.home.about"
+msgstr "About the journal"
+
+msgid "plugins.themes.vestnik.home.stat.since"
+msgstr "year founded"
+
+msgid "plugins.themes.vestnik.home.stat.frequency"
+msgstr "issues a year"
+
+msgid "plugins.themes.vestnik.home.stat.languages"
+msgstr "publication languages"

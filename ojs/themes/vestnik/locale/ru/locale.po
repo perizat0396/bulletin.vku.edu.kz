@@ -1094,3 +1094,15 @@ msgstr "Озвучить выделенное"
 
 msgid "plugins.themes.vestnik.a11y.reset"
 msgstr "Сбросить настройки"
+
+msgid "plugins.themes.vestnik.home.about"
+msgstr "О журнале"
+
+msgid "plugins.themes.vestnik.home.stat.since"
+msgstr "год основания"
+
+msgid "plugins.themes.vestnik.home.stat.frequency"
+msgstr "выпуска в год"
+
+msgid "plugins.themes.vestnik.home.stat.languages"
+msgstr "языка публикации"
