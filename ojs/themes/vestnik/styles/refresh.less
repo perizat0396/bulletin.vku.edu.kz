@@ -2187,3 +2187,25 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 	html body .vh .vestnik_a11y__btn { font-size: 0.78rem !important; padding: 0.3rem 0.55rem !important; min-height: 0 !important; }
 	html body .vh .vestnik_a11y__row { gap: 0.35rem !important; }
 }
+
+// Телефон: шапка (с гербом и списками языков/доступности) поверх открытого меню
+@media (max-width: 991px) {
+	html body .vh .vh__top { position: relative; z-index: 96 !important; }
+	html body .vh .vh__main { position: relative; z-index: 95 !important; background: #fff; }
+	html body .vh .vh__main .vh__nav { padding-top: 1.75rem !important; }
+	// «Отправить статью» ниже входа и регистрации
+	html body .vh .vh__drawer_extra .vh__user--drawer { order: 1; }
+	html body .vh .vh__drawer_extra > .vh__cta { order: 2; margin-top: 0.5rem; }
+}
+// Узкие телефоны: карточки тематики и кнопка паспорта не выходят за свои блоки
+@media (max-width: 599px) {
+	html body .vestnik_services__grid { grid-template-columns: minmax(0, 1fr) !important; }
+	html body .vestnik_services__grid > li { min-width: 0 !important; }
+	html body .vestnik_passport_summary__head { flex-wrap: wrap; }
+	html body .vestnik_passport_summary__head .vestnik_pill { max-width: 100%; white-space: normal; font-size: 0.85rem !important; padding: 0.55rem 1rem !important; }
+}
+@media (max-width: 991px) {
+	// меню лежит внутри строки с гербом, поэтому герб поднимаем над ним отдельно
+	html body .vh .vh__main .vh__brand { position: relative; z-index: 92; }
+	html body .vh .vh__main .vh__nav { top: 7.3rem !important; }
+}
