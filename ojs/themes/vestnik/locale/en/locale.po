@@ -1126,4 +1126,4 @@ msgid "plugins.themes.vestnik.home.about.text"
 msgstr "The journal is published by Sarsen Amanzholov East Kazakhstan University, four issues a year. The series brings together authors, reviewers and readers around strong research in its field."
 
 msgid "plugins.themes.vestnik.home.portal.text"
-msgstr "Five research series of a single publication: technical and physical-mathematical, natural, psychological and pedagogical, social and humanities, economic and legal sciences. One set of rules, open access and peer review for every article."
+msgstr "Three research series of a single publication: natural and technical; psychological, pedagogical and social; economic and legal sciences. One set of rules, open access and peer review for every article."
