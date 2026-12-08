@@ -75,7 +75,7 @@ class OriginalityHandler extends Handler
                 'percent' => $submission->getData(VestnikRulesPlugin::ORIGINALITY_PERCENT),
                 'date' => $submission->getData(VestnikRulesPlugin::ORIGINALITY_DATE),
                 'precheckState' => (string) ($submission->getData(VestnikRulesPlugin::PRECHECK_STATE) ?: 'none'),
-                'precheckVerdict' => Precheck::report($submission)['verdict'] ?? '',
+                'precheckVerdict' => Precheck::effectiveVerdict($submission),
                 'precheckUrl' => $request->getDispatcher()->url($request, Application::ROUTE_PAGE, null, 'precheck', 'index', [$submission->getId()]),
                 'deadline' => $submission->getData(VestnikRulesPlugin::ORIGINALITY_STATUS) === VestnikRulesPlugin::STATUS_FAILED
                     && $submission->getData(VestnikRulesPlugin::ORIGINALITY_DATE)

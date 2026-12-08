@@ -64,12 +64,22 @@ def test_one_critical_gives_rework_with_draft_in_article_language(make_docx):
     assert rep.feedback_locale == "kk" and "Әдебиеттер тізімі" in rep.feedback_draft
 
 
-def test_pdf_only_gives_human_with_reason(make_docx, tmp_path):
+def test_pdf_only_gives_rework_with_reason_and_draft(make_docx, tmp_path):
     p = tmp_path / "a.docx"
     p.write_bytes(b"%PDF-1.7 x")
     g = FakeGemini()
     rep = run(p, META, SETTINGS, RULES, g, http_all_found())
-    assert rep.verdict == "human" and rep.complete is False and rep.reason == "docx:not_docx"
+    assert rep.verdict == "rework" and rep.complete is False and rep.reason == "docx:not_docx"
+    assert rep.feedback_draft
+    assert g.calls == []
+
+
+def test_no_author_block_with_critical_gives_rework_and_draft(make_docx):
+    items = [i for i in good_article(refs=False, english=False) if i not in ("Аннотация", "Аңдатпа", "Abstract")]
+    g = FakeGemini()
+    rep = go(make_docx, items, g)
+    assert rep.reason == "no_author_block" and rep.complete is False
+    assert rep.verdict == "rework" and "Список литературы" in rep.feedback_draft
     assert g.calls == []
 
 
@@ -131,3 +141,10 @@ def test_findings_carry_rule_source(make_docx):
     rep = go(make_docx, margins=(2, 2, 2, 1.5))
     f = [x for x in rep.findings if x.rule_id == "margins"][0]
     assert f.source == RULES.get("margins").source
+
+
+def test_draft_detail_drops_range_and_explains_number():
+    from app.feedback import _detail
+    assert _detail("0 (5-10)", "ru") == "в статье: 0"
+    assert _detail("ru: 18 (200-300)", "ru") == "ru: 18"
+    assert _detail("нет: МРНТИ", "ru") == "нет: МРНТИ"

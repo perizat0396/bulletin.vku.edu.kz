@@ -546,7 +546,7 @@ msgid "plugins.generic.vestnikRules.precheck.rerun"
 msgstr "Check again"
 
 msgid "plugins.generic.vestnikRules.precheck.confirmReady"
-msgstr "Confirm: send to plagiarism check"
+msgstr "Send to plagiarism check"
 
 msgid "plugins.generic.vestnikRules.precheck.findings"
 msgstr "Findings"
@@ -625,3 +625,51 @@ msgstr "Comments on the article: {$title}"
 
 msgid "plugins.generic.vestnikRules.precheck.feedback.body"
 msgstr "The article "{$title}" in the journal "{$journal}" has passed the initial check, and the editorial office asks you to make corrections. The deadline is {$days} working days, up to and including {$deadline}; otherwise the article will be rejected. Please send the corrected version as a reply in this discussion."
+
+msgid "plugins.generic.vestnikRules.precheck.next"
+msgstr "Next step"
+
+msgid "plugins.generic.vestnikRules.precheck.next.wait"
+msgstr "The automatic check is still running. Refresh the page in a minute or two."
+
+msgid "plugins.generic.vestnikRules.precheck.next.retry"
+msgstr "The automatic check failed. Press «Check again» or check the article by hand against the author guidelines."
+
+msgid "plugins.generic.vestnikRules.precheck.next.rework"
+msgstr "The article is not ready for the plagiarism check. Review the findings: hide a wrong one with «Disagree». Then send the author the letter below. The author has {$days} working days for corrections."
+
+msgid "plugins.generic.vestnikRules.precheck.next.ready"
+msgstr "No serious findings. Send the article to the plagiarism check: the author will be notified."
+
+msgid "plugins.generic.vestnikRules.precheck.next.human"
+msgstr "The automatic check was not complete, so the decision is yours. Look through the article: if all is well, send it to the plagiarism check; if not, write the author your comments in the box below."
+
+msgid "plugins.generic.vestnikRules.precheck.next.waitAuthor"
+msgstr "The findings were sent to the author. When the author uploads a corrected file, the automatic check will start by itself."
+
+msgid "plugins.generic.vestnikRules.precheck.next.checking"
+msgstr "The article is at the plagiarism check. When the result is in, enter the originality percentage in the «Plagiarism Check» table."
+
+msgid "plugins.generic.vestnikRules.precheck.next.passed"
+msgstr "The plagiarism check is passed. Next step is peer review: open the article and assign reviewers."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_author_block"
+msgstr "The author block was not found, so the AI content check was not run."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.timeout"
+msgstr "There was not enough time for all checks."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.incomplete"
+msgstr "Some checks did not run."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.docx"
+msgstr "The file could not be read as DOCX."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_docx"
+msgstr "The submission has no DOCX file."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.other"
+msgstr "A technical reason."
+
+msgid "plugins.generic.vestnikRules.precheck.draftDismissed"
+msgstr "Hidden findings are still in the letter text: remove them yourself."

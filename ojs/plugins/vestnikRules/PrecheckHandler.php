@@ -65,6 +65,21 @@ class PrecheckHandler extends Handler
             }
         }
 
+        $state = (string) ($submission->getData(VestnikRulesPlugin::PRECHECK_STATE) ?: 'none');
+        $verdict = Precheck::effectiveVerdict($submission);
+        $originality = (string) $submission->getData(VestnikRulesPlugin::ORIGINALITY_STATUS);
+        // Автор прислал исправленный файл и автопроверка прошла заново: смотрим на новый отчёт.
+        if ($originality === VestnikRulesPlugin::STATUS_FAILED
+            && (string) $submission->getData(VestnikRulesPlugin::PRECHECK_DATE) > (string) $submission->getData(VestnikRulesPlugin::ORIGINALITY_DATE)) {
+            $originality = '';
+        }
+        $next = self::nextStep($state, $verdict, $originality);
+        // Кнопка - когда автопроверка закончена, серьёзных замечаний нет и статья ещё не на антиплагиате.
+        $canSend = $state === 'done' && in_array($verdict, ['ready', 'human'], true)
+            && !in_array($originality, [VestnikRulesPlugin::STATUS_CHECKING, VestnikRulesPlugin::STATUS_PASSED], true);
+        $reason = (string) ($report['reason'] ?? '');
+        $reasonKey = str_starts_with($reason, 'docx:') ? 'docx' : $reason;
+
         $templateMgr = TemplateManager::getManager($request);
         $templateMgr->addStyleSheet(
             'vestnikOriginality',
@@ -78,7 +93,13 @@ class PrecheckHandler extends Handler
             'pageWidth' => TemplateManager::PAGE_WIDTH_FULL,
             'vestnikSubmissionId' => $submission->getId(),
             'vestnikTitle' => (string) $submission->getCurrentPublication()?->getLocalizedFullTitle(),
-            'vestnikState' => (string) ($submission->getData(VestnikRulesPlugin::PRECHECK_STATE) ?: 'none'),
+            'vestnikState' => $state,
+            'vestnikVerdict' => $verdict,
+            'vestnikNext' => $next,
+            'vestnikDays' => RevisionDeadlines::WORKING_DAYS,
+            'vestnikCanSend' => $canSend,
+            'vestnikShowDraft' => $verdict !== 'ready' && !in_array($originality, [VestnikRulesPlugin::STATUS_CHECKING, VestnikRulesPlugin::STATUS_PASSED], true),
+            'vestnikReasonKey' => in_array($reasonKey, ['no_author_block', 'timeout', 'incomplete', 'docx', 'no_docx'], true) ? $reasonKey : ($reason !== '' ? 'other' : ''),
             'vestnikReport' => $report,
             'vestnikFindings' => $open,
             'vestnikDismissed' => $hidden,
@@ -135,10 +156,27 @@ class PrecheckHandler extends Handler
                 $this->plugin->recordPrecheckFeedback($submission, $text, $user);
                 break;
             case 'confirmReady':
+                if ($submission->getData(VestnikRulesPlugin::PRECHECK_STATE) !== 'done'
+                    || !in_array(Precheck::effectiveVerdict($submission), ['ready', 'human'], true)) {
+                    $request->redirectUrl($back);
+                }
                 $this->plugin->recordOriginality($submission, VestnikRulesPlugin::STATUS_CHECKING, null, '', $user);
                 break;
         }
         $request->redirectUrl($back . '?saved=' . $action);
+    }
+
+    /** Что редактору делать дальше: ключ перевода plugins.generic.vestnikRules.precheck.next.* */
+    public static function nextStep(string $state, string $verdict, string $originality): string
+    {
+        return match (true) {
+            $originality === VestnikRulesPlugin::STATUS_PASSED => 'passed',
+            $originality === VestnikRulesPlugin::STATUS_CHECKING => 'checking',
+            in_array($state, ['queued', 'running'], true) => 'wait',
+            $state !== 'done' => 'retry',
+            $originality === VestnikRulesPlugin::STATUS_FAILED => 'waitAuthor',
+            default => $verdict ?: 'retry',
+        };
     }
 
     /** Устойчивый ключ замечания: правило и подробность. */

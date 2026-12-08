@@ -16,10 +16,16 @@ MAX_REFERENCES = 40
 _ORDER = {"critical": 0, "warning": 1, "hint": 2}
 
 
-def _human(rules: RuleSet, meta: CheckRequestMeta, reason: str, findings: list[Finding] | None = None) -> Report:
+def _human(rules: RuleSet, meta: CheckRequestMeta, reason: str, findings: list[Finding] | None = None,
+           refs: list[RefResult] | None = None) -> Report:
+    """Неполная проверка. Если уже найденного хватает для доработки, вердикт - доработка
+    и черновик письма есть; иначе статью смотрит человек."""
+    findings = findings or []
+    refs = refs or []
     return Report(
-        rules_version=rules.version, verdict="human", complete=False, reason=reason,
-        findings=findings or [], feedback_locale=meta.locale,
+        rules_version=rules.version, verdict=_verdict(findings, False), complete=False, reason=reason,
+        findings=findings, references=refs, feedback_locale=meta.locale,
+        feedback_draft=feedback.draft(findings, refs, meta.locale, rules),
     )
 
 
@@ -57,9 +63,7 @@ def run(path: Path, meta: CheckRequestMeta, settings: Settings, ruleset: RuleSet
         offline = GeminiClient(settings.model_copy(update={"gemini_api_key": ""}))
         refs = [refs_lookup.lookup(i, http, offline) for i in (section.items[:MAX_REFERENCES] if section else [])]
         findings += _mismatches(refs, ruleset)
-        rep = _human(ruleset, meta, "no_author_block", _with_sources(_sorted(findings), ruleset))
-        rep.references = refs
-        return rep
+        return _human(ruleset, meta, "no_author_block", _with_sources(_sorted(findings), ruleset), refs)
 
     complete = True
     refs: list[RefResult] = []

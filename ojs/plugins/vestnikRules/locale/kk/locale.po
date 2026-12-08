@@ -546,7 +546,7 @@ msgid "plugins.generic.vestnikRules.precheck.rerun"
 msgstr "Қайта тексеру"
 
 msgid "plugins.generic.vestnikRules.precheck.confirmReady"
-msgstr "Растау: антиплагиатқа жіберу"
+msgstr "Антиплагиатқа жіберу"
 
 msgid "plugins.generic.vestnikRules.precheck.findings"
 msgstr "Ескертулер"
@@ -625,3 +625,51 @@ msgstr "Мақала бойынша ескертулер: {$title}"
 
 msgid "plugins.generic.vestnikRules.precheck.feedback.body"
 msgstr "«{$journal}» журналындағы «{$title}» мақаласы бастапқы тексеруден өтті, редакция түзетулер енгізуді сұрайды. Мерзімі - {$days} жұмыс күні, {$deadline} дейін қоса алғанда; әйтпесе мақала қабылданбайды. Түзетілген нұсқаны осы талқылауға жауап ретінде жіберіңіз."
+
+msgid "plugins.generic.vestnikRules.precheck.next"
+msgstr "Келесі қадам"
+
+msgid "plugins.generic.vestnikRules.precheck.next.wait"
+msgstr "Автотексеру әлі жүріп жатыр. Бір-екі минуттан кейін бетті жаңартыңыз."
+
+msgid "plugins.generic.vestnikRules.precheck.next.retry"
+msgstr "Автотексеру сәтсіз аяқталды. «Қайта тексеру» батырмасын басыңыз немесе мақаланы авторларға арналған ережелер бойынша қолмен тексеріңіз."
+
+msgid "plugins.generic.vestnikRules.precheck.next.rework"
+msgstr "Мақала антиплагиатқа дайын емес. Ескертулерді қараңыз: қатесін «Келіспеймін» батырмасымен жасырыңыз. Содан кейін авторға төмендегі хатты жіберіңіз. Түзетуге авторда {$days} жұмыс күні бар."
+
+msgid "plugins.generic.vestnikRules.precheck.next.ready"
+msgstr "Елеулі ескертулер жоқ. Мақаланы антиплагиатқа жіберіңіз: автор хабарлама алады."
+
+msgid "plugins.generic.vestnikRules.precheck.next.human"
+msgstr "Автотексеру толық өтпеді, шешім сізде. Мақаланы қараңыз: бәрі дұрыс болса, антиплагиатқа жіберіңіз; болмаса, төмендегі өріске авторға ескертулер жазыңыз."
+
+msgid "plugins.generic.vestnikRules.precheck.next.waitAuthor"
+msgstr "Авторға ескертулер жіберілді. Автор түзетілген файлды жүктегенде, автотексеру өзі басталады."
+
+msgid "plugins.generic.vestnikRules.precheck.next.checking"
+msgstr "Мақала антиплагиатта. Нәтиже шыққанда «Антиплагиат» кестесіне түпнұсқалық пайызын енгізіңіз."
+
+msgid "plugins.generic.vestnikRules.precheck.next.passed"
+msgstr "Антиплагиат өтті. Келесі қадам - рецензиялау: мақаланы ашып, рецензенттерді тағайындаңыз."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_author_block"
+msgstr "Авторлар блогы табылмады, сондықтан ЖИ мағыналық тексеруі жүргізілмеді."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.timeout"
+msgstr "Барлық тексеруге уақыт жетпеді."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.incomplete"
+msgstr "Тексерулердің бір бөлігі орындалмады."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.docx"
+msgstr "Файлды DOCX ретінде оқу мүмкін болмады."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_docx"
+msgstr "Жіберілген материалда DOCX файлы жоқ."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.other"
+msgstr "Техникалық себеп."
+
+msgid "plugins.generic.vestnikRules.precheck.draftDismissed"
+msgstr "Жасырылған ескертулер хат мәтінінде қалды: оларды өзіңіз өшіріңіз."

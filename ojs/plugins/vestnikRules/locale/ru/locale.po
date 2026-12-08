@@ -546,7 +546,7 @@ msgid "plugins.generic.vestnikRules.precheck.rerun"
 msgstr "Проверить заново"
 
 msgid "plugins.generic.vestnikRules.precheck.confirmReady"
-msgstr "Подтвердить: отправить на антиплагиат"
+msgstr "Отправить на антиплагиат"
 
 msgid "plugins.generic.vestnikRules.precheck.findings"
 msgstr "Замечания"
@@ -625,3 +625,51 @@ msgstr "Замечания по статье: {$title}"
 
 msgid "plugins.generic.vestnikRules.precheck.feedback.body"
 msgstr "Статья «{$title}» в журнале «{$journal}» прошла первичную проверку, и редакция просит внести исправления. Срок - {$days} рабочих дней, до {$deadline} включительно; иначе статья будет отклонена. Исправленную версию пришлите ответом в этом обсуждении."
+
+msgid "plugins.generic.vestnikRules.precheck.next"
+msgstr "Следующий шаг"
+
+msgid "plugins.generic.vestnikRules.precheck.next.wait"
+msgstr "Автопроверка ещё идёт. Обновите страницу через минуту-две."
+
+msgid "plugins.generic.vestnikRules.precheck.next.retry"
+msgstr "Автопроверка не удалась. Нажмите «Проверить заново» или проверьте статью вручную по правилам для авторов."
+
+msgid "plugins.generic.vestnikRules.precheck.next.rework"
+msgstr "Статья не готова к антиплагиату. Просмотрите замечания: неверное скройте кнопкой «Не согласен». Затем отправьте автору письмо ниже. На исправления у автора {$days} рабочих дней."
+
+msgid "plugins.generic.vestnikRules.precheck.next.ready"
+msgstr "Серьёзных замечаний нет. Отправьте статью на антиплагиат: автор получит уведомление."
+
+msgid "plugins.generic.vestnikRules.precheck.next.human"
+msgstr "Автопроверка прошла не полностью, решение за вами. Просмотрите статью: если всё в порядке, отправьте её на антиплагиат; если нет, напишите автору замечания в поле ниже."
+
+msgid "plugins.generic.vestnikRules.precheck.next.waitAuthor"
+msgstr "Автору отправлены замечания. Когда автор загрузит исправленный файл, автопроверка запустится сама."
+
+msgid "plugins.generic.vestnikRules.precheck.next.checking"
+msgstr "Статья на антиплагиате. Когда будет результат, внесите процент оригинальности в таблице «Антиплагиат»."
+
+msgid "plugins.generic.vestnikRules.precheck.next.passed"
+msgstr "Антиплагиат пройден. Следующий шаг - рецензирование: откройте статью и назначьте рецензентов."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_author_block"
+msgstr "Блок авторов не найден, поэтому смысловая проверка ИИ не проводилась."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.timeout"
+msgstr "Не хватило времени на все проверки."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.incomplete"
+msgstr "Часть проверок не выполнилась."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.docx"
+msgstr "Файл не удалось прочитать как DOCX."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.no_docx"
+msgstr "В подаче нет файла DOCX."
+
+msgid "plugins.generic.vestnikRules.precheck.reason.other"
+msgstr "Техническая причина."
+
+msgid "plugins.generic.vestnikRules.precheck.draftDismissed"
+msgstr "Скрытые замечания остались в тексте письма: удалите их сами."

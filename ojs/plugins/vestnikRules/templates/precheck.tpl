@@ -26,27 +26,31 @@
 			<span class="vestnik_originality__status vestnik_precheck__state--{$vestnikState|escape}">
 				{translate key="plugins.generic.vestnikRules.precheck.state.`$vestnikState`"}
 			</span>
-			{if $vestnikReport}
-				<span class="vestnik_originality__status vestnik_precheck__verdict--{$vestnikReport.verdict|escape}">
-					{translate key="plugins.generic.vestnikRules.precheck.verdict.`$vestnikReport.verdict`"}
+			{if $vestnikReport && $vestnikVerdict}
+				<span class="vestnik_originality__status vestnik_precheck__verdict--{$vestnikVerdict|escape}">
+					{translate key="plugins.generic.vestnikRules.precheck.verdict.`$vestnikVerdict`"}
 				</span>
 				{if !$vestnikReport.complete}
 					<span class="vestnik_originality__meta">{translate key="plugins.generic.vestnikRules.precheck.incomplete"}
-					{if $vestnikReport.reason}({$vestnikReport.reason|escape}){/if}</span>
+					{if $vestnikReasonKey}{translate key="plugins.generic.vestnikRules.precheck.reason.`$vestnikReasonKey`"}{/if}</span>
 				{/if}
 			{/if}
 		</p>
 
-		<form class="vestnik_originality__form" method="post" action="{$vestnikActUrl|escape}">
-			{csrf}
-			<input type="hidden" name="submissionId" value="{$vestnikSubmissionId|escape}">
-			<div class="vestnik_originality__buttons">
-				<button type="submit" name="action" value="rerun" class="pkpButton">{translate key="plugins.generic.vestnikRules.precheck.rerun"}</button>
-				{if $vestnikReport && $vestnikReport.verdict == 'ready'}
-					<button type="submit" name="action" value="confirmReady" class="pkpButton pkpButton--isPrimary">{translate key="plugins.generic.vestnikRules.precheck.confirmReady"}</button>
-				{/if}
-			</div>
-		</form>
+		<section class="vestnik_precheck__next vestnik_precheck__next--{$vestnikNext|escape}" aria-labelledby="vestnikNextTitle">
+			<h2 id="vestnikNextTitle">{translate key="plugins.generic.vestnikRules.precheck.next"}</h2>
+			<p>{translate key="plugins.generic.vestnikRules.precheck.next.`$vestnikNext`" days=$vestnikDays}</p>
+			<form class="vestnik_originality__form" method="post" action="{$vestnikActUrl|escape}">
+				{csrf}
+				<input type="hidden" name="submissionId" value="{$vestnikSubmissionId|escape}">
+				<div class="vestnik_originality__buttons">
+					{if $vestnikCanSend}
+						<button type="submit" name="action" value="confirmReady" class="pkpButton{if $vestnikVerdict == 'ready'} pkpButton--isPrimary{/if}">{translate key="plugins.generic.vestnikRules.precheck.confirmReady"}</button>
+					{/if}
+					<button type="submit" name="action" value="rerun" class="pkpButton">{translate key="plugins.generic.vestnikRules.precheck.rerun"}</button>
+				</div>
+			</form>
+		</section>
 
 		{if $vestnikReport}
 			<h2>{translate key="plugins.generic.vestnikRules.precheck.findings"}</h2>
@@ -117,9 +121,12 @@
 				</table>
 			{/if}
 
-			{if $vestnikDraft}
+			{if $vestnikShowDraft && ($vestnikDraft || $vestnikVerdict == 'human')}
 				<h2>{translate key="plugins.generic.vestnikRules.precheck.draft"}</h2>
-				<p class="vestnik_originality__meta">{translate key="plugins.generic.vestnikRules.precheck.draftHint"}</p>
+				<p class="vestnik_originality__meta">{translate key="plugins.generic.vestnikRules.precheck.draftHint" days=$vestnikDays}</p>
+				{if $vestnikDismissed}
+					<p class="vestnik_originality__meta">{translate key="plugins.generic.vestnikRules.precheck.draftDismissed"}</p>
+				{/if}
 				<form method="post" action="{$vestnikActUrl|escape}">
 					{csrf}
 					<input type="hidden" name="submissionId" value="{$vestnikSubmissionId|escape}">

@@ -146,6 +146,33 @@ class Precheck
         return is_readable($path) ? $path : null;
     }
 
+    /**
+     * Вердикт по замечаниям, которые редактор не скрыл: те же пороги, что у
+     * сервиса проверки (критичное или три замечания - доработка). Если редактор
+     * скрыл лишнее, статья может стать готовой к антиплагиату.
+     */
+    public static function effectiveVerdict(Submission $submission): string
+    {
+        $report = self::report($submission);
+        if (!$report) {
+            return '';
+        }
+        $dismissed = json_decode((string) $submission->getData(VestnikRulesPlugin::PRECHECK_DISMISSED), true) ?: [];
+        $critical = 0;
+        $warnings = 0;
+        foreach ($report['findings'] ?? [] as $finding) {
+            if (isset($dismissed[PrecheckHandler::findingKey($finding)])) {
+                continue;
+            }
+            $critical += ($finding['level'] ?? '') === 'critical' ? 1 : 0;
+            $warnings += ($finding['level'] ?? '') === 'warning' ? 1 : 0;
+        }
+        if ($critical || $warnings >= 3) {
+            return 'rework';
+        }
+        return !empty($report['complete']) ? 'ready' : 'human';
+    }
+
     /** Отчёт «нужен взгляд человека», когда проверять нечего (нет DOCX). */
     public static function humanReport(string $reason): array
     {

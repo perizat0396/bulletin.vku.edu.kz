@@ -1,4 +1,6 @@
 """Черновик письма автору. Секретарь правит и отправляет его сам."""
+import re
+
 from app.models import Finding, Locale, RefResult
 from app.rules import RuleSet
 
@@ -12,6 +14,18 @@ _MISMATCH = {
     "kk": "№{n} дереккөз: деректер табылған жарияланымға сәйкес келмейді, жазбаны тексеріңіз.",
     "en": "Source No. {n}: the data does not match the publication found, please check the entry.",
 }
+_IN_ARTICLE = {"ru": "в статье", "kk": "мақалада", "en": "in the article"}
+_RANGE = re.compile(r"\s*\(\d+(?:[.,]\d+)?\s*[-–]\s*\d+(?:[.,]\d+)?\)")
+
+
+def _detail(detail: str, locale: Locale) -> str:
+    """Диапазон уже назван в тексте правила; голое число поясняем."""
+    detail = _RANGE.sub("", detail).strip()
+    if re.fullmatch(r"\d+(?:[.,]\d+)?", detail):
+        return f"{_IN_ARTICLE[locale]}: {detail}"
+    return detail
+
+
 _TAIL = {
     "ru": "Срок на исправления - 5 рабочих дней.",
     "kk": "Түзетуге 5 жұмыс күні беріледі.",
@@ -28,7 +42,9 @@ def draft(findings: list[Finding], references: list[RefResult], locale: Locale, 
         line = ruleset.text(f.rule_id, locale)
         # Детали правил кода нейтральны (числа); свободный текст модели только по-русски.
         if f.detail and (rule.kind == "code" or locale == "ru"):
-            line += f" ({f.detail})"
+            detail = _detail(f.detail, locale)
+            if detail:
+                line += f" ({detail})"
         lines.append(line)
     for r in references:
         if r.status == "mismatch":
