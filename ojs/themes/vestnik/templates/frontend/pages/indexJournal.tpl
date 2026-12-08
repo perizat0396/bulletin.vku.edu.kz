@@ -172,32 +172,7 @@
 				</section>
 			{/if}
 
-			{* Прошлые выпуски плитками: крупный номер, том и год, число статей,
-			   PDF выпуска. *}
-			{if $vestnikRecentIssues && $vestnikRecentIssues->count() > 1}
-				<section class="vestnik_issues vestnik_tiles">
-					<h2>{translate key="plugins.themes.vestnik.recentIssues"}</h2>
-					<ul class="vestnik_tiles__list">
-						{foreach from=$vestnikRecentIssues item=recentIssue}
-							{if !$issue || $recentIssue->getId() != $issue->getId()}
-								{include file="frontend/components/vestnikIssueTile.tpl" tileIssue=$recentIssue tileData=$vestnikIssueTiles[$recentIssue->getId()] tileDate=$vestnikIssueDates[$recentIssue->getId()]}
-							{/if}
-						{/foreach}
-					</ul>
-				</section>
-			{elseif !$issue}
-				{* Серия без выпусков: вместо пустого блока - когда ждать первый
-				   выпуск и до какого числа принимают статьи. *}
-				<section class="vestnik_issues vestnik_issues--empty">
-					<h2>{translate key="plugins.themes.vestnik.recentIssues"}</h2>
-					{if $vestnikDeadline}
-						<p>{translate key="plugins.themes.vestnik.recentIssues.firstOpen" deadline=$vestnikDeadline.deadline}</p>
-						<p><a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a></p>
-					{else}
-						<p>{translate key="plugins.themes.vestnik.recentIssues.empty"}</p>
-					{/if}
-				</section>
-			{/if}
+			{* Блок «Последние выпуски» пока скрыт по просьбе редакции. *}
 
 			{if $additionalHomeContent}
 				<div class="additional_content">{$additionalHomeContent}</div>
