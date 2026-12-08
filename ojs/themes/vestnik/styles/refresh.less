@@ -2009,3 +2009,12 @@ html .vestnik_journal .vestnik_hero::after {
 	border: 0 !important; border-radius: 0 !important; box-shadow: none !important; clip-path: none !important;
 }
 @media (max-width: 899px) { html .vestnik_journal .vestnik_hero::after { width: 22rem; height: 22rem; left: -6rem; top: 16rem; } }
+
+// Герб в первом блоке - справа
+html .vestnik_journal .vestnik_hero::after { left: auto !important; right: ~"calc(50vw - 50% - 12rem)"; }
+@media (max-width: 899px) { html .vestnik_journal .vestnik_hero::after { right: -7rem; } }
+// «Правила для авторов»: срок приёма и кнопка в одной строке внизу
+.vestnik_passport_row { grid-template-columns: minmax(0, 1fr) 22rem; }
+.vestnik_authors_box__foot { margin-top: auto; padding-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.vestnik_authors_box .vestnik_authors_box__deadline { margin: 0; }
+.vestnik_authors_box .vestnik_authors_box__cta { margin: 0 !important; padding: 0.6rem 1rem; font-size: 0.84rem; white-space: nowrap; align-self: center; }

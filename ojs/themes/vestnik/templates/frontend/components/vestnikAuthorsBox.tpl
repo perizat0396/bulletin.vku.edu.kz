@@ -11,8 +11,10 @@
 		<li><a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="publication-ethics"}">{translate key="plugins.themes.vestnik.authorsBox.ethics"}</a></li>
 		<li><a href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="open-access"}">{translate key="plugins.themes.vestnik.openAccess"}</a></li>
 	</ul>
-	{if $vestnikDeadline}
-		<p class="vestnik_authors_box__deadline">{translate key="plugins.themes.vestnik.hero.deadlineLabel"} <b>{$vestnikDeadline.deadline|escape}</b></p>
-	{/if}
-	<a class="vestnik_authors_box__cta" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">&rarr;</span></a>
+	<div class="vestnik_authors_box__foot">
+		{if $vestnikDeadline}
+			<p class="vestnik_authors_box__deadline">{translate key="plugins.themes.vestnik.hero.deadlineLabel"} <b>{$vestnikDeadline.deadline|escape}</b></p>
+		{/if}
+		<a class="vestnik_authors_box__cta" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
+	</div>
 </section>
