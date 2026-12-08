@@ -36,7 +36,7 @@
 			<div class="vh__top">
 				<div class="vh__wrap">
 					<ul class="vh__contacts">
-						<li><a class="vh__univ vh__univ--top" href="https://www.vku.edu.kz" rel="noopener external" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>{translate key="plugins.themes.vestnik.universitySite"}</a></li>
+						<li><a class="vh__univ vh__univ--top" href="https://vku.edu.kz/" rel="noopener external" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v9h14v-9M9 19v-5h6v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>{translate key="plugins.themes.vestnik.universitySite"}</a></li>
 						{if $currentContext && $currentContext->getData('contactEmail')}
 							{assign var="vhEmail" value=$currentContext->getData('contactEmail')}
 							<li><a href="mailto:{$vhEmail|escape}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>{$vhEmail|escape}</a></li>
@@ -147,7 +147,7 @@
 							<div class="vh__user vh__user--drawer">
 								{load_menu name="user" id="navigationUserDrawer" ulClass="pkp_navigation_user" liClass="profile"}
 							</div>
-							<a class="vh__univ" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
+							<a class="vh__univ" href="https://vku.edu.kz/" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
 						</div>
 					</nav>
 

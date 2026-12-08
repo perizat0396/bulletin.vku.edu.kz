@@ -42,7 +42,7 @@
 			<section class="vestnik_footer_col vestnik_footer_col--about">
 				<p class="vestnik_footer_col__brand">{$vestnikTitle.brand|escape}</p>
 				<p>{translate key="plugins.themes.vestnik.footer.platform"}</p>
-				<a href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} <span aria-hidden="true">&#8599;</span></a>
+				<a href="https://vku.edu.kz/" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} <span aria-hidden="true">&#8599;</span></a>
 			</section>
 
 			{if $currentContext}
