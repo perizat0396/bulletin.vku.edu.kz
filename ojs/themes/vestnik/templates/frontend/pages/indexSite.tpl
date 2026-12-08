@@ -37,7 +37,8 @@
 		</div>
 	</section>
 
-	<section class="vestnik_portal2__series journals" aria-label="{translate|escape key="plugins.themes.vestnik.footer.series"}">
+	<section class="vestnik_portal2__series journals" aria-labelledby="vestnikSeriesTitle">
+		<h2 id="vestnikSeriesTitle" class="vestnik_series_title">{translate key="plugins.themes.vestnik.footer.series"}</h2>
 		{if !$journals|@count}
 			<p>{translate key="site.noJournals"}</p>
 		{else}
@@ -71,7 +72,6 @@
 						</dl>
 						<p class="vestnik_shelf2__links">
 							<a href="{$url}">{translate key="plugins.themes.vestnik.site.open"}</a>
-							<a href="{url journal=$journal->getPath() page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 						</p>
 					</li>
 				{/foreach}
