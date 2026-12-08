@@ -2229,3 +2229,26 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 @media (max-width: 991px) {
 	html body .vh .vh__main .vh__nav #navigationPrimary.pkp_navigation_primary > li > ul { width: 100% !important; max-width: none !important; min-width: 0 !important; left: auto !important; right: auto !important; }
 }
+
+// ============================================================================
+// Телефон: единые размеры для внутренних страниц (поиск, «О журнале», вход, архив...)
+@mob-page: ~".pkp_structure_main .page:not(.page_index_journal):not(.page_index_site)";
+@media (max-width: 767px) {
+	html body @{mob-page} {
+		font-size: 0.95rem;
+		h1, > h1, .page_title { font-size: 1.5rem !important; line-height: 1.25 !important; margin: 0.75rem 0 1rem !important; }
+		h2 { font-size: 1.2rem !important; line-height: 1.3 !important; }
+		h3 { font-size: 1.05rem !important; line-height: 1.35 !important; }
+		h4, h5, h6 { font-size: 0.95rem !important; }
+		p, li, dd, dt, td, th, label, legend, .description { font-size: 0.95rem !important; line-height: 1.55; }
+		small, .pkp_helpers_text_meta, .vestnik_meta { font-size: 0.82rem !important; }
+		input[type="text"], input[type="search"], input[type="email"], input[type="password"], input[type="url"], input[type="tel"], input[type="date"], select, textarea {
+			font-size: 1rem !important; min-height: 2.75rem; height: auto; padding: 0.55rem 0.8rem !important;
+		}
+		input::placeholder, textarea::placeholder { font-size: 0.9rem; }
+		button, .cmp_button, .pkp_button, input[type="submit"], a.vestnik_pill, .vestnik_pill {
+			font-size: 0.95rem !important; min-height: 2.75rem; padding-top: 0.55rem !important; padding-bottom: 0.55rem !important;
+		}
+	}
+	html body .pkp_structure_main .cmp_breadcrumbs, html body .pkp_structure_main .cmp_breadcrumbs a, html body .pkp_structure_main .cmp_breadcrumbs li { font-size: 0.85rem !important; }
+}
