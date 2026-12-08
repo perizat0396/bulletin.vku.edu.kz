@@ -39,7 +39,7 @@ class VestnikThemePlugin extends \PKP\plugins\ThemePlugin
 
         // Отдельный URL избавляет браузер от старой закэшированной сборки
         // стандартной темы при переключении журнала на нашу тему.
-        $assetVersion = 'vestnik-v91';
+        $assetVersion = 'vestnik-v92';
         $this->addStyle($assetVersion, 'styles/index.less');
         $this->addScript('vestnik-navigation-a11y', 'js/navigation-a11y.js?v=' . $assetVersion);
         $this->addScript('vestnik-header', 'js/vestnik-header.js?v=' . $assetVersion);

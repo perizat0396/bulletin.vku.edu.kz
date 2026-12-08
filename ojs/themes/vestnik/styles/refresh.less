@@ -2029,3 +2029,13 @@ html body .vh .vh__main .pkp_navigation_primary > li:hover > a,
 html body .vh .vh__main .pkp_navigation_primary > li:focus-within > a { color: @vh-logo !important; }
 html .vh__main .pkp_navigation_primary > li > a { background-image: linear-gradient(@vh-logo, @vh-logo) !important; }
 html .vh .vh__nav #navigationPrimary > li > ul a:hover, html .vh .vh__nav #navigationPrimary > li > ul a:focus { background: rgba(75, 74, 140, 0.08) !important; color: @vh-logo !important; }
+
+// Выпадающее меню: простое выделение строки на всю ширину, без скруглений
+html body .vh #navigationPrimary > li > ul { padding: 0.35rem 0 !important; overflow: hidden; }
+html body .vh #navigationPrimary > li > ul a {
+	border-radius: 0 !important; padding: 0.6rem 1.1rem !important; color: @rf-ink !important; background: none !important;
+}
+html body .vh #navigationPrimary > li > ul a:hover,
+html body .vh #navigationPrimary > li > ul a:focus {
+	background: #f1f1f8 !important; color: #4b4a8c !important; box-shadow: none !important; outline: none;
+}
