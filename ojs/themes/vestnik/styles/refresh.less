@@ -1406,3 +1406,85 @@ html[lang^="en"] .vestnik_ornament--journal::before {
 @media (max-width: 899px) {
 	.vestnik_journal .vestnik_hero { padding: 2rem 1.5rem !important; grid-template-columns: 1fr; min-height: 0; }
 }
+
+// ============================================================================
+// Обложка серии («Колба и крупный шрифт»). Размеры в cqw от ширины обложки.
+// ============================================================================
+.vcov {
+	container-type: inline-size;
+	position: relative;
+	display: block;
+	width: 100%;
+	aspect-ratio: 794 / 1123;
+	overflow: hidden;
+	background: #fff;
+	color: #4b4a8c;
+	border-radius: 1.2cqw;
+	box-shadow: 0 18px 50px rgba(34, 33, 90, 0.18), 0 0 0 1px #e8e7f3;
+	font-weight: 600;
+	> *, .vcov__head, .vcov__univ { box-sizing: border-box; }
+}
+.vcov__head { position: absolute; left: 7.5cqw; top: 7.3cqw; display: flex; align-items: center; gap: 2cqw; }
+.vcov__logo { height: 9cqw; width: auto; display: block; }
+.vcov__univ { display: flex; flex-direction: column; gap: 0.4cqw; b { font-size: 2.4cqw; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; } span { font-size: 1.9cqw; font-weight: 400; } }
+.vcov__icons {
+	position: absolute; right: 7.5cqw; top: 7.3cqw; width: 11cqw; padding: 1.7cqw 1.2cqw;
+	display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.7cqw 0.5cqw; justify-items: center;
+	border: 1px solid #cfcde3; color: #8c89b5;
+	span { display: grid; width: 4cqw; height: 4cqw; place-items: center; }
+	svg { width: 3.5cqw; height: 3.5cqw; }
+}
+.vcov__small {
+	position: absolute; left: 7.5cqw; top: 33.8cqw; display: flex; gap: 1.1cqw;
+	font-size: 4.3cqw; font-weight: 800; line-height: 1; letter-spacing: -0.045em; white-space: nowrap;
+	i { font-style: normal; &:nth-child(1) { color: #4b4a8c; } &:nth-child(2) { color: #1b1b2e; } &:nth-child(3) { color: #6e6ba6; } }
+}
+.vcov__big {
+	position: absolute; left: 6.5cqw; top: 40.8cqw; display: flex; flex-direction: column;
+	font-size: 15.5cqw; font-weight: 800; line-height: 0.88; letter-spacing: -0.05em;
+	background: linear-gradient(90deg, #45447f 0%, #8a87b8 100%);
+	-webkit-background-clip: text; background-clip: text; color: transparent;
+	span { display: block; }
+}
+.vcov__flask { position: absolute; left: 37.8cqw; top: 37.8cqw; width: 55.4cqw; height: 83cqw; object-fit: contain; mix-blend-mode: multiply; }
+.vcov__art { position: absolute; left: 46cqw; top: 52cqw; width: 46cqw; height: 46cqw; color: #cfcde3; stroke-width: 0.6; }
+.vcov__note {
+	position: absolute; right: 7.5cqw; top: 119cqw; width: 34cqw; display: flex; flex-direction: column; align-items: flex-end; gap: 0.8cqw;
+	text-align: right; font-size: 1.75cqw; font-weight: 500; line-height: 1.4;
+	svg { width: 5cqw; height: auto; }
+}
+.vcov__issn { position: absolute; left: 7.5cqw; bottom: 7.5cqw; font-size: 3.3cqw; font-weight: 800; letter-spacing: -0.03em; }
+.vcov--mini { border-radius: 4px; box-shadow: 0 8px 22px rgba(34, 33, 90, 0.16), 0 0 0 1px #e8e7f3; }
+
+// Витрина серий и блок «О портале» с обложками
+.vestnik_shelf2__cover { .vcov { transition: transform 0.25s; } &:hover .vcov { transform: translateY(-4px); } }
+.vestnik_fan {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 26rem;
+	.vcov { width: 46%; box-shadow: 0 24px 60px rgba(34, 33, 90, 0.28); }
+	.vcov + .vcov { margin-left: -14%; }
+	.vcov:nth-child(1) { transform: rotate(-7deg) translateY(1.5rem); }
+	.vcov:nth-child(2) { transform: translateY(-1rem); z-index: 2; }
+	.vcov:nth-child(3) { transform: rotate(7deg) translateY(1.5rem); }
+}
+.vestnik_journal .vestnik_about .vestnik_fan { min-height: 0; .vcov { width: 70%; } }
+@media (prefers-reduced-motion: reduce) { .vestnik_shelf2__cover .vcov { transition: none; } }
+
+.vestnik_about--portal {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: ~"clamp(1.5rem, 5vw, 4rem)";
+	align-items: center;
+	margin: 4rem 0;
+	h2 { font-size: ~"clamp(1.7rem, 3vw, 2.6rem)"; line-height: 1.2; margin: 0 0 1rem; }
+	.vestnik_fan { min-height: 0; padding: 2rem 0; .vcov { width: 36%; } .vcov + .vcov { margin-left: -6%; } }
+}
+@media (max-width: 899px) { .vestnik_about--portal { grid-template-columns: 1fr; } }
+.vcov__small i:nth-child(1) { color: #4b4a8c; }
+
+.vestnik_shelf2__cover { width: 9.5rem; max-width: 100%; margin-inline: auto; }
+.vestnik_about--portal .vestnik_eyebrow { text-transform: none; }

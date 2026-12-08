@@ -37,6 +37,22 @@
 
 	{include file="frontend/objects/announcements_list.tpl" numAnnouncements=$numAnnouncementsHomepage}
 
+	{* О портале: веер обложек серий и краткий текст. *}
+	{if $journals|@count}
+	<section class="vestnik_about vestnik_about--portal" data-watermark="{translate|escape key="plugins.themes.vestnik.home.about"}" aria-labelledby="vestnikPortalAbout">
+		<div class="vestnik_fan" aria-hidden="true">
+			{foreach from=$journals item=fj name=fan}{if $smarty.foreach.fan.index < 3}
+				{include file="frontend/components/vestnikCover2.tpl" mini=true path=$fj->getPath()}
+			{/if}{/foreach}
+		</div>
+		<div class="vestnik_about__text">
+			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
+			<h2 id="vestnikPortalAbout">{$siteTitle|escape}</h2>
+			<div class="vestnik_about__lead"><p>{translate key="plugins.themes.vestnik.home.portal.text"}</p></div>
+		</div>
+	</section>
+	{/if}
+
 	<section class="vestnik_portal2__series journals" aria-label="{translate|escape key="plugins.themes.vestnik.footer.series"}">
 		{if !$journals|@count}
 			<p>{translate key="site.noJournals"}</p>
@@ -52,7 +68,7 @@
 					{assign var="seriesData" value=$vestnikPortalSeries[$journal->getId()]}
 					<li class="vestnik_shelf2__item">
 						<a class="vestnik_shelf2__cover" href="{$url}" tabindex="-1" aria-hidden="true">
-							{include file="frontend/components/vestnikCover.tpl" mini=true series=$seriesName}
+							{include file="frontend/components/vestnikCover2.tpl" mini=true path=$journal->getPath() issn=$printIssn|default:$onlineIssn}
 						</a>
 						{* h3: тема по умолчанию прячет h2 в блоке .journals портала. *}
 						<h3 class="vestnik_shelf2__title">

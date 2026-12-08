@@ -108,12 +108,8 @@
 	{* О журнале: коллаж картинок по сферам серии (c1-c4.jpg или заглушки .svg),
 	   текст, три числа и подпись; как блок «About Us» в макете. *}
 	<section class="vestnik_about" data-watermark="{translate|escape key="plugins.themes.vestnik.home.about"}" aria-labelledby="vestnikAboutTitle">
-		<div class="vestnik_about__collage" aria-hidden="true">
-			<span class="vestnik_about__pic vestnik_about__pic--1" style="--img: url('{$seriesImg}/c1.jpg'), url('{$seriesImg}/c1.svg')"></span>
-			<span class="vestnik_about__pic vestnik_about__pic--2" style="--img: url('{$seriesImg}/c2.jpg'), url('{$seriesImg}/c2.svg')"></span>
-			<span class="vestnik_about__pic vestnik_about__pic--3" style="--img: url('{$seriesImg}/c3.jpg'), url('{$seriesImg}/c3.svg')"></span>
-			<span class="vestnik_about__pic vestnik_about__pic--4" style="--img: url('{$seriesImg}/c4.jpg'), url('{$seriesImg}/c4.svg')"></span>
-			<a class="vestnik_about__badge" tabindex="-1" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}"><span>→</span></a>
+		<div class="vestnik_fan" aria-hidden="true">
+			{include file="frontend/components/vestnikCover2.tpl" path=$currentJournal->getPath() issn=$printIssn|default:$onlineIssn}
 		</div>
 		<div class="vestnik_about__text">
 			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
