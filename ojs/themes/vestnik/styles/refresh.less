@@ -1710,3 +1710,27 @@ html .vh__main .vh__title { max-width: none !important; }
 	.vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 12rem !important; font-size: 0.72rem !important; }
 	.vh__main:has(#navigationPrimary li) .vh__series { display: none !important; }
 }
+
+// Общая обложка: картинка проявляется и мягко «парит», свет пульсирует
+.vcov__flask--anim {
+	animation: vcov-in 1.2s ease-out both, vcov-float 6s ease-in-out 1.2s infinite;
+	filter: saturate(1.05);
+}
+.vcov--all::after {
+	content: "";
+	position: absolute;
+	left: 50cqw; top: 95cqw;
+	width: 40cqw; height: 14cqw;
+	border-radius: 50%;
+	background: radial-gradient(closest-side, rgba(125, 102, 255, 0.45), transparent);
+	pointer-events: none;
+	animation: vcov-glow 6s ease-in-out 1.2s infinite;
+}
+@keyframes vcov-in { from { opacity: 0; transform: translateY(4cqw) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes vcov-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2cqw); } }
+@keyframes vcov-glow { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .vcov__flask--anim, .vcov--all::after { animation: none; } }
+
+// Логотип в шапке крупнее
+html .vh .vh__logo { width: 3.75rem !important; }
+@media (max-width: 991px) { html .vh .vh__logo { width: 2.9rem !important; } }
