@@ -2093,3 +2093,81 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 @media (min-width: 992px) and (max-width: 1079px) {
 	html body .vh :is(.vh__main, #vhNoMenu) .vh__brandname.vh__brandname { max-width: 16rem !important; }
 }
+
+// ============================================================================
+// Главная «Вестника»: «Отправить статью» в нижней строке шапки (в сериях - вверху)
+.vh__cta--main { display: none !important; }
+@media (min-width: 992px) {
+	html body .vh .vh__main .vh__cta--main {
+		display: inline-flex !important; align-items: center; margin-left: auto !important; height: 2.6rem; padding: 0 1.4rem !important;
+		border-radius: 999px; background: @rf-blue !important; color: #fff !important; font-size: 0.9rem; font-weight: 700; text-decoration: none !important; white-space: nowrap;
+		box-shadow: 0 10px 24px rgba(59, 99, 242, 0.25);
+		&:hover { background: @rf-blue-dark !important; color: #fff !important; }
+	}
+}
+
+// ============================================================================
+// Телефон и планшет
+@media (max-width: 991px) {
+	// «Сайт университета» - в тёмной части верхней строки
+	html body .vh .vh__top .vh__contacts { display: flex !important; font-size: 0.8rem; min-width: 0; }
+	html body .vh .vh__top .vh__contacts li + li { display: none !important; }
+	html body .vh .vh__top .vh__univ--top { display: inline-flex !important; color: rgba(255, 255, 255, 0.9) !important; }
+	html body .vh .vh__top .vh__wrap { justify-content: space-between; }
+	html body .vh .vh__top .vh__tools { margin-left: auto; }
+	html body .vh .vh__drawer_extra .vh__univ { display: none !important; }
+
+	// Полное название издания, без обрезки (и при открытом меню)
+	html body .vh .vh__main .vh__brandname {
+		display: block !important; -webkit-line-clamp: unset !important; overflow: visible !important;
+		max-width: none !important; font-size: 0.68rem !important; line-height: 1.25 !important; white-space: normal !important;
+	}
+	html body .vh .vh__main .vh__title { min-width: 0; }
+	html body .vh .vh__main .vh__brand { min-width: 0; flex: 1 1 auto; padding: 0.4rem 0; }
+
+	// Шторка меню: пункты сразу сверху, без пустого места
+	html body .vh .vh__main .vh__nav { justify-content: flex-start !important; overflow-y: auto; }
+	html body .vh .vh__main .vh__drawer_extra { margin-top: 1.25rem; }
+}
+@media (max-width: 380px) {
+	html body .vh .vh__top .vh__univ--top { font-size: 0.74rem; svg { display: none; } }
+}
+
+// Подвал на телефоне: отступы по краям, шрифты чуть меньше
+@media (max-width: 767px) {
+	html body .pkp_structure_footer { padding-left: 1.25rem !important; padding-right: 1.25rem !important; box-sizing: border-box; }
+	html body .vf_cta { padding: 2.25rem 0 1.75rem; }
+	html body .vf_cta__title { font-size: 1.45rem; }
+	html body .vestnik_footer_columns { gap: 1.75rem !important; }
+	html body .vestnik_footer_col { font-size: 0.9rem; }
+	html body .vestnik_footer_col h2, html body .vestnik_footer_col h3 { font-size: 0.78rem !important; }
+	html body .vestnik_footer_col li { margin-bottom: 0.45rem; }
+	html body .vestnik_footer_col ul { padding-left: 0 !important; }
+	html body .pkp_structure_footer .pkp_brand_footer { flex-wrap: wrap; gap: 0.75rem; }
+}
+
+// Серия на телефоне: паспорт и «Правила для авторов» друг под другом
+@media (max-width: 899px) {
+	html body .vestnik_passport_row { grid-template-columns: minmax(0, 1fr) !important; gap: 1.25rem !important; }
+	html body .vestnik_passport_row > * { min-width: 0; width: auto !important; max-width: 100% !important; margin: 0 !important; }
+	html body .vestnik_authors_box__foot { flex-wrap: wrap; gap: 0.75rem; }
+}
+
+// «Как опубликовать» на телефоне: стрелка вниз между шагами
+@media (max-width: 767px) {
+	.vestnik_publish__steps { gap: 0.5rem !important; }
+	.vestnik_publish__steps > li { padding-top: 4.6rem !important; }
+	.vestnik_publish__steps > li:not(:last-child)::after {
+		content: "" !important; display: block !important; position: static !important;
+		width: 1.5rem !important; height: 2.5rem !important; margin: 1.1rem auto 0 !important; border: 0 !important; transform: none !important;
+		background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 40' fill='none' stroke='%233b63f2' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2v34M4 28l8 8 8-8'/%3E%3C/svg%3E") center / contain no-repeat !important;
+		opacity: 0.55;
+	}
+}
+// Телефон: шапка не вплотную к краям экрана, подвал по той же линии, что содержимое
+@media (max-width: 991px) {
+	html body .vh .vh__top .vh__wrap, html body .vh .vh__main .vh__wrap { width: ~"calc(100% - 2rem)" !important; max-width: none !important; margin-left: auto !important; margin-right: auto !important; }
+}
+@media (max-width: 767px) {
+	html body .pkp_structure_footer { padding-left: 1.75rem !important; padding-right: 1.75rem !important; }
+}

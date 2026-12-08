@@ -114,7 +114,8 @@
 						<div class="vh__user vh__user--bar">
 							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
 						</div>
-					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
+					{* На главной «Вестника» кнопка стоит в нижней строке, в сериях - в верхней. *}
+					{if $currentContext}<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>{/if}
 					</div>
 				</div>
 			</div>
@@ -149,6 +150,8 @@
 							<a class="vh__univ" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
 						</div>
 					</nav>
+
+					{if !$currentContext}<a class="vh__cta vh__cta--main" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>{/if}
 
 					<button class="vh__burger" type="button" aria-expanded="false" aria-controls="vestnikSiteNav">
 						<span class="vh__burger_lines" aria-hidden="true"></span>
