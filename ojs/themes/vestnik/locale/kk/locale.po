@@ -1075,3 +1075,54 @@ msgstr "Пайдалану статистикасын сызықтық диаг�
 
 msgid "plugins.themes.default.option.displayStats.none"
 msgstr "Оқырманға материалды пайдалану статистикасының диаграммасын көрсетпеу."
+
+msgid "plugins.themes.vestnik.a11y.button"
+msgstr "Көру қабілеті төмендерге"
+
+msgid "plugins.themes.vestnik.a11y.title"
+msgstr "Көру қабілеті төмендерге арналған нұсқа"
+
+msgid "plugins.themes.vestnik.a11y.fontSize"
+msgstr "Қаріп өлшемі"
+
+msgid "plugins.themes.vestnik.a11y.colors"
+msgstr "Түстер"
+
+msgid "plugins.themes.vestnik.a11y.normal"
+msgstr "Әдеттегі"
+
+msgid "plugins.themes.vestnik.a11y.dark"
+msgstr "Қара фонда ақ"
+
+msgid "plugins.themes.vestnik.a11y.yellow"
+msgstr "Қара фонда сары"
+
+msgid "plugins.themes.vestnik.a11y.light"
+msgstr "Ақ фонда қара"
+
+msgid "plugins.themes.vestnik.a11y.more"
+msgstr "Қосымша"
+
+msgid "plugins.themes.vestnik.a11y.spacing"
+msgstr "Аралықтар"
+
+msgid "plugins.themes.vestnik.a11y.sans"
+msgstr "Әріпшесіз қаріп"
+
+msgid "plugins.themes.vestnik.a11y.links"
+msgstr "Сілтемелерді асты сызу"
+
+msgid "plugins.themes.vestnik.a11y.grayImages"
+msgstr "Ақ-қара суреттер"
+
+msgid "plugins.themes.vestnik.a11y.noImages"
+msgstr "Суреттерді жасыру"
+
+msgid "plugins.themes.vestnik.a11y.noMotion"
+msgstr "Анимациясыз"
+
+msgid "plugins.themes.vestnik.a11y.speak"
+msgstr "Белгіленгенді дыбыстау"
+
+msgid "plugins.themes.vestnik.a11y.reset"
+msgstr "Баптауды тастау"

@@ -1043,3 +1043,54 @@ msgstr "На этот адрес придёт письмо для подтвер
 
 msgid "plugins.themes.vestnik.register.usernameHint"
 msgstr "Латинские строчные буквы и цифры, между ними можно «-» или «_». Например: ivanov_a."
+
+msgid "plugins.themes.vestnik.a11y.button"
+msgstr "Для слабовидящих"
+
+msgid "plugins.themes.vestnik.a11y.title"
+msgstr "Версия для слабовидящих"
+
+msgid "plugins.themes.vestnik.a11y.fontSize"
+msgstr "Размер шрифта"
+
+msgid "plugins.themes.vestnik.a11y.colors"
+msgstr "Цвета"
+
+msgid "plugins.themes.vestnik.a11y.normal"
+msgstr "Обычные"
+
+msgid "plugins.themes.vestnik.a11y.dark"
+msgstr "Белое на чёрном"
+
+msgid "plugins.themes.vestnik.a11y.yellow"
+msgstr "Жёлтое на чёрном"
+
+msgid "plugins.themes.vestnik.a11y.light"
+msgstr "Чёрное на белом"
+
+msgid "plugins.themes.vestnik.a11y.more"
+msgstr "Дополнительно"
+
+msgid "plugins.themes.vestnik.a11y.spacing"
+msgstr "Интервалы"
+
+msgid "plugins.themes.vestnik.a11y.sans"
+msgstr "Шрифт без засечек"
+
+msgid "plugins.themes.vestnik.a11y.links"
+msgstr "Подчеркнуть ссылки"
+
+msgid "plugins.themes.vestnik.a11y.grayImages"
+msgstr "Чёрно-белые картинки"
+
+msgid "plugins.themes.vestnik.a11y.noImages"
+msgstr "Скрыть картинки"
+
+msgid "plugins.themes.vestnik.a11y.noMotion"
+msgstr "Без анимации"
+
+msgid "plugins.themes.vestnik.a11y.speak"
+msgstr "Озвучить выделенное"
+
+msgid "plugins.themes.vestnik.a11y.reset"
+msgstr "Сбросить настройки"

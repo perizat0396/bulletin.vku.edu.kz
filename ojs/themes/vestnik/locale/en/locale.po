@@ -1043,3 +1043,54 @@ msgstr "A confirmation email will be sent to this address. It is not shown on th
 
 msgid "plugins.themes.vestnik.register.usernameHint"
 msgstr "Lowercase Latin letters and digits, optionally joined by “-” or “_”. For example: ivanov_a."
+
+msgid "plugins.themes.vestnik.a11y.button"
+msgstr "Accessibility"
+
+msgid "plugins.themes.vestnik.a11y.title"
+msgstr "Accessibility settings"
+
+msgid "plugins.themes.vestnik.a11y.fontSize"
+msgstr "Text size"
+
+msgid "plugins.themes.vestnik.a11y.colors"
+msgstr "Colors"
+
+msgid "plugins.themes.vestnik.a11y.normal"
+msgstr "Default"
+
+msgid "plugins.themes.vestnik.a11y.dark"
+msgstr "White on black"
+
+msgid "plugins.themes.vestnik.a11y.yellow"
+msgstr "Yellow on black"
+
+msgid "plugins.themes.vestnik.a11y.light"
+msgstr "Black on white"
+
+msgid "plugins.themes.vestnik.a11y.more"
+msgstr "More"
+
+msgid "plugins.themes.vestnik.a11y.spacing"
+msgstr "Spacing"
+
+msgid "plugins.themes.vestnik.a11y.sans"
+msgstr "Sans-serif font"
+
+msgid "plugins.themes.vestnik.a11y.links"
+msgstr "Underline links"
+
+msgid "plugins.themes.vestnik.a11y.grayImages"
+msgstr "Grayscale images"
+
+msgid "plugins.themes.vestnik.a11y.noImages"
+msgstr "Hide images"
+
+msgid "plugins.themes.vestnik.a11y.noMotion"
+msgstr "No animation"
+
+msgid "plugins.themes.vestnik.a11y.speak"
+msgstr "Read selection aloud"
+
+msgid "plugins.themes.vestnik.a11y.reset"
+msgstr "Reset settings"

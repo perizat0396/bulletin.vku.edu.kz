@@ -1,0 +1,399 @@
+/**
+ * Обновлённый вид по референсу: светлая шапка, тёмно-синий герой, скруглённые
+ * карточки и кнопки-«таблетки», бегущая синяя лента. Подключается после
+ * index.less и только переопределяет его.
+ */
+@rf-blue: #3b63f2;
+@rf-blue-dark: #2748c9;
+@rf-navy: #0d1445;
+@rf-ink: #101a3f;
+@rf-grey: #f4f5f8;
+@rf-line: #e3e7f2;
+@rf-radius: 18px;
+@rf-shadow: 0 10px 30px rgba(16, 26, 63, 0.08);
+
+body {
+	color: @rf-ink;
+	background: #fff;
+}
+
+// ---- Шапка: белая, тёмный текст, синий акцент -----------------------------
+.pkp_structure_head {
+	background: #fff;
+	border-bottom: 1px solid @rf-line;
+	box-shadow: none;
+}
+
+.vestnik_topbar {
+	background: @rf-grey;
+	border-bottom: 1px solid @rf-line;
+
+	&, a, .vestnik_topbar__site, .pkp_navigation_user > li > a {
+		color: @rf-ink;
+	}
+	a:hover { color: @rf-blue; }
+}
+
+.pkp_site_name_wrapper .pkp_site_name,
+.pkp_site_name_wrapper .pkp_site_name a,
+.vestnik_masthead__brand,
+.vestnik_masthead__series {
+	color: @rf-ink;
+}
+.vestnik_masthead__brand { font-weight: 700; }
+.vestnik_masthead__series { color: @rf-blue; }
+
+.pkp_navigation_primary_row { background: #fff; }
+.pkp_navigation_primary > li > a {
+	color: @rf-ink;
+	font-weight: 500;
+	border-radius: 999px;
+}
+.pkp_navigation_primary > li > a:hover,
+.pkp_navigation_primary > li > a:focus,
+.pkp_navigation_primary > li.current > a {
+	background: rgba(59, 99, 242, 0.1);
+	color: @rf-blue-dark;
+}
+
+// ---- Кнопки-«таблетки» ------------------------------------------------------
+.vestnik_actions__primary,
+.vestnik_publish__actions a:first-child,
+.pkp_button,
+a.cmp_button,
+button.cmp_button,
+.cmp_button_wire {
+	border-radius: 999px;
+}
+.vestnik_actions__primary,
+.pkp_button_primary,
+a.cmp_button.primary {
+	background: @rf-blue;
+	border-color: @rf-blue;
+	color: #fff;
+	&:hover { background: @rf-blue-dark; border-color: @rf-blue-dark; }
+}
+
+// ---- Герой: тёмно-синий, как на референсе -----------------------------------
+.vestnik_hero {
+	position: relative;
+	margin-top: 1.5rem;
+	padding: 2.5rem clamp(1.25rem, 4vw, 3.5rem);
+	border-radius: @rf-radius;
+	color: #fff;
+	background:
+		radial-gradient(1200px 400px at 85% 0%, rgba(59, 99, 242, 0.45), transparent 60%),
+		linear-gradient(135deg, #141c5c 0%, @rf-navy 100%);
+	overflow: hidden;
+
+	h1, .vestnik_hero__lead, .vestnik_hero__facts, .vestnik_hero__facts dt,
+	.vestnik_hero__facts dd, .vestnik_hero__issn, .vestnik_hero__issn li {
+		color: #fff;
+	}
+	h1 { font-weight: 700; letter-spacing: -0.01em; }
+	.vestnik_hero__lead { color: rgba(255, 255, 255, 0.82); }
+	a { color: #fff; }
+}
+.vestnik_hero__kicker {
+	color: #cfd8ff;
+	&::before {
+		content: "// ";
+		color: #7e9bff;
+		font-weight: 700;
+	}
+}
+.vestnik_hero__back {
+	color: #cfd8ff;
+}
+
+// Бегущая лента под героем (используем пустой «орнамент»).
+.vestnik_ornament--journal {
+	position: relative;
+	height: 3.25rem;
+	margin: 1.25rem 0 0;
+	background: @rf-blue;
+	border-radius: 14px;
+	overflow: hidden;
+	background-image: none;
+
+	&::before {
+		content: "Научный журнал ✻ Открытый доступ ✻ Каз · Рус · Eng ✻ Рецензирование ✻ DOI ✻ Научный журнал ✻ Открытый доступ ✻ Каз · Рус · Eng ✻ Рецензирование ✻ DOI ✻ ";
+		position: absolute;
+		left: 0;
+		top: 0;
+		line-height: 3.25rem;
+		white-space: nowrap;
+		color: #fff;
+		font-weight: 600;
+		font-size: 1.1rem;
+		letter-spacing: 0.02em;
+		animation: rf-marquee 38s linear infinite;
+	}
+}
+@keyframes rf-marquee {
+	to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+	.vestnik_ornament--journal::before { animation: none; }
+}
+
+// ---- Блоки и карточки -------------------------------------------------------
+.vestnik_publish,
+.vestnik_profile,
+.vestnik_issues,
+.vestnik_aside_links {
+	border-radius: @rf-radius;
+	border: 1px solid @rf-line;
+	background: #fff;
+	box-shadow: @rf-shadow;
+}
+.vestnik_publish { background: @rf-grey; box-shadow: none; }
+
+.vestnik_publish h2,
+.vestnik_profile h2,
+.vestnik_issues h2,
+.vestnik_journal h2 {
+	font-weight: 700;
+	letter-spacing: -0.01em;
+	&::before {
+		content: "// ";
+		color: @rf-blue;
+		font-weight: 700;
+	}
+}
+
+.vestnik_publish__steps > li {
+	border-radius: 14px;
+	background: #fff;
+	box-shadow: @rf-shadow;
+}
+
+a { color: @rf-blue-dark; }
+
+// ---- Подвал -----------------------------------------------------------------
+.pkp_structure_footer_wrapper {
+	background: @rf-navy;
+	&, a, h2, h3, p, li { color: #e6ebff; }
+	a:hover { color: #fff; }
+}
+
+// ---- Языки под иконкой ------------------------------------------------------
+.vestnik_langs { display: none; }
+
+.vestnik_lang {
+	position: relative;
+
+	&__toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.3rem 0.7rem;
+		border: 1px solid @rf-line;
+		border-radius: 999px;
+		background: #fff;
+		color: @rf-ink;
+		font: inherit;
+		font-weight: 600;
+		cursor: pointer;
+		&:hover { border-color: @rf-blue; color: @rf-blue; }
+	}
+	&__icon { width: 1.1em; height: 1.1em; }
+	&__list {
+		position: absolute;
+		right: 0;
+		top: calc(100% + 6px);
+		z-index: 50;
+		min-width: 9rem;
+		margin: 0;
+		padding: 0.35rem;
+		list-style: none;
+		background: #fff;
+		border: 1px solid @rf-line;
+		border-radius: 14px;
+		box-shadow: @rf-shadow;
+		&[hidden] { display: none; }
+		a {
+			display: block;
+			padding: 0.5rem 0.75rem;
+			border-radius: 10px;
+			color: @rf-ink;
+			text-decoration: none;
+			&:hover { background: rgba(59, 99, 242, 0.1); }
+			&[aria-current] { background: @rf-blue; color: #fff; }
+		}
+	}
+}
+
+// ---- Панель доступности -----------------------------------------------------
+.vestnik_a11y {
+	position: relative;
+
+	&__toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding: 0.3rem 0.7rem;
+		border: 1px solid @rf-blue;
+		border-radius: 999px;
+		background: @rf-blue;
+		color: #fff;
+		font: inherit;
+		font-weight: 600;
+		cursor: pointer;
+		&:hover { background: @rf-blue-dark; }
+	}
+	&__icon { width: 1.15em; height: 1.15em; }
+	&__panel {
+		position: absolute;
+		right: 0;
+		top: calc(100% + 6px);
+		z-index: 60;
+		width: 19rem;
+		max-width: 92vw;
+		padding: 1rem;
+		background: #fff;
+		color: @rf-ink;
+		border: 1px solid @rf-line;
+		border-radius: 16px;
+		box-shadow: 0 18px 40px rgba(16, 26, 63, 0.18);
+		&[hidden] { display: none; }
+		h2 { margin: 0 0 0.6rem; font-size: 1rem; &::before { content: none; } }
+	}
+	&__group { margin: 0 0 0.8rem; padding: 0; border: 0; }
+	&__legend { margin-bottom: 0.35rem; font-weight: 600; font-size: 0.85rem; }
+	&__row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+	&__btn {
+		padding: 0.4rem 0.8rem;
+		border: 1px solid @rf-line;
+		border-radius: 999px;
+		background: @rf-grey;
+		color: @rf-ink;
+		font: inherit;
+		cursor: pointer;
+		&:hover { border-color: @rf-blue; }
+		&[aria-pressed="true"] { background: @rf-blue; border-color: @rf-blue; color: #fff; }
+	}
+	&__reset { width: 100%; margin-top: 0.2rem; }
+}
+
+// ---- Режимы доступности (классы на <html>) ---------------------------------
+html.a11y-font-1 { font-size: 112.5%; }
+html.a11y-font-2 { font-size: 125%; }
+html.a11y-font-3 { font-size: 150%; }
+
+html.a11y-spacing body { letter-spacing: 0.05em; word-spacing: 0.12em; line-height: 1.8; }
+html.a11y-spacing p, html.a11y-spacing li { line-height: 1.8; }
+
+html.a11y-font-sans body, html.a11y-font-sans body * { font-family: Arial, Verdana, sans-serif !important; }
+
+html.a11y-links a { text-decoration: underline !important; text-underline-offset: 3px; }
+
+html.a11y-images img, html.a11y-images .vestnik_cover { filter: grayscale(1); }
+html.a11y-noimages img { visibility: hidden; }
+
+html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after {
+	animation: none !important;
+	transition: none !important;
+}
+
+// Контрастные темы: белое на чёрном, жёлтое на чёрном, чёрное на белом.
+html.a11y-contrast-dark, html.a11y-contrast-yellow, html.a11y-contrast-light {
+	body, .pkp_structure_page, .pkp_structure_head, .pkp_structure_content, .pkp_structure_main,
+	.vestnik_topbar, .pkp_navigation_primary_row, .vestnik_hero, .vestnik_publish, .vestnik_profile,
+	.vestnik_issues, .vestnik_aside_links, .vestnik_publish__steps > li,
+	.pkp_structure_footer_wrapper, .pkp_structure_sidebar, .vestnik_a11y__panel,
+	.vestnik_lang__list, .vestnik_lang__toggle {
+		background: var(--a11y-bg) !important;
+		background-image: none !important;
+		color: var(--a11y-fg) !important;
+		box-shadow: none !important;
+		border-color: var(--a11y-fg) !important;
+	}
+	body *:not(img):not(svg):not(path) { color: var(--a11y-fg) !important; border-color: var(--a11y-fg) !important; }
+	a, a * { color: var(--a11y-link) !important; text-decoration: underline !important; }
+	.vestnik_ornament--journal { display: none; }
+	.vestnik_a11y__btn, .vestnik_a11y__toggle, .vestnik_actions__primary {
+		background: var(--a11y-bg) !important;
+		color: var(--a11y-fg) !important;
+		border: 2px solid var(--a11y-fg) !important;
+	}
+	.vestnik_a11y__btn[aria-pressed="true"] {
+		background: var(--a11y-fg) !important;
+		color: var(--a11y-bg) !important;
+	}
+}
+html.a11y-contrast-dark { --a11y-bg: #000; --a11y-fg: #fff; --a11y-link: #7fd4ff; }
+html.a11y-contrast-yellow { --a11y-bg: #000; --a11y-fg: #ffe600; --a11y-link: #ffe600; }
+html.a11y-contrast-light { --a11y-bg: #fff; --a11y-fg: #000; --a11y-link: #0000cc; }
+
+// Заметный фокус для клавиатуры всегда.
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+	outline: 3px solid #ff9f1a;
+	outline-offset: 2px;
+}
+
+// ---- Правки по результатам просмотра ----------------------------------------
+// Логотип университета белый: ставим на тёмно-синюю подложку.
+.vestnik_masthead__logo {
+	box-sizing: content-box;
+	width: 3.4rem !important;
+	height: auto !important;
+	padding: 0.7rem 0.55rem;
+	border-radius: 16px;
+	background: @rf-navy;
+}
+
+@media (min-width: 992px) {
+	.vestnik_topbar .vestnik_topbar__form {
+		input {
+			border: 1px solid @rf-line;
+			border-right: 0;
+			background: #fff;
+			color: @rf-ink;
+			&::placeholder { color: #6b7597; }
+		}
+		button {
+			background: @rf-blue;
+			color: #fff;
+			border-color: @rf-blue;
+		}
+	}
+}
+.vestnik_topbar__search { color: @rf-ink; }
+
+.vestnik_journal .vestnik_hero {
+	background:
+		radial-gradient(1200px 420px at 85% 0%, rgba(59, 99, 242, 0.5), transparent 60%),
+		linear-gradient(135deg, #17206a 0%, @rf-navy 100%) !important;
+	border-radius: @rf-radius;
+}
+.vestnik_journal .vestnik_ornament--journal {
+	background: @rf-blue !important;
+	opacity: 1 !important;
+	border-radius: 14px;
+}
+
+.vestnik_journal .vestnik_hero::before {
+	background: radial-gradient(900px 380px at 90% 0%, rgba(59, 99, 242, 0.55), transparent 65%), linear-gradient(135deg, #17206a 0%, @rf-navy 100%) !important;
+}
+html .pkp_navigation_primary_wrapper .pkp_navigation_primary > li > a {
+	color: @rf-ink !important;
+	&:hover, &:focus { color: @rf-blue-dark !important; background: rgba(59, 99, 242, 0.1) !important; }
+}
+
+// Контрастные темы сильнее всех правил выше.
+html.a11y-contrast-dark, html.a11y-contrast-yellow, html.a11y-contrast-light {
+	.vestnik_journal .vestnik_hero,
+	.vestnik_journal .vestnik_hero::before {
+		background: var(--a11y-bg) !important;
+	}
+	.vestnik_journal .vestnik_hero { border: 2px solid var(--a11y-fg) !important; }
+	.vestnik_masthead__logo { background: #000 !important; }
+	.pkp_navigation_primary_wrapper .pkp_navigation_primary > li > a,
+	.pkp_navigation_primary_wrapper .pkp_navigation_primary > li > a:hover {
+		color: var(--a11y-link) !important;
+		background: transparent !important;
+	}
+	.vestnik_hero__kicker, .vestnik_hero__kicker::before { color: var(--a11y-fg) !important; }
+	.vestnik_cover { filter: none; }
+}

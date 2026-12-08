@@ -46,18 +46,62 @@
 							{assign var="contextLocales" value=$vestnikSiteLocales}
 						{/if}
 						{if $contextLocales && $contextLocales|@count > 1}
-								<ul class="vestnik_langs" aria-label="{translate|escape key="common.language"}">
+							<div class="vestnik_lang" data-vestnik-lang>
+								<button type="button" class="vestnik_lang__toggle" aria-haspopup="true" aria-expanded="false" aria-controls="vestnikLangList" title="{translate|escape key="common.language"}">
+									<svg class="vestnik_lang__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>
+									<span>{$localeLabels[$currentLocale]|default:$currentLocale|escape}</span>
+									<span class="pkp_screen_reader">{translate key="common.language"}</span>
+								</button>
+								<ul class="vestnik_lang__list" id="vestnikLangList" hidden>
 									{foreach from=$contextLocales item=locale}
 										<li>
 											<a href="{capture assign="localeSource"}{$baseUrl}{$smarty.server.REQUEST_URI}{/capture}{url page="user" op="setLocale" path=$locale source=$localeSource}"
-												class="vestnik_langs__item{if $locale == $currentLocale} is-current{/if}"
 												lang="{$locale|escape}"{if $locale == $currentLocale} aria-current="true"{/if}>
 												{$localeLabels[$locale]|default:$locale|escape}
 											</a>
 										</li>
 									{/foreach}
 								</ul>
-							{/if}
+							</div>
+						{/if}
+
+						<div class="vestnik_a11y" data-vestnik-a11y>
+							<button type="button" class="vestnik_a11y__toggle" aria-expanded="false" aria-controls="vestnikA11yPanel">
+								<svg class="vestnik_a11y__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg>
+								<span>{translate key="plugins.themes.vestnik.a11y.button"}</span>
+							</button>
+							<div class="vestnik_a11y__panel" id="vestnikA11yPanel" role="dialog" aria-label="{translate|escape key="plugins.themes.vestnik.a11y.title"}" hidden>
+								<h2>{translate key="plugins.themes.vestnik.a11y.title"}</h2>
+								<fieldset class="vestnik_a11y__group"><legend class="vestnik_a11y__legend">{translate key="plugins.themes.vestnik.a11y.fontSize"}</legend>
+									<div class="vestnik_a11y__row">
+										<button type="button" class="vestnik_a11y__btn" data-a11y="font" data-value="0" aria-pressed="true">A</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="font" data-value="1" aria-pressed="false" style="font-size:1.1em">A+</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="font" data-value="2" aria-pressed="false" style="font-size:1.25em">A++</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="font" data-value="3" aria-pressed="false" style="font-size:1.4em">A+++</button>
+									</div>
+								</fieldset>
+								<fieldset class="vestnik_a11y__group"><legend class="vestnik_a11y__legend">{translate key="plugins.themes.vestnik.a11y.colors"}</legend>
+									<div class="vestnik_a11y__row">
+										<button type="button" class="vestnik_a11y__btn" data-a11y="contrast" data-value="" aria-pressed="true">{translate key="plugins.themes.vestnik.a11y.normal"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="contrast" data-value="dark" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.dark"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="contrast" data-value="yellow" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.yellow"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="contrast" data-value="light" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.light"}</button>
+									</div>
+								</fieldset>
+								<fieldset class="vestnik_a11y__group"><legend class="vestnik_a11y__legend">{translate key="plugins.themes.vestnik.a11y.more"}</legend>
+									<div class="vestnik_a11y__row">
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="spacing" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.spacing"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="font-sans" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.sans"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="links" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.links"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="images" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.grayImages"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="noimages" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.noImages"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="toggle" data-value="motion" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.noMotion"}</button>
+										<button type="button" class="vestnik_a11y__btn" data-a11y="speak" aria-pressed="false">{translate key="plugins.themes.vestnik.a11y.speak"}</button>
+									</div>
+								</fieldset>
+								<button type="button" class="vestnik_a11y__btn vestnik_a11y__reset" data-a11y="reset">{translate key="plugins.themes.vestnik.a11y.reset"}</button>
+							</div>
+						</div>
 
 						{if $requestedPage !== 'search'}
 							{* Поле поиска на ПК, как у Жетысу; на телефоне - ссылка ниже. На портале ищет по всем сериям. *}
