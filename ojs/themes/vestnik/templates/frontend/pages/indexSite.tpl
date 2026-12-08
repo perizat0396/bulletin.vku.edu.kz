@@ -16,25 +16,47 @@
 
 	{include file="frontend/objects/announcements_list.tpl" numAnnouncements=$numAnnouncementsHomepage}
 
-	{* О портале: слева название, текст и числа, справа общая обложка с гербом. *}
-	<section class="vestnik_about vestnik_about--portal" aria-labelledby="vestnikPortalTitle">
-		<div class="vestnik_about__text">
-			<h1 id="vestnikPortalTitle">{$siteTitle|escape}</h1>
-			<div class="vestnik_about__lead">
-				<p>{translate key="plugins.themes.vestnik.home.portal.text"}</p>
-			</div>
-			{if $vestnikPortalFacts}
-				<ul class="vestnik_about__stats">
-					<li><b>{$vestnikPortalFacts.series}</b><span>{translate key="plugins.themes.vestnik.site.facts.series"}</span></li>
-					{if $vestnikPortalFacts.sections}<li><b>{$vestnikPortalFacts.sections}</b><span>{translate key="plugins.themes.vestnik.site.facts.sections"}</span></li>{/if}
-					{if $vestnikPortalFacts.articles}<li><b>{$vestnikPortalFacts.articles}</b><span>{translate key="plugins.themes.vestnik.site.facts.articles"}</span></li>{/if}
+	{* Первый экран портала - как у серий: синий блок на всю ширину, слева название,
+	   текст и числа, справа общая обложка и карточки. *}
+	<div class="vestnik_journal vestnik_portal_hero">
+		<header class="vestnik_hero" aria-labelledby="vestnikPortalTitle">
+			<div class="vestnik_hero__text">
+				<h1 id="vestnikPortalTitle"><span class="vestnik_hero__series">{$siteTitle|escape}</span></h1>
+				<div class="vestnik_hero__lead">
+					<p>{translate key="plugins.themes.vestnik.home.portal.text"}</p>
+				</div>
+				<ul class="vestnik_hero__stats">
+					<li><b>1999</b><span>{translate key="plugins.themes.vestnik.home.stat.since"}</span></li>
+					{if $vestnikPortalFacts}
+						<li><b>{$vestnikPortalFacts.series}</b><span>{translate key="plugins.themes.vestnik.site.facts.series"}</span></li>
+						{if $vestnikPortalFacts.sections}<li><b>{$vestnikPortalFacts.sections}</b><span>{translate key="plugins.themes.vestnik.site.facts.sections"}</span></li>{/if}
+					{/if}
 				</ul>
-			{/if}
-		</div>
-		<div class="vestnik_about__cover" aria-hidden="true">
-			{include file="frontend/components/vestnikCover2.tpl" path="all"}
-		</div>
-	</section>
+				<p class="vestnik_actions vestnik_hero__actions">
+					<a class="vestnik_actions__primary" href="#vestnikSeriesTitle">{translate key="plugins.themes.vestnik.action.chooseSeries"} <span aria-hidden="true">&darr;</span></a>
+				</p>
+			</div>
+			<div class="vestnik_hero__side">
+				<div class="vestnik_hero__cover" aria-hidden="true">{include file="frontend/components/vestnikCover2.tpl" path="all"}</div>
+				<aside class="vestnik_hero__cards">
+					<div class="vestnik_glass vestnik_glass--accent">
+						<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.passport.languages"}</span>
+						<b>{translate key="plugins.themes.vestnik.passport.languages.value"}</b>
+					</div>
+					<div class="vestnik_glass">
+						<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.passport.frequency"}</span>
+						<b>{translate key="plugins.themes.vestnik.journal.frequency"}</b>
+						<span>{translate key="plugins.themes.vestnik.journal.since"}</span>
+					</div>
+					<div class="vestnik_glass">
+						<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.openAccess"}</span>
+						<b>{translate key="plugins.themes.vestnik.passport.review.value"}</b>
+						<span>{translate key="plugins.themes.vestnik.passport.review"}</span>
+					</div>
+				</aside>
+			</div>
+		</header>
+	</div>
 
 	<section class="vestnik_portal2__series journals" aria-labelledby="vestnikSeriesTitle">
 		<h2 id="vestnikSeriesTitle" class="vestnik_series_title">{translate key="plugins.themes.vestnik.footer.series"}</h2>

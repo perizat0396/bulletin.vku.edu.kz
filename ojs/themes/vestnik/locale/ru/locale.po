@@ -1151,3 +1151,6 @@ msgstr "Публикационная этика"
 
 msgid "plugins.themes.vestnik.authorsBox.guidelines"
 msgstr "Требования к рукописи"
+
+msgid "plugins.themes.vestnik.action.chooseSeries"
+msgstr "Выбрать серию"

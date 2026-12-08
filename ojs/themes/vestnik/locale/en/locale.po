@@ -1151,3 +1151,6 @@ msgstr "Publication ethics"
 
 msgid "plugins.themes.vestnik.authorsBox.guidelines"
 msgstr "Manuscript requirements"
+
+msgid "plugins.themes.vestnik.action.chooseSeries"
+msgstr "Choose a series"

@@ -1183,3 +1183,6 @@ msgstr "Жарияланым этикасы"
 
 msgid "plugins.themes.vestnik.authorsBox.guidelines"
 msgstr "Қолжазбаға қойылатын талаптар"
+
+msgid "plugins.themes.vestnik.action.chooseSeries"
+msgstr "Серияны таңдау"
