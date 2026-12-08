@@ -31,37 +31,12 @@
 		   телефоне меню - шторка по кнопке-«бургеру». *}
 		<header class="pkp_structure_head vh" id="headerNavigationContainer" role="banner">
 			{include file="frontend/components/skipLinks.tpl"}
-			<div class="vh__bar">
-				{capture assign="homeUrl"}{url page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}{/capture}
-				<a href="{$homeUrl}" class="vh__brand">
-					{if $displayPageHeaderLogo}
-						<img class="vh__logo" src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}" alt="" />
-					{else}
-						<img class="vh__logo" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/university-logo.svg" alt="" width="114" height="122" />
-					{/if}
-					<span class="vh__title">
-						<span class="vh__brandname">{$vestnikTitle.brand|escape}</span>
-						{if $vestnikTitle.series}<span class="vh__series">{$vestnikTitle.series|escape}</span>{/if}
-					</span>
-				</a>
-
-				{capture assign="primaryMenu"}
-					{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary"}
-				{/capture}
-
-				<nav class="vh__nav" id="vestnikSiteNav" aria-label="{translate|escape key="common.navigation.site"}">
-					<a id="siteNav"></a>
-					{$primaryMenu}
-					<div class="vh__drawer_extra">
-						<a class="vh__cta" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">&rarr;</span></a>
-						<div class="vh__user vh__user--drawer">
-							{load_menu name="user" id="navigationUserDrawer" ulClass="pkp_navigation_user" liClass="profile"}
-						</div>
-						<a class="vh__univ" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
-					</div>
-				</nav>
-
-				<div class="vh__tools">
+			{* Верхняя строка: сайт университета слева; справа доступность, поиск,
+			   язык и вход. Нижняя строка: герб, название и основное меню. *}
+			<div class="vh__top">
+				<div class="vh__wrap">
+					<a class="vh__univ vh__univ--top" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
+					<div class="vh__tools">
 					{assign var="localeLabels" value=["ru" => "РУС", "kk" => "ҚАЗ", "en" => "ENG"]}
 					{if $currentContext}
 						{assign var="contextLocales" value=$currentContext->getSupportedLocales()}
@@ -126,13 +101,48 @@
 						</div>
 					</div>
 
-					<a class="vh__icon vh__search" href="{url page="search"}" title="{translate|escape key="common.search"}">
-						<span class="fa fa-search" aria-hidden="true"></span>
-						<span class="pkp_screen_reader">{translate key="common.search"}</span>
-					</a>
-					<div class="vh__user vh__user--bar">
-						{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
+						<a class="vh__icon vh__search" href="{url page="search"}" title="{translate|escape key="common.search"}">
+							<span class="fa fa-search" aria-hidden="true"></span>
+							<span class="pkp_screen_reader">{translate key="common.search"}</span>
+						</a>
+						<div class="vh__user vh__user--bar">
+							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
+						</div>
 					</div>
+				</div>
+			</div>
+
+			<div class="vh__main">
+				<div class="vh__wrap">
+					{capture assign="homeUrl"}{url page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}{/capture}
+					<a href="{$homeUrl}" class="vh__brand">
+						{if $displayPageHeaderLogo}
+							<img class="vh__logo" src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}" alt="" />
+						{else}
+							<img class="vh__logo" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/university-logo.svg" alt="" width="114" height="122" />
+						{/if}
+						<span class="vh__title">
+							<span class="vh__brandname">{$vestnikTitle.brand|escape}</span>
+							{if $vestnikTitle.series}<span class="vh__series">{$vestnikTitle.series|escape}</span>{/if}
+						</span>
+					</a>
+
+					{capture assign="primaryMenu"}
+						{load_menu name="primary" id="navigationPrimary" ulClass="pkp_navigation_primary"}
+					{/capture}
+
+					<nav class="vh__nav" id="vestnikSiteNav" aria-label="{translate|escape key="common.navigation.site"}">
+						<a id="siteNav"></a>
+						{$primaryMenu}
+						<div class="vh__drawer_extra">
+							<a class="vh__cta" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">&rarr;</span></a>
+							<div class="vh__user vh__user--drawer">
+								{load_menu name="user" id="navigationUserDrawer" ulClass="pkp_navigation_user" liClass="profile"}
+							</div>
+							<a class="vh__univ" href="https://www.vku.edu.kz" rel="noopener external" target="_blank">{translate key="plugins.themes.vestnik.universitySite"} &nearr;</a>
+						</div>
+					</nav>
+
 					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 					<button class="vh__burger" type="button" aria-expanded="false" aria-controls="vestnikSiteNav">
 						<span class="vh__burger_lines" aria-hidden="true"></span>
