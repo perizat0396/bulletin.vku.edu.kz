@@ -1866,3 +1866,25 @@ html .vestnik_journal .vestnik_glass {
 	html .vh .vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 12.5rem !important; }
 }
 html .vh .vh__main .vh__series { display: none !important; }
+
+// Первый экран серии: текст «О журнале» с цифрами, справа небольшая обложка и карточки
+html .vestnik_journal .vestnik_hero { grid-template-columns: minmax(0, 1fr) auto !important; }
+.vestnik_hero__side { display: flex; align-items: center; gap: 1.25rem; position: relative; z-index: 1; }
+.vestnik_hero__cover {
+	width: 10.5rem; flex: none;
+	.vcov { width: 100%; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+	img { display: block; width: 100%; border-radius: 10px; transform: rotate(-3deg); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
+}
+html .vestnik_journal .vestnik_hero__cards { width: 14.5rem; }
+html .vestnik_journal .vestnik_glass { padding: 0.7rem 0.9rem !important; b { font-size: 0.92rem !important; } span, li { font-size: 0.74rem !important; } }
+.vestnik_hero__stats {
+	display: flex; gap: 2rem; list-style: none; margin: 1.25rem 0 0; padding: 0;
+	li { display: flex; flex-direction: column; gap: 0.15rem; }
+	b { font-size: 1.6rem; line-height: 1; color: #fff; font-weight: 800; }
+	span { font-size: 0.78rem !important; color: rgba(255, 255, 255, 0.72); }
+}
+@media (max-width: 1099px) { .vestnik_hero__cover { display: none; } }
+@media (max-width: 899px) { .vestnik_hero__side { flex-direction: column; align-items: stretch; } html .vestnik_journal .vestnik_hero__cards { width: auto; } }
+// Тематика и разделы: снова водяной заголовок, сетка ровно по заголовку
+html .vestnik_journal .vestnik_services__grid { padding: 0 !important; margin: 0 !important; }
+html .vestnik_journal .vestnik_services::after { font-size: ~"clamp(2.2rem, 5.6vw, 4.8rem)"; top: 1.2rem; }

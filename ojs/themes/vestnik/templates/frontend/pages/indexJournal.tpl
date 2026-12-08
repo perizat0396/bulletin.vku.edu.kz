@@ -42,8 +42,13 @@
 			{* Описание серии из настроек журнала; пока редакция его не
 			   написала - общее описание журнала из ТЗ. *}
 			<div class="vestnik_hero__lead">
-				<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>
+				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.home.about.text"}</p>{/if}
 			</div>
+			<ul class="vestnik_hero__stats">
+				<li><b>1999</b><span>{translate key="plugins.themes.vestnik.home.stat.since"}</span></li>
+				<li><b>4</b><span>{translate key="plugins.themes.vestnik.home.stat.frequency"}</span></li>
+				<li><b>3</b><span>{translate key="plugins.themes.vestnik.home.stat.languages"}</span></li>
+			</ul>
 			<p class="vestnik_actions vestnik_hero__actions">
 				<a class="vestnik_actions__primary" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a>
 				<a class="vestnik_hero__link" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions" anchor="authorGuidelines"}">{translate key="plugins.themes.vestnik.action.authorInfo"}</a>
@@ -70,6 +75,8 @@
 				<div><dt>{translate key="plugins.themes.vestnik.passport.languages"}</dt><dd>{translate key="plugins.themes.vestnik.passport.languages.value"}</dd></div>
 			</dl>
 		</div>
+		<div class="vestnik_hero__side">
+		<div class="vestnik_hero__cover" aria-hidden="true">{if $issueCover}<img src="{$issueCover|escape}" alt="">{else}{include file="frontend/components/vestnikCover2.tpl" path=$currentJournal->getPath()}{/if}</div>
 		<aside class="vestnik_hero__cards" aria-label="{translate|escape key="plugins.themes.vestnik.hero.cardsLabel"}">
 			{if $vestnikDeadline}
 				<div class="vestnik_glass vestnik_glass--accent">
@@ -92,42 +99,14 @@
 				<span>{translate key="plugins.themes.vestnik.passport.review"}</span>
 			</div>
 		</aside>
-		{if $issueCover}
-			<img class="vestnik_hero__image" src="{$issueCover|escape}" alt="{$issue->getLocalizedCoverImageAltText()|escape|default:''}">
-		{else}
-			{include file="frontend/components/vestnikCover.tpl" series=$vestnikTitle.series}
-		{/if}
+		</div>
 	</header>
 
 
-	{* О журнале: коллаж картинок по сферам серии (c1-c4.jpg или заглушки .svg),
-	   текст, три числа и подпись; как блок «About Us» в макете. *}
-	<section class="vestnik_about" aria-labelledby="vestnikAboutTitle">
-		<div class="vestnik_fan" aria-hidden="true">
-			{include file="frontend/components/vestnikCover2.tpl" path=$currentJournal->getPath() issn=$printIssn|default:$onlineIssn}
-		</div>
-		<div class="vestnik_about__text">
-			<h2 id="vestnikAboutTitle">{translate key="about.aboutContext"}</h2>
-			<div class="vestnik_about__lead">
-				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.home.about.text"}</p>{/if}
-			</div>
-			<ul class="vestnik_about__stats">
-				<li><b>1999</b><span>{translate key="plugins.themes.vestnik.home.stat.since"}</span></li>
-				<li><b>4</b><span>{translate key="plugins.themes.vestnik.home.stat.frequency"}</span></li>
-				<li><b>3</b><span>{translate key="plugins.themes.vestnik.home.stat.languages"}</span></li>
-			</ul>
-			<p class="vestnik_about__sign">
-				{if $vestnikFacts.editors|@count}
-					{assign var="chief" value=$vestnikFacts.editors|@reset}
-					<b>{$chief.names|escape}</b><span>{$chief.role|escape}</span>
-								{/if}
-			</p>
-		</div>
-	</section>
 
 	{* Тематика и разделы карточками, как «Our Services» в макете. *}
 	{if $vestnikSections && $vestnikSections->count()}
-		<section class="vestnik_services" aria-labelledby="vestnikScopeTitle">
+		<section class="vestnik_services" data-watermark="{translate|escape key="plugins.themes.vestnik.scope"}" aria-labelledby="vestnikScopeTitle">
 			<div class="vestnik_services__head">
 				<div>
 					<h2 id="vestnikScopeTitle">{capture assign="scopeTitle"}{translate key="plugins.themes.vestnik.scope"}{/capture}{$scopeTitle|escape|regex_replace:'/(\S+)$/u':'<span>$1</span>'}</h2>
