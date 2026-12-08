@@ -2171,3 +2171,19 @@ html .vestnik_portal_hero .vestnik_hero__series { font-size: ~"clamp(1.8rem, 2.8
 @media (max-width: 767px) {
 	html body .pkp_structure_footer { padding-left: 1.75rem !important; padding-right: 1.75rem !important; }
 }
+
+// Телефон: кнопка меню без заливки, полоски тёмно-синие
+@media (max-width: 991px) {
+	html body .vh .vh__burger, html body .vh .vh__burger[aria-expanded="true"] { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+	html body .vh .vh__burger .vh__burger_lines, html body .vh .vh__burger .vh__burger_lines::before, html body .vh .vh__burger .vh__burger_lines::after { background: @rf-navy !important; }
+	html body .vh .vh__burger[aria-expanded="true"] .vh__burger_lines { background: transparent !important; }
+
+	// Языки и «для слабовидящих» - компактнее
+	html body .vh .vestnik_lang__list { min-width: 6rem !important; padding: 0.3rem !important; }
+	html body .vh .vestnik_lang__list a { font-size: 0.85rem !important; padding: 0.4rem 0.75rem !important; }
+	html body .vh .vestnik_a11y__panel { font-size: 0.82rem; padding: 0.9rem !important; }
+	html body .vh .vestnik_a11y__panel h2 { font-size: 0.95rem !important; margin-bottom: 0.5rem !important; }
+	html body .vh .vestnik_a11y__legend { font-size: 0.72rem !important; }
+	html body .vh .vestnik_a11y__btn { font-size: 0.78rem !important; padding: 0.3rem 0.55rem !important; min-height: 0 !important; }
+	html body .vh .vestnik_a11y__row { gap: 0.35rem !important; }
+}
