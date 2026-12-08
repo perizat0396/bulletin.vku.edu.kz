@@ -121,7 +121,7 @@
 
 			<div class="vh__main">
 				<div class="vh__wrap">
-					{capture assign="homeUrl"}{url page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}{/capture}
+					{* Название издания ведёт на главную всего «Вестника» - портал со всеми сериями. *}{capture assign="homeUrl"}{url journal="index" page="index" router=PKP\core\PKPApplication::ROUTE_PAGE}{/capture}
 					<a href="{$homeUrl}" class="vh__brand">
 						{if $displayPageHeaderLogo}
 							<img class="vh__logo" src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}" alt="" />

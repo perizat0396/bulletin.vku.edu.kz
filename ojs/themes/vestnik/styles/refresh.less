@@ -2039,3 +2039,26 @@ html body .vh #navigationPrimary > li > ul a:hover,
 html body .vh #navigationPrimary > li > ul a:focus {
 	background: #f1f1f8 !important; color: #4b4a8c !important; box-shadow: none !important; outline: none;
 }
+
+// Меню пользователя (после входа) и прочие выпадающие списки OJS: без стандартного
+// сине-зелёного #006798, наведение как в меню шапки
+html body .pkp_nav_list ul a:hover, html body .pkp_nav_list ul a:focus,
+html body .pkp_navigation_primary .dropdown-menu a:hover, html body .pkp_navigation_primary .dropdown-menu a:focus {
+	background: #f1f1f8 !important; border-color: transparent !important; color: #4b4a8c !important; outline: none;
+}
+html body .vh .vh__user .pkp_navigation_user > li > ul {
+	min-width: 14rem; padding: 0.35rem 0 !important; border: 1px solid @rf-line !important; border-radius: 14px !important;
+	background: #fff !important; box-shadow: 0 16px 36px rgba(13, 20, 69, 0.12) !important; overflow: hidden; z-index: 1000;
+	a { display: block; padding: 0.6rem 1.1rem !important; border: 0 !important; border-radius: 0 !important; color: @rf-ink !important; background: none !important; font-size: 0.88rem; font-weight: 500; white-space: nowrap; }
+	a:hover, a:focus { background: #f1f1f8 !important; color: #4b4a8c !important; }
+}
+
+// Все страницы одной ширины с шапкой и главной серии: до 1280px по центру
+html body .pkp_structure_content {
+	width: ~"calc(100% - 3.5rem)" !important; max-width: 1280px !important;
+	margin-left: auto !important; margin-right: auto !important; padding-left: 0 !important; padding-right: 0 !important;
+}
+@media (min-width: 1200px) {
+	html body .pkp_structure_content { width: ~"calc(100% - (2 * clamp(1.25rem, 1.5vw, 6rem)))" !important; }
+}
+html body .pkp_structure_main { padding-left: 0 !important; padding-right: 0 !important; }
