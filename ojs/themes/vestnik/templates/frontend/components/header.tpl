@@ -41,9 +41,12 @@
 							{assign var="vhEmail" value=$currentContext->getData('contactEmail')}
 							<li><a href="mailto:{$vhEmail|escape}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>{$vhEmail|escape}</a></li>
 						{/if}
-						<li class="vh__contacts-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>{translate key="plugins.themes.vestnik.header.city"}</li>
 					</ul>
 					<div class="vh__tools">
+						<a class="vh__icon vh__search" href="{url page="search"}" title="{translate|escape key="common.search"}">
+							<span class="fa fa-search" aria-hidden="true"></span>
+							<span class="pkp_screen_reader">{translate key="common.search"}</span>
+						</a>
 					{assign var="localeLabels" value=["ru" => "РУС", "kk" => "ҚАЗ", "en" => "ENG"]}
 					{if $currentContext}
 						{assign var="contextLocales" value=$currentContext->getSupportedLocales()}
@@ -108,13 +111,6 @@
 						</div>
 					</div>
 
-						<a class="vh__icon vh__search" href="{url page="search"}" title="{translate|escape key="common.search"}">
-							<span class="fa fa-search" aria-hidden="true"></span>
-							<span class="pkp_screen_reader">{translate key="common.search"}</span>
-						</a>
-						<div class="vh__user vh__user--bar">
-							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
-						</div>
 					</div>
 				</div>
 			</div>
@@ -150,6 +146,9 @@
 						</div>
 					</nav>
 
+						<div class="vh__user vh__user--bar">
+							{load_menu name="user" id="navigationUser" ulClass="pkp_navigation_user" liClass="profile"}
+						</div>
 					<a class="vh__cta vh__cta--bar" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"}</a>
 					<button class="vh__burger" type="button" aria-expanded="false" aria-controls="vestnikSiteNav">
 						<span class="vh__burger_lines" aria-hidden="true"></span>

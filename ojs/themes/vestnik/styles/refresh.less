@@ -1711,26 +1711,51 @@ html .vh__main .vh__title { max-width: none !important; }
 	.vh__main:has(#navigationPrimary li) .vh__series { display: none !important; }
 }
 
-// Общая обложка: картинка проявляется и мягко «парит», свет пульсирует
-.vcov__flask--anim {
-	animation: vcov-in 1.2s ease-out both, vcov-float 6s ease-in-out 1.2s infinite;
-	filter: saturate(1.05);
-}
-.vcov--all::after {
-	content: "";
-	position: absolute;
-	left: 50cqw; top: 95cqw;
-	width: 40cqw; height: 14cqw;
-	border-radius: 50%;
-	background: radial-gradient(closest-side, rgba(125, 102, 255, 0.45), transparent);
-	pointer-events: none;
-	animation: vcov-glow 6s ease-in-out 1.2s infinite;
-}
-@keyframes vcov-in { from { opacity: 0; transform: translateY(4cqw) scale(0.96); } to { opacity: 1; transform: none; } }
-@keyframes vcov-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2cqw); } }
-@keyframes vcov-glow { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
-@media (prefers-reduced-motion: reduce) { .vcov__flask--anim, .vcov--all::after { animation: none; } }
-
 // Логотип в шапке крупнее
 html .vh .vh__logo { width: 3.75rem !important; }
 @media (max-width: 991px) { html .vh .vh__logo { width: 2.9rem !important; } }
+
+// Общая обложка: иллюстрация рисуется линией, потом проступает заливка
+.vcov__draw { position: absolute; left: 36cqw; top: 36cqw; width: 58cqw; }
+.vdraw { display: block; width: 100%; height: auto; overflow: visible; }
+.vdraw path {
+	stroke: #4b4a8c;
+	stroke-width: 2.2;
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+	fill: transparent;
+	animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards;
+	&.thin { stroke: #8a87b8; stroke-width: 1.6; }
+	&.spark { stroke: #b2a6f2; }
+	&.fillable { animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards, vdraw-fill 1.2s ease 3.6s forwards; }
+	&.liquid { stroke: #6b52d9; }
+	&.node { stroke: #6b52d9; animation: vdraw-line 0.6s ease var(--d, 0s) forwards, vdraw-node 1s ease 3.4s forwards; }
+}
+@keyframes vdraw-line { to { stroke-dashoffset: 0; } }
+@keyframes vdraw-fill { to { fill: rgba(139, 124, 232, 0.18); } }
+@keyframes vdraw-node { to { fill: #b9a6ff; } }
+.vdraw path.liquid { animation: vdraw-line 1.6s ease-in-out var(--d, 0s) forwards, vdraw-liquid 1.2s ease 3.6s forwards; }
+@keyframes vdraw-liquid { to { fill: rgba(107, 82, 217, 0.45); } }
+@media (prefers-reduced-motion: reduce) {
+	.vdraw path, .vdraw path.fillable, .vdraw path.node, .vdraw path.liquid { animation: none; stroke-dashoffset: 0; }
+	.vdraw path.fillable { fill: rgba(139, 124, 232, 0.18); }
+	.vdraw path.liquid { fill: rgba(107, 82, 217, 0.45); }
+	.vdraw path.node { fill: #b9a6ff; }
+}
+
+// Верхняя строка: выпадающие списки поверх всего
+.vh__top { overflow: visible !important; position: relative; z-index: 60; }
+.vh__top .vh__wrap { overflow: visible; }
+.vh .vestnik_lang__list, .vh .vestnik_a11y__panel { z-index: 1000 !important; }
+.vh__top .vh__tools::before { right: -50vw; }
+
+// Регистрация и вход рядом с кнопкой «Отправить статью»
+.vh__main .vh__user--bar { display: block; margin-left: auto; }
+.vh__main .vh__user--bar .pkp_navigation_user { gap: 0.25rem; }
+.vh__main .vh__user--bar .pkp_navigation_user > li > a {
+	color: @rf-ink !important; font-weight: 600; padding: 0.5rem 0.8rem !important; border-radius: 999px;
+	&:hover { background: rgba(59, 99, 242, 0.08) !important; color: @rf-blue-dark !important; }
+}
+.vh__main .vh__user--bar + .vh__cta--bar { margin-left: 0.5rem; }
+.vh__main:has(#navigationPrimary li) .vh__user--bar { margin-left: 0; }
+@media (max-width: 991px) { .vh__main .vh__user--bar { display: none !important; } }
