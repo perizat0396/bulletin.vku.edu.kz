@@ -126,10 +126,10 @@
 						{if $displayPageHeaderLogo}
 							<img class="vh__logo" src="{$publicFilesDir}/{$displayPageHeaderLogo.uploadName|escape:"url"}" alt="" />
 						{else}
-							<img class="vh__logo" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/university-logo.svg" alt="" width="114" height="122" />
+							<img class="vh__logo" src="{$baseUrl|escape}/plugins/themes/vestnik/assets/cover/logo.png" alt="" />
 						{/if}
 						<span class="vh__title">
-							<span class="vh__brandname">{$vestnikTitle.brand|escape}</span>
+							<span class="vh__brandname">{translate key="plugins.themes.vestnik.header.brand"}</span>
 							{if $vestnikTitle.series}<span class="vh__series">{$vestnikTitle.series|escape}</span>{/if}
 						</span>
 					</a>

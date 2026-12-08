@@ -1136,3 +1136,6 @@ msgstr "Ust-Kamenogorsk, Kazakhstan"
 
 msgid "plugins.themes.vestnik.footer.cta"
 msgstr "Ready to publish <span>your research</span>?"
+
+msgid "plugins.themes.vestnik.header.brand"
+msgstr "Bulletin of Sarsen Amanzholov East Kazakhstan University"

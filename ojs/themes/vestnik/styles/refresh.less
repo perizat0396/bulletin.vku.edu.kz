@@ -1682,3 +1682,31 @@ html .vh__main .pkp_navigation_primary > li > a {
 }
 .pkp_structure_footer_wrapper, .pkp_structure_footer { padding-bottom: 0 !important; margin-bottom: 0 !important; }
 .vcov--all .vcov__note { width: auto; span { white-space: nowrap; } }
+
+// Логотип без подложки, полное название издания в две строки
+html .vh .vh__logo { padding: 0 !important; background: none !important; border-radius: 0 !important; width: 3rem !important; }
+html .vh__main .vh__brandname { white-space: normal !important; max-width: 24rem !important; font-size: 0.9rem !important; line-height: 1.25; }
+@media (min-width: 992px) and (max-width: 1299px) { html .vh__main .vh__brandname { max-width: 15rem !important; font-size: 0.78rem !important; } }
+@media (max-width: 991px) {
+	html .vh .vh__logo { width: 2.5rem !important; }
+	html .vh__main .vh__brandname { font-size: 0.7rem !important; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+}
+
+// Серии в подвале: одна колонка
+html .vestnik_footer_col--series ul { display: block !important; columns: auto !important; grid-template-columns: none !important; }
+html .vestnik_footer_col--series li { margin-bottom: 0.6rem; }
+html .vh__main .vh__title { max-width: none !important; }
+
+// Страницы серий: длинное название + меню + кнопка должны помещаться
+.vh__main:has(#navigationPrimary li) {
+	.vh__brandname { max-width: 17rem !important; font-size: 0.8rem !important; }
+	.vh__series { max-width: 17rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (min-width: 992px) and (max-width: 1599px) {
+	.vh__main:has(#navigationPrimary li) .vh__cta--bar { display: none !important; }
+	html .vh__main .pkp_navigation_primary > li > a { padding-left: 0.65rem !important; padding-right: 0.65rem !important; }
+}
+@media (min-width: 992px) and (max-width: 1299px) {
+	.vh__main:has(#navigationPrimary li) .vh__brandname { max-width: 12rem !important; font-size: 0.72rem !important; }
+	.vh__main:has(#navigationPrimary li) .vh__series { display: none !important; }
+}

@@ -1136,3 +1136,6 @@ msgstr "Усть-Каменогорск, Казахстан"
 
 msgid "plugins.themes.vestnik.footer.cta"
 msgstr "Готовы опубликовать <span>своё исследование</span>?"
+
+msgid "plugins.themes.vestnik.header.brand"
+msgstr "Вестник Восточно-Казахстанского университета им. Сарсена Аманжолова"
