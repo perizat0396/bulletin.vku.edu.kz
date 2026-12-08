@@ -1173,10 +1173,13 @@ msgid "plugins.themes.vestnik.header.brand"
 msgstr "Сәрсен Аманжолов атындағы Шығыс Қазақстан университетінің Хабаршысы"
 
 msgid "plugins.themes.vestnik.authorsBox.title"
-msgstr "Авторларға"
+msgstr "Авторларға арналған ережелер"
 
 msgid "plugins.themes.vestnik.authorsBox.review"
 msgstr "Рецензиялау"
 
 msgid "plugins.themes.vestnik.authorsBox.ethics"
 msgstr "Жарияланым этикасы"
+
+msgid "plugins.themes.vestnik.authorsBox.guidelines"
+msgstr "Қолжазбаға қойылатын талаптар"

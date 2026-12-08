@@ -1964,3 +1964,48 @@ html body .vh #navigationPrimary > li > a:hover, html body .vh #navigationPrimar
 	.vestnik_hero__side { flex-direction: column; align-items: stretch; }
 	html .vestnik_journal .vestnik_hero__cards { width: auto; }
 }
+
+// Первый экран серии на всю ширину, как шапка; содержимое по ширине шапки (1280px)
+html { overflow-x: clip; }
+html .vestnik_journal .vestnik_hero {
+	width: auto !important; max-width: none !important;
+	margin-left: ~"calc(50% - 50vw)" !important; margin-right: ~"calc(50% - 50vw)" !important; margin-top: 0 !important;
+	border-radius: 0 !important;
+	padding-left: ~"max(1.5rem, calc((100vw - 1280px) / 2 + 3rem))" !important;
+	padding-right: ~"max(1.5rem, calc((100vw - 1280px) / 2 + 3rem))" !important;
+	padding-top: 3.5rem !important; padding-bottom: 3.5rem !important;
+}
+// Обложка ровно по высоте столбика карточек
+.vestnik_hero__side { align-items: stretch !important; }
+html .vestnik_journal .vestnik_hero__cards { align-self: stretch; }
+.vestnik_hero__cover {
+	width: auto !important; position: relative; display: block;
+	.vestnik_hero__sizer { display: block; height: 100%; width: auto; }
+	.vcov, > img { position: absolute !important; inset: 0; width: 100% !important; height: 100%; transform: none !important; border-radius: 12px; }
+	> img { object-fit: cover; }
+}
+// Обложка задаёт высоту, карточки растягиваются ровно по ней
+.vestnik_hero__cover { width: 16rem !important; align-self: center; }
+.vestnik_hero__cover .vcov, .vestnik_hero__cover > img { position: relative !important; inset: auto; height: auto; aspect-ratio: 794 / 1123; }
+.vestnik_hero__side { align-items: stretch !important; }
+html .vestnik_journal .vestnik_hero__cards { display: flex !important; flex-direction: column; align-self: stretch; > * { flex: 1 1 0; display: flex; flex-direction: column; justify-content: center; } }
+html .vestnik_journal .vestnik_hero {
+	padding-left: ~"max(1.25rem, calc(50vw - 50%))" !important;
+	padding-right: ~"max(1.25rem, calc(50vw - 50%))" !important;
+}
+
+// Первый экран серии: без фоновой картинки, только синий градиент и бледный герб
+html .vestnik_journal .vestnik_hero { overflow: hidden; isolation: isolate; }
+html .vestnik_journal .vestnik_hero::before {
+	background: linear-gradient(110deg, #111a5e 0%, #18237a 55%, #22309a 100%) !important;
+	z-index: -2 !important;
+}
+html .vestnik_journal .vestnik_hero::after {
+	content: "" !important; display: block !important; position: absolute; z-index: -1;
+	width: 34rem; height: 34rem; top: 50%; left: ~"calc(50vw - 50% - 5rem)";
+	transform: translateY(-50%);
+	background: url("@{baseUrl}/plugins/themes/vestnik/assets/cover/logo.png") center / contain no-repeat !important;
+	filter: brightness(0) invert(1); opacity: 0.06; pointer-events: none;
+	border: 0 !important; border-radius: 0 !important; box-shadow: none !important; clip-path: none !important;
+}
+@media (max-width: 899px) { html .vestnik_journal .vestnik_hero::after { width: 22rem; height: 22rem; left: -6rem; top: 16rem; } }

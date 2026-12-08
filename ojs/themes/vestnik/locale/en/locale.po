@@ -1141,10 +1141,13 @@ msgid "plugins.themes.vestnik.header.brand"
 msgstr "Bulletin of Sarsen Amanzholov East Kazakhstan University"
 
 msgid "plugins.themes.vestnik.authorsBox.title"
-msgstr "For authors"
+msgstr "Author guidelines"
 
 msgid "plugins.themes.vestnik.authorsBox.review"
 msgstr "Peer review"
 
 msgid "plugins.themes.vestnik.authorsBox.ethics"
 msgstr "Publication ethics"
+
+msgid "plugins.themes.vestnik.authorsBox.guidelines"
+msgstr "Manuscript requirements"
