@@ -891,3 +891,424 @@ dialog.vestnik_passport_dialog {
 	dt, dd { padding: 0.65rem 0.5rem; }
 }
 .vestnik_passport_dialog .vestnik_passport__group { margin-top: 1.5rem; }
+
+// ============================================================================
+// Новая шапка .vh
+// ============================================================================
+@vh-h: 4.75rem;
+
+.pkp_structure_head.vh {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	padding: 0;
+	background: rgba(255, 255, 255, 0.92);
+	backdrop-filter: blur(14px);
+	-webkit-backdrop-filter: blur(14px);
+	border-bottom: 1px solid @rf-line;
+	transition: box-shadow 0.25s;
+	&.is-stuck { box-shadow: 0 8px 28px rgba(13, 20, 69, 0.1); }
+}
+.vh__bar {
+	display: flex;
+	align-items: center;
+	gap: 1.25rem;
+	max-width: 1200px;
+	min-height: @vh-h;
+	margin: 0 auto;
+	padding: 0.5rem 1rem;
+}
+
+.vh__brand {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+	min-width: 0;
+	color: @rf-ink;
+	text-decoration: none;
+	flex: 0 1 auto;
+}
+.vh__logo {
+	flex: none;
+	box-sizing: content-box;
+	width: 2.5rem !important;
+	height: auto !important;
+	padding: 0.5rem 0.4rem;
+	border-radius: 14px;
+	background: @rf-navy;
+}
+.vh__title { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.vh__brandname {
+	font-weight: 800;
+	font-size: 0.95rem;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+.vh__series {
+	max-width: 17rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: @rf-blue;
+	font-size: 0.8rem;
+	font-weight: 500;
+}
+
+.vh__nav {
+	flex: 1 1 auto;
+	display: flex;
+	justify-content: center;
+	min-width: 0;
+	.vh__drawer_extra { display: none; }
+	// Меню строкой по центру.
+	#navigationPrimary {
+		display: flex;
+		flex-wrap: nowrap;
+		align-items: center;
+		gap: 0.15rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		> li { position: relative; margin: 0; }
+		> li > a {
+			display: inline-flex;
+			align-items: center;
+			padding: 0.5rem 0.8rem;
+			border-radius: 999px;
+			color: @rf-ink !important;
+			font-weight: 500;
+			font-size: 0.92rem;
+			white-space: nowrap;
+			text-decoration: none;
+			background: transparent !important;
+			&:hover, &:focus { background: rgba(59, 99, 242, 0.1) !important; color: @rf-blue-dark !important; }
+		}
+	}
+}
+
+.vh__tools {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	flex: none;
+	margin-left: auto;
+}
+.vh__icon {
+	display: inline-grid;
+	place-items: center;
+	width: 2.4rem;
+	height: 2.4rem;
+	border-radius: 50%;
+	background: @rf-grey;
+	color: @rf-ink;
+	text-decoration: none;
+	&:hover { background: @rf-blue; color: #fff; }
+}
+.vh__user {
+	.pkp_navigation_user { display: flex; gap: 0.1rem; margin: 0; padding: 0; list-style: none; }
+	.pkp_navigation_user > li > a {
+		padding: 0.4rem 0.7rem;
+		border-radius: 999px;
+		color: @rf-ink !important;
+		font-size: 0.88rem;
+		font-weight: 500;
+		text-decoration: none;
+		&:hover { background: rgba(59, 99, 242, 0.1); }
+	}
+}
+.vh__cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	padding: 0.6rem 1.2rem;
+	border-radius: 999px;
+	background: @rf-blue;
+	color: #fff !important;
+	font-weight: 600;
+	font-size: 0.9rem;
+	white-space: nowrap;
+	text-decoration: none;
+	box-shadow: 0 6px 16px rgba(59, 99, 242, 0.35);
+	&:hover { background: @rf-blue-dark; }
+}
+.vh__burger {
+	display: none;
+	position: relative;
+	width: 2.75rem;
+	height: 2.75rem;
+	border: 0;
+	border-radius: 50%;
+	background: @rf-navy;
+	cursor: pointer;
+	.vh__burger_lines, .vh__burger_lines::before, .vh__burger_lines::after {
+		position: absolute;
+		left: 50%;
+		width: 1.2rem;
+		height: 2px;
+		margin-left: -0.6rem;
+		border-radius: 2px;
+		background: #fff;
+		transition: transform 0.25s, opacity 0.2s;
+	}
+	.vh__burger_lines { top: 50%; margin-top: -1px; }
+	.vh__burger_lines::before, .vh__burger_lines::after { content: ""; left: 0; margin-left: 0; }
+	.vh__burger_lines::before { top: -6px; }
+	.vh__burger_lines::after { top: 6px; }
+}
+html.vh-open .vh__burger {
+	.vh__burger_lines { background: transparent; }
+	.vh__burger_lines::before { top: 0; transform: rotate(45deg); }
+	.vh__burger_lines::after { top: 0; transform: rotate(-45deg); }
+}
+
+// Выпадающие подменю: карточка под пунктом.
+.vh__nav #navigationPrimary > li > ul {
+	border: 1px solid @rf-line;
+	border-radius: 16px;
+	box-shadow: 0 18px 40px rgba(13, 20, 69, 0.14);
+	padding: 0.4rem;
+	a { border-radius: 10px; }
+}
+
+// Планшет: ужимаем, убираем второстепенное.
+@media (max-width: 1239px) {
+	.vh__series { display: none; }
+	.vh__user--bar { display: none; }
+}
+@media (max-width: 1099px) {
+	.vh__cta--bar { display: none; }
+}
+
+// Телефон и планшет: меню - шторка.
+@media (max-width: 991px) {
+	.vh__bar { min-height: 4rem; gap: 0.6rem; }
+	.vh__series { display: block; font-size: 0.72rem; max-width: 12rem; }
+	.vh__brandname { font-size: 0.82rem; }
+	.vh__burger { display: block; }
+	.vh__search, .vh__user--bar, .vh__cta--bar { display: none; }
+	.vh__a11yText { display: none; }
+	.vestnik_a11y__toggle span { display: none; }
+	.vestnik_a11y__toggle { padding: 0; width: 2.4rem; height: 2.4rem; justify-content: center; }
+	.vestnik_lang__toggle { padding: 0 0.6rem; height: 2.4rem; }
+
+	.vh__nav {
+		position: fixed;
+		inset: 4rem 0 0 0;
+		z-index: 90;
+		display: none;
+		flex-direction: column;
+		justify-content: flex-start;
+		padding: 1rem 1rem 2rem;
+		overflow-y: auto;
+		background: #fff;
+		.vh__drawer_extra { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+		#navigationPrimary {
+			display: block;
+			> li { border-bottom: 1px solid @rf-line; }
+			> li > a {
+				display: flex;
+				justify-content: space-between;
+				width: 100%;
+				padding: 1rem 0.25rem;
+				border-radius: 0;
+				font-size: 1.15rem;
+				font-weight: 600;
+			}
+			// Подменю: раскрывается по нажатию (скрипт темы ставит is-open).
+			> li > ul {
+				position: static;
+				display: none;
+				width: auto;
+				margin: 0 0 0.75rem;
+				padding: 0 0 0 0.75rem;
+				border: 0;
+				border-left: 3px solid @rf-blue;
+				border-radius: 0;
+				box-shadow: none;
+				background: transparent;
+				transform: none;
+				opacity: 1;
+				visibility: visible;
+				a { display: block; padding: 0.6rem 0.5rem; font-size: 1rem; }
+			}
+			> li.is-open > ul, > li.show > ul { display: block; }
+		}
+		.vh__cta { padding: 0.9rem 1.2rem; font-size: 1.05rem; }
+		.vh__user--drawer .pkp_navigation_user { flex-wrap: wrap; gap: 0.5rem; }
+		.vh__user--drawer .pkp_navigation_user > li > a { padding: 0.6rem 1rem; background: @rf-grey; font-size: 1rem; }
+		.vh__univ { color: #5a6485; font-size: 0.95rem; text-decoration: none; }
+	}
+	html.vh-open { overflow: hidden; }
+	html.vh-open .vh__nav { display: flex; }
+}
+@media (min-width: 992px) {
+	.vh__user--drawer, .vh__drawer_extra { display: none !important; }
+}
+// Темы с высоким контрастом.
+html.a11y-contrast-dark .pkp_structure_head.vh, html.a11y-contrast-yellow .pkp_structure_head.vh, html.a11y-contrast-light .pkp_structure_head.vh {
+	.vh__nav, .vh__logo { background: var(--a11y-bg) !important; }
+	.vh__brand, .vh__series, .vh__brandname, .vh__nav a, .vh__user a { color: var(--a11y-fg) !important; }
+	.vh__cta { background: var(--a11y-bg) !important; border: 2px solid var(--a11y-fg); box-shadow: none; }
+}
+
+// Правки шапки после первого просмотра.
+.vh__brand { flex: none; }
+.vh__title { max-width: 15rem; }
+.vh__series { max-width: 15rem; }
+// «Для слабовидящих»: на узких ПК только глаз, текст - с 1380px.
+.vestnik_a11y__toggle {
+	width: 2.4rem; height: 2.4rem; padding: 0; justify-content: center;
+	.vestnik_a11y__label { display: none; }
+}
+@media (min-width: 1380px) {
+	.vestnik_a11y__toggle { width: auto; padding: 0.3rem 0.9rem; .vestnik_a11y__label { display: inline; } }
+}
+.vestnik_lang__toggle { height: 2.4rem; }
+.vh .vestnik_lang__list, .vh .vestnik_a11y__panel { top: calc(100% + 12px); }
+
+.vh__user, .vh__user .pkp_navigation_user, .vh__user .pkp_navigation_user > li {
+	position: static !important;
+	width: auto !important;
+	flex: none !important;
+	margin: 0 !important;
+}
+.vh__user .pkp_navigation_user { display: flex !important; flex-wrap: nowrap; }
+.vh__user .pkp_navigation_user > li > a { white-space: nowrap; }
+.vh__tools > * { flex: none; }
+
+// Ширина и экономия места в шапке на ПК.
+.vh__bar { max-width: 1320px; gap: 1rem; }
+.vh__nav #navigationPrimary > li > a { padding: 0.5rem 0.65rem; font-size: 0.9rem; }
+.vh__user--bar .pkp_navigation_user > li:first-child { display: none; }
+@media (min-width: 1500px) {
+	.vh__user--bar .pkp_navigation_user > li:first-child { display: block; }
+}
+@media (min-width: 1380px) {
+	.vestnik_a11y__toggle { width: 2.4rem; padding: 0; .vestnik_a11y__label { display: none; } }
+}
+@media (min-width: 1600px) {
+	.vestnik_a11y__toggle { width: auto; padding: 0.3rem 0.9rem; .vestnik_a11y__label { display: inline; } }
+}
+
+.vh__nav { flex: 0 0 auto; }
+.vh__nav #navigationPrimary { flex: none; }
+@media (max-width: 1499px) and (min-width: 992px) {
+	.vh__cta--bar { display: none; }
+	.vh__nav { margin: 0 auto; }
+}
+@media (min-width: 1500px) {
+	.vh__nav { margin: 0 auto; }
+}
+@media (min-width: 992px) and (max-width: 1499px) {
+	.vh__series { display: none; }
+	.vh__brandname { font-size: 1rem; }
+}
+
+// ============================================================================
+// Первый экран: крупный заголовок серии и стеклянные карточки
+// ============================================================================
+.vestnik_journal .vestnik_hero {
+	display: grid !important;
+	grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+	gap: clamp(1.5rem, 4vw, 3.5rem);
+	align-items: center;
+	min-height: clamp(26rem, 46vw, 34rem);
+	padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 4vw, 3.5rem);
+}
+.vestnik_hero__text { max-width: none; position: relative; z-index: 1; }
+.vestnik_hero h1 { margin: 0 0 1.25rem; font-size: inherit; }
+.vestnik_hero__brand {
+	display: block;
+	margin-bottom: 0.6rem;
+	color: #9db4ff;
+	font-size: clamp(0.85rem, 1.2vw, 1rem);
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+.vestnik_hero__series {
+	display: block;
+	font-size: clamp(2rem, 4.4vw, 3.6rem);
+	font-weight: 800;
+	line-height: 1.08;
+	letter-spacing: -0.02em;
+	text-wrap: balance;
+}
+.vestnik_hero__lead { max-width: 38rem; font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.65; }
+.vestnik_hero__kicker { margin: 1.25rem 0 0.9rem !important; }
+
+.vestnik_hero__cards {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	gap: 1rem;
+	align-content: center;
+}
+.vestnik_glass {
+	padding: 1.2rem 1.4rem;
+	border: 1px solid rgba(255, 255, 255, 0.22);
+	border-radius: 20px;
+	background: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	color: #fff;
+	b { display: block; margin: 0.25rem 0; font-size: 1.35rem; line-height: 1.25; }
+	span { color: rgba(255, 255, 255, 0.78); font-size: 0.9rem; }
+	ul { margin: 0.4rem 0 0; padding: 0; list-style: none; }
+	li { padding: 0.15rem 0; font-weight: 600; letter-spacing: 0.02em; }
+	li span { display: inline-block; min-width: 3.6rem; font-weight: 400; }
+	&--accent { background: @rf-blue; border-color: transparent; box-shadow: 0 16px 40px rgba(59, 99, 242, 0.45); b { font-size: 1.8rem; } }
+}
+.vestnik_glass__label {
+	display: block;
+	font-size: 0.78rem !important;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.72) !important;
+}
+@media (max-width: 899px) {
+	.vestnik_journal .vestnik_hero { grid-template-columns: 1fr; min-height: 0; }
+	.vestnik_hero__cards { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+}
+.vestnik_hero__issn { display: none; }
+
+// Бегущая лента на трёх языках.
+html[lang^="kk"] .vestnik_ornament--journal::before {
+	content: "Ғылыми журнал ✻ Ашық қолжетімділік ✻ Қаз · Рус · Eng ✻ Рецензиялау ✻ DOI ✻ Ғылыми журнал ✻ Ашық қолжетімділік ✻ Қаз · Рус · Eng ✻ Рецензиялау ✻ DOI ✻ ";
+}
+html[lang^="en"] .vestnik_ornament--journal::before {
+	content: "Scientific journal ✻ Open access ✻ Kaz · Rus · Eng ✻ Peer review ✻ DOI ✻ Scientific journal ✻ Open access ✻ Kaz · Rus · Eng ✻ Peer review ✻ DOI ✻ ";
+}
+@media (min-width: 992px) and (max-width: 1499px) {
+	.vh__brandname { font-size: 0.8rem; letter-spacing: 0; }
+	.vh__logo { width: 2.2rem !important; }
+}
+
+@media (max-width: 991px) {
+	.vh__bar { padding: 0.4rem 0.75rem; }
+	.vh__brand { flex: 1 1 auto; min-width: 0; }
+	.vh__title { max-width: none; min-width: 0; overflow: hidden; }
+	.vh__brandname, .vh__series { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+	.vh__brandname { font-size: 0.78rem; }
+	.vh__logo { width: 2rem !important; }
+	.vh__tools { gap: 0.35rem; margin-left: 0; }
+	.vestnik_lang__toggle .pkp_screen_reader + * { display: none; }
+}
+@media (max-width: 420px) {
+	.vestnik_lang__toggle span:not(.pkp_screen_reader) { display: none; }
+	.vestnik_lang__toggle { width: 2.4rem; padding: 0; justify-content: center; }
+}
+
+// backdrop-filter делает шапку «контейнером» для fixed-шторки: на телефоне без него.
+@media (max-width: 991px) {
+	.pkp_structure_head.vh { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+
+.vh__nav #navigationPrimary > li { flex: none; }
+@media (min-width: 992px) and (max-width: 1499px) {
+	.vh__brandname { white-space: normal; max-width: 9.5rem; line-height: 1.2; }
+	.vh__nav { margin: 0 auto; }
+}

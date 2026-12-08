@@ -465,7 +465,7 @@ msgid "plugins.themes.vestnik.search.pages"
 msgstr "pp."
 
 msgid "plugins.themes.vestnik.journal.lead"
-msgstr "A peer-reviewed open access journal of Sarsen Amanzholov East Kazakhstan University. It publishes the results of fundamental and applied research in Kazakh, Russian and English."
+msgstr "We publish research that anyone can read: open access, double-anonymous peer review and a DOI for every article. Manuscripts are accepted in Kazakh, Russian and English."
 
 msgid "plugins.themes.vestnik.journal.since"
 msgstr "Since 1999"
@@ -1109,3 +1109,18 @@ msgstr "publication languages"
 
 msgid "plugins.themes.vestnik.passport.open"
 msgstr "Full journal passport"
+
+msgid "plugins.themes.vestnik.hero.cardsLabel"
+msgstr "The journal at a glance"
+
+msgid "plugins.themes.vestnik.hero.deadlineLabel"
+msgstr "Submissions open until"
+
+msgid "plugins.themes.vestnik.hero.deadlineIssue"
+msgstr "for issue {$number} of {$year}, published by {$out}"
+
+msgid "plugins.themes.vestnik.hero.indexLabel"
+msgstr "Identifiers"
+
+msgid "plugins.themes.vestnik.home.about.text"
+msgstr "The journal is published by Sarsen Amanzholov East Kazakhstan University, four issues a year. The series brings together authors, reviewers and readers around strong research in its field."

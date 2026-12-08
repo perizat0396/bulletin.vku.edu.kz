@@ -465,7 +465,7 @@ msgid "plugins.themes.vestnik.search.pages"
 msgstr "с."
 
 msgid "plugins.themes.vestnik.journal.lead"
-msgstr "Рецензируемый журнал открытого доступа Восточно-Казахстанского университета имени Сарсена Аманжолова. Публикует результаты фундаментальных и прикладных исследований на казахском, русском и английском языках."
+msgstr "Публикуем исследования, которые доступны каждому: открытый доступ, двойное анонимное рецензирование и DOI для каждой статьи. Рукописи принимаем на казахском, русском и английском языках."
 
 msgid "plugins.themes.vestnik.journal.since"
 msgstr "С 1999 года"
@@ -1109,3 +1109,18 @@ msgstr "языка публикации"
 
 msgid "plugins.themes.vestnik.passport.open"
 msgstr "Полный паспорт журнала"
+
+msgid "plugins.themes.vestnik.hero.cardsLabel"
+msgstr "Коротко о журнале"
+
+msgid "plugins.themes.vestnik.hero.deadlineLabel"
+msgstr "Приём статей до"
+
+msgid "plugins.themes.vestnik.hero.deadlineIssue"
+msgstr "в номер {$number} за {$year} год, выход до {$out}"
+
+msgid "plugins.themes.vestnik.hero.indexLabel"
+msgstr "Идентификаторы"
+
+msgid "plugins.themes.vestnik.home.about.text"
+msgstr "Журнал издаёт Восточно-Казахстанский университет имени Сарсена Аманжолова, номера выходят четыре раза в год. Серия объединяет авторов, рецензентов и читателей вокруг сильных научных работ своей области."

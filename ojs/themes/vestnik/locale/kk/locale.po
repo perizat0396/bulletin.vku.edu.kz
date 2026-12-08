@@ -481,7 +481,7 @@ msgid "plugins.themes.vestnik.search.pages"
 msgstr "б."
 
 msgid "plugins.themes.vestnik.journal.lead"
-msgstr "Сәрсен Аманжолов атындағы Шығыс Қазақстан университетінің рецензияланатын ашық қолжетімді журналы. Іргелі және қолданбалы зерттеулердің нәтижелерін қазақ, орыс және ағылшын тілдерінде жариялайды."
+msgstr "Зерттеулерді бәріне қолжетімді етіп жариялаймыз: ашық қолжетімділік, қосарлы анонимді рецензиялау және әр мақалаға DOI. Қолжазбаларды қазақ, орыс және ағылшын тілдерінде қабылдаймыз."
 
 msgid "plugins.themes.vestnik.journal.since"
 msgstr "1999 жылдан бері"
@@ -1141,3 +1141,18 @@ msgstr "жариялау тілі"
 
 msgid "plugins.themes.vestnik.passport.open"
 msgstr "Журналдың толық паспорты"
+
+msgid "plugins.themes.vestnik.hero.cardsLabel"
+msgstr "Журнал туралы қысқаша"
+
+msgid "plugins.themes.vestnik.hero.deadlineLabel"
+msgstr "Мақала қабылдау мерзімі"
+
+msgid "plugins.themes.vestnik.hero.deadlineIssue"
+msgstr "{$year} жылғы {$number}-нөмірге, шығуы {$out} дейін"
+
+msgid "plugins.themes.vestnik.hero.indexLabel"
+msgstr "Идентификаторлар"
+
+msgid "plugins.themes.vestnik.home.about.text"
+msgstr "Журналды Сәрсен Аманжолов атындағы Шығыс Қазақстан университеті шығарады, нөмірлері жылына төрт рет жарық көреді. Серия авторларды, рецензенттерді және оқырмандарды өз саласындағы күшті ғылыми жұмыстардың төңірегіне біріктіреді."

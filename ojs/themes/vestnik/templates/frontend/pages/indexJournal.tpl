@@ -33,15 +33,18 @@
 		<div class="vestnik_hero__text">
 			<a class="vestnik_hero__back" href="{url journal="index"}"><span class="fa fa-long-arrow-left" aria-hidden="true"></span> {translate key="plugins.themes.vestnik.action.allJournals"}</a>
 			<p class="vestnik_hero__kicker">{translate key="plugins.themes.vestnik.journal.kicker"}</p>
-			<h1>{$currentContext->getLocalizedName()|escape}</h1>
+			<h1>
+				{if $vestnikTitle.series}
+					<span class="vestnik_hero__brand">{$vestnikTitle.brand|escape}</span>
+					<span class="vestnik_hero__series">{$vestnikTitle.series|escape}</span>
+				{else}
+					{$currentContext->getLocalizedName()|escape}
+				{/if}
+			</h1>
 			{* Описание серии из настроек журнала; пока редакция его не
 			   написала - общее описание журнала из ТЗ. *}
 			<div class="vestnik_hero__lead">
-				{if $vestnikProfileDescription}
-					{$vestnikProfileDescription|strip_unsafe_html}
-				{else}
-					<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>
-				{/if}
+				<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>
 			</div>
 			<p class="vestnik_actions vestnik_hero__actions">
 				<a class="vestnik_actions__primary" href="{url router=PKP\core\PKPApplication::ROUTE_PAGE page="about" op="submissions"}">{translate key="plugins.themes.vestnik.action.submit"} <span aria-hidden="true">→</span></a>
@@ -69,6 +72,28 @@
 				<div><dt>{translate key="plugins.themes.vestnik.passport.languages"}</dt><dd>{translate key="plugins.themes.vestnik.passport.languages.value"}</dd></div>
 			</dl>
 		</div>
+		<aside class="vestnik_hero__cards" aria-label="{translate|escape key="plugins.themes.vestnik.hero.cardsLabel"}">
+			{if $vestnikDeadline}
+				<div class="vestnik_glass vestnik_glass--accent">
+					<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.hero.deadlineLabel"}</span>
+					<b>{$vestnikDeadline.deadline|escape}</b>
+					<span>{translate key="plugins.themes.vestnik.hero.deadlineIssue" number=$vestnikDeadline.number year=$vestnikDeadline.year out=$vestnikDeadline.out}</span>
+				</div>
+			{/if}
+			<div class="vestnik_glass">
+				<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.hero.indexLabel"}</span>
+				<ul>
+					{if $printIssn}<li><span>ISSN</span> {$printIssn|escape}</li>{/if}
+					{if $onlineIssn}<li><span>e-ISSN</span> {$onlineIssn|escape}</li>{/if}
+					{if $doiPrefix}<li><span>DOI</span> {$doiPrefix|escape}</li>{/if}
+				</ul>
+			</div>
+			<div class="vestnik_glass">
+				<span class="vestnik_glass__label">{translate key="plugins.themes.vestnik.openAccess"}</span>
+				<b>{translate key="plugins.themes.vestnik.passport.review.value"}</b>
+				<span>{translate key="plugins.themes.vestnik.passport.review"}</span>
+			</div>
+		</aside>
 		{if $issueCover}
 			<img class="vestnik_hero__image" src="{$issueCover|escape}" alt="{$issue->getLocalizedCoverImageAltText()|escape|default:''}">
 		{else}
@@ -94,7 +119,7 @@
 			<p class="vestnik_eyebrow">{translate key="plugins.themes.vestnik.home.about"}</p>
 			<h2 id="vestnikAboutTitle">{$vestnikTitle.brand|escape} <span>{$vestnikTitle.series|escape}</span></h2>
 			<div class="vestnik_about__lead">
-				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.journal.lead"}</p>{/if}
+				{if $vestnikProfileDescription}{$vestnikProfileDescription|strip_unsafe_html}{else}<p>{translate key="plugins.themes.vestnik.home.about.text"}</p>{/if}
 			</div>
 			<ul class="vestnik_about__stats">
 				<li><b>1999</b><span>{translate key="plugins.themes.vestnik.home.stat.since"}</span></li>
